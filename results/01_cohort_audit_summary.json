@@ -1,0 +1,992 @@
+{
+  "geo_cohorts": {
+    "GSE24742": {
+      "download_ok": true,
+      "n_samples": 24,
+      "n_probes": 54675,
+      "platform_ids": [
+        "GPL570"
+      ],
+      "gpl_annot_kind": "annot_gz",
+      "gpl_sym_col": "Gene symbol",
+      "n_mapped_probes": 42898,
+      "n_unique_genes": 20841,
+      "expr_stats": {
+        "min": 0.0426,
+        "p05": 1.1985,
+        "median": 28.3266,
+        "p95": 622.4811,
+        "max": 63183.5,
+        "n_nan": 0
+      },
+      "module_coverage": {
+        "P_parenchyma": {
+          "found": 10,
+          "total": 11,
+          "missing": [
+            "AMY1A"
+          ]
+        },
+        "D_damage_fibrosis": {
+          "found": 10,
+          "total": 10,
+          "missing": []
+        },
+        "I_cyt_effector": {
+          "found": 10,
+          "total": 10,
+          "missing": []
+        },
+        "I_reg_tolerance": {
+          "found": 10,
+          "total": 10,
+          "missing": []
+        },
+        "IFN_core": {
+          "found": 8,
+          "total": 8,
+          "missing": []
+        },
+        "CD20_Bcell_target": {
+          "found": 6,
+          "total": 6,
+          "missing": []
+        },
+        "Plasma_cell_longlived": {
+          "found": 7,
+          "total": 7,
+          "missing": []
+        },
+        "Immunofibroblast_ELS_niche": {
+          "found": 10,
+          "total": 10,
+          "missing": []
+        },
+        "Fibrosis_ECM_pure": {
+          "found": 9,
+          "total": 9,
+          "missing": []
+        },
+        "Myofibroblast_Scar": {
+          "found": 8,
+          "total": 8,
+          "missing": []
+        },
+        "Apoptosis_Damage_pure": {
+          "found": 4,
+          "total": 4,
+          "missing": []
+        }
+      },
+      "char_rows_summary": [
+        {
+          "keys": [
+            "treatment"
+          ],
+          "n_unique": 2,
+          "examples": [
+            "treatment: 12 weeks of RTX therapy",
+            "treatment: baseline"
+          ]
+        },
+        {
+          "keys": [
+            "gender"
+          ],
+          "n_unique": 2,
+          "examples": [
+            "gender: F",
+            "gender: M"
+          ]
+        },
+        {
+          "keys": [
+            "age (y)"
+          ],
+          "n_unique": 9,
+          "examples": [
+            "age (y): 21",
+            "age (y): 33",
+            "age (y): 44",
+            "age (y): 47",
+            "age (y): 51",
+            "age (y): 59",
+            "age (y): 64",
+            "age (y): 68",
+            "age (y): 77"
+          ]
+        },
+        {
+          "keys": [
+            "sample type"
+          ],
+          "n_unique": 1,
+          "examples": [
+            "sample type: synovial knee biopsy"
+          ]
+        },
+        {
+          "keys": [
+            "disease state"
+          ],
+          "n_unique": 1,
+          "examples": [
+            "disease state: rheumatoid arthritis"
+          ]
+        },
+        {
+          "keys": [
+            "response"
+          ],
+          "n_unique": 3,
+          "examples": [
+            "response: EULAR Good-responder",
+            "response: EULAR Moderate-responder",
+            "response: EULAR Poor-responder"
+          ]
+        },
+        {
+          "keys": [
+            "tissue"
+          ],
+          "n_unique": 1,
+          "examples": [
+            "tissue: synovium"
+          ]
+        }
+      ],
+      "sample_preview": [
+        {
+          "gsm": "GSM607508",
+          "title": "RTX1 T0",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Good-responder).",
+          "chars": [
+            "treatment: baseline",
+            "gender: F",
+            "age (y): 51",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Good-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM607509",
+          "title": "RTX1 T12",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Good-responder).",
+          "chars": [
+            "treatment: 12 weeks of RTX therapy",
+            "gender: F",
+            "age (y): 51",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Good-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM609031",
+          "title": "RTX2 T0",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Good-responder).",
+          "chars": [
+            "treatment: baseline",
+            "gender: F",
+            "age (y): 64",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Good-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM609032",
+          "title": "RTX2 T12",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Good-responder).",
+          "chars": [
+            "treatment: 12 weeks of RTX therapy",
+            "gender: F",
+            "age (y): 64",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Good-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM609033",
+          "title": "RTX3 T0",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Good-responder).",
+          "chars": [
+            "treatment: baseline",
+            "gender: F",
+            "age (y): 68",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Good-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM609034",
+          "title": "RTX3 T12",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Good-responder).",
+          "chars": [
+            "treatment: 12 weeks of RTX therapy",
+            "gender: F",
+            "age (y): 68",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Good-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM609035",
+          "title": "RTX4 T0",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Moderate-responder).",
+          "chars": [
+            "treatment: baseline",
+            "gender: M",
+            "age (y): 44",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Moderate-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM609036",
+          "title": "RTX4 T12",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Moderate-responder).",
+          "chars": [
+            "treatment: 12 weeks of RTX therapy",
+            "gender: M",
+            "age (y): 44",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Moderate-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM609037",
+          "title": "RTX5 T0",
+          "source": "Human synovial biopsies from the knee of a patient with severe rheumatoid arthritis",
+          "chars": [
+            "treatment: baseline",
+            "gender: F",
+            "age (y): 33",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Moderate-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM609038",
+          "title": "RTX5 T12",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Moderate-responder).",
+          "chars": [
+            "treatment: 12 weeks of RTX therapy",
+            "gender: F",
+            "age (y): 33",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Moderate-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM609386",
+          "title": "RTX6 T0",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Moderate-responder).",
+          "chars": [
+            "treatment: baseline",
+            "gender: M",
+            "age (y): 59",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Moderate-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM609387",
+          "title": "RTX6 T12",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Moderate-responder).",
+          "chars": [
+            "treatment: 12 weeks of RTX therapy",
+            "gender: M",
+            "age (y): 59",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Moderate-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM609388",
+          "title": "RTX7 T0",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Moderate-responder).",
+          "chars": [
+            "treatment: baseline",
+            "gender: F",
+            "age (y): 77",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Moderate-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM609389",
+          "title": "RTX7 T12",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Moderate-responder).",
+          "chars": [
+            "treatment: 12 weeks of RTX therapy",
+            "gender: F",
+            "age (y): 77",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Moderate-responder",
+            "tissue: synovium"
+          ]
+        },
+        {
+          "gsm": "GSM609390",
+          "title": "RTX8 T0",
+          "source": "Human synovial biopsies from the knee of a patients with RA prior to (T0) or after (T12) RTX therapy (EULAR Moderate-responder).",
+          "chars": [
+            "treatment: baseline",
+            "gender: F",
+            "age (y): 68",
+            "sample type: synovial knee biopsy",
+            "disease state: rheumatoid arthritis",
+            "response: EULAR Moderate-responder",
+            "tissue: synovium"
+          ]
+        }
+      ]
+    },
+    "GSE32413": {
+      "download_ok": true,
+      "n_samples": 89,
+      "n_probes": 45220,
+      "platform_ids": [
+        "GPL4133"
+      ],
+      "gpl_annot_kind": "annot_gz",
+      "gpl_sym_col": "Gene symbol",
+      "n_mapped_probes": 32874,
+      "n_unique_genes": 19198,
+      "expr_stats": {
+        "min": -12.447,
+        "p05": -1.863,
+        "median": 0.0,
+        "p95": 1.725,
+        "max": 10.746,
+        "n_nan": 0
+      },
+      "module_coverage": {
+        "P_parenchyma": {
+          "found": 9,
+          "total": 11,
+          "missing": [
+            "MUC5B",
+            "AMY1A"
+          ]
+        },
+        "D_damage_fibrosis": {
+          "found": 10,
+          "total": 10,
+          "missing": []
+        },
+        "I_cyt_effector": {
+          "found": 10,
+          "total": 10,
+          "missing": []
+        },
+        "I_reg_tolerance": {
+          "found": 10,
+          "total": 10,
+          "missing": []
+        },
+        "IFN_core": {
+          "found": 8,
+          "total": 8,
+          "missing": []
+        },
+        "CD20_Bcell_target": {
+          "found": 6,
+          "total": 6,
+          "missing": []
+        },
+        "Plasma_cell_longlived": {
+          "found": 7,
+          "total": 7,
+          "missing": []
+        },
+        "Immunofibroblast_ELS_niche": {
+          "found": 10,
+          "total": 10,
+          "missing": []
+        },
+        "Fibrosis_ECM_pure": {
+          "found": 9,
+          "total": 9,
+          "missing": []
+        },
+        "Myofibroblast_Scar": {
+          "found": 8,
+          "total": 8,
+          "missing": []
+        },
+        "Apoptosis_Damage_pure": {
+          "found": 4,
+          "total": 4,
+          "missing": []
+        }
+      },
+      "char_rows_summary": [
+        {
+          "keys": [
+            "biopsy"
+          ],
+          "n_unique": 1,
+          "examples": [
+            "biopsy: skin"
+          ]
+        }
+      ],
+      "sample_preview": [
+        {
+          "gsm": "GSM801988",
+          "title": "NormalRIT_NO5-1",
+          "source": "NormalRIT_1, Normal Non-SSc Patient",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM801989",
+          "title": "NormalRIT_NO5-1_replicate",
+          "source": "NormalRIT_1_r, Normal Non-SSc Patient, replicate",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM801990",
+          "title": "NormalRIT_NO5-1_TB_SAPgrid",
+          "source": "NormalRIT_1_r, Normal Non-SSc Patient",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM801991",
+          "title": "NormalRIT_NO5-2_replicate",
+          "source": "NormalRIT_2, Normal Non-SSc Patient, replicate",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM801992",
+          "title": "NormalRIT_NO5-2_SAP_SAPgrid",
+          "source": "NormalRIT_2_r, Normal Non-SSc Patient",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM801993",
+          "title": "NormalRIT_NO5-3",
+          "source": "NormalRIT_3, Normal Non-SSc Patient",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM801994",
+          "title": "NormalRIT_NO5-3_replicate",
+          "source": "NormalRIT_3_r, Normal Non-SSc Patient, replicate",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM801995",
+          "title": "NormalRIT_N08-05",
+          "source": "NormalRIT_9, Normal Non-SSc Patient",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM801996",
+          "title": "NormalRIT_N08-05_replicate",
+          "source": "NormalRIT_9_r, Normal Non-SSc Patient, replicate",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM801997",
+          "title": "NormalRIT_NO8-04",
+          "source": "NormalRIT_8, Normal Non-SSc Patient",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM801998",
+          "title": "NormalRIT_NO8-04_replicate",
+          "source": "NormalRIT_8_r, Normal Non-SSc Patient, replicate",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM801999",
+          "title": "NormalRIT_NO5-4",
+          "source": "NormalRIT_4, Normal Non-SSc Patient",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM802000",
+          "title": "NormalRIT_NO8-02",
+          "source": "NormalRIT_6, Normal Non-SSc Patient",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM802001",
+          "title": "NormalRIT_NO8-02_replicate",
+          "source": "NormalRIT_6_r, Normal Non-SSc Patient, replicate",
+          "chars": [
+            "biopsy: skin"
+          ]
+        },
+        {
+          "gsm": "GSM802002",
+          "title": "NormalRIT_NO8-03",
+          "source": "NormalRIT_7, Normal Non-SSc Patient",
+          "chars": [
+            "biopsy: skin"
+          ]
+        }
+      ]
+    },
+    "GSE55036": {
+      "download_ok": true,
+      "n_samples": 53,
+      "n_probes": 22277,
+      "platform_ids": [
+        "GPL571"
+      ],
+      "gpl_annot_kind": "annot_gz",
+      "gpl_sym_col": "Gene symbol",
+      "n_mapped_probes": 19928,
+      "n_unique_genes": 12499,
+      "expr_stats": {
+        "min": 0.0299,
+        "p05": 2.2691,
+        "median": 127.2183,
+        "p95": 3159.352,
+        "max": 40282.39,
+        "n_nan": 0
+      },
+      "module_coverage": {
+        "P_parenchyma": {
+          "found": 10,
+          "total": 11,
+          "missing": [
+            "AMY1A"
+          ]
+        },
+        "D_damage_fibrosis": {
+          "found": 10,
+          "total": 10,
+          "missing": []
+        },
+        "I_cyt_effector": {
+          "found": 9,
+          "total": 10,
+          "missing": [
+            "TNFSF13B"
+          ]
+        },
+        "I_reg_tolerance": {
+          "found": 8,
+          "total": 10,
+          "missing": [
+            "TIGIT",
+            "TNFRSF18"
+          ]
+        },
+        "IFN_core": {
+          "found": 8,
+          "total": 8,
+          "missing": []
+        },
+        "CD20_Bcell_target": {
+          "found": 6,
+          "total": 6,
+          "missing": []
+        },
+        "Plasma_cell_longlived": {
+          "found": 7,
+          "total": 7,
+          "missing": []
+        },
+        "Immunofibroblast_ELS_niche": {
+          "found": 9,
+          "total": 10,
+          "missing": [
+            "TNFSF13B"
+          ]
+        },
+        "Fibrosis_ECM_pure": {
+          "found": 9,
+          "total": 9,
+          "missing": []
+        },
+        "Myofibroblast_Scar": {
+          "found": 8,
+          "total": 8,
+          "missing": []
+        },
+        "Apoptosis_Damage_pure": {
+          "found": 4,
+          "total": 4,
+          "missing": []
+        }
+      },
+      "char_rows_summary": [
+        {
+          "keys": [
+            "treatment"
+          ],
+          "n_unique": 2,
+          "examples": [
+            "treatment: fresolimumab one dose 5 mg/kg",
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        }
+      ],
+      "sample_preview": [
+        {
+          "gsm": "GSM1328197",
+          "title": "Patient 1 - skin-baseline visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328198",
+          "title": "Patient 1 - skin-week 3/4 visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328199",
+          "title": "Patient 1 - skin-week 7 visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328200",
+          "title": "Patient 1 - skin-week 24 visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328201",
+          "title": "Patient 2 - skin-baseline visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328202",
+          "title": "Patient 2 - skin-week 3/4 visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328203",
+          "title": "Patient 2 - skin-week 7 visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328204",
+          "title": "Patient 2 - skin-week 24 visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328205",
+          "title": "Patient 3 - skin-baseline visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328206",
+          "title": "Patient 3 - skin-week 3/4 visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328207",
+          "title": "Patient 4 - skin-baseline visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328208",
+          "title": "Patient 4 - skin-week 7 visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328209",
+          "title": "Patient 4 - skin-week 24 visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328210",
+          "title": "Patient 5 - skin-baseline visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        },
+        {
+          "gsm": "GSM1328211",
+          "title": "Patient 5 - skin-week 3/4 visit",
+          "source": "human skin",
+          "chars": [
+            "treatment: fresolimumab two doses 1 mg/kg at baseline and 3 wks"
+          ]
+        }
+      ]
+    }
+  },
+  "r4ra_emtab11611": {
+    "n_rows": 368,
+    "n_cols": 53,
+    "selected_cols": [
+      "Source Name",
+      "Characteristics[individual]",
+      "Unit[time unit]",
+      "Term Source REF",
+      "Characteristics[visit]",
+      "Characteristics[cdai.response.status.v7]",
+      "Characteristics[pathotype]",
+      "Comment[LIBRARY_SOURCE]",
+      "Assay Name",
+      "Comment[ENA_RUN]",
+      "Factor Value[sampling time point]"
+    ],
+    "unique_summary": {
+      "Source Name": {
+        "n_unique": 184,
+        "examples": [
+          "Sample 1",
+          "Sample 10",
+          "Sample 100",
+          "Sample 101",
+          "Sample 102",
+          "Sample 103",
+          "Sample 104",
+          "Sample 105"
+        ]
+      },
+      "Characteristics[individual]": {
+        "n_unique": 139,
+        "examples": [
+          "R4RAPAT00002",
+          "R4RAPAT00003",
+          "R4RAPAT00004",
+          "R4RAPAT00005",
+          "R4RAPAT00007",
+          "R4RAPAT00008",
+          "R4RAPAT00010",
+          "R4RAPAT00011"
+        ]
+      },
+      "Unit[time unit]": {
+        "n_unique": 1,
+        "examples": [
+          "week"
+        ]
+      },
+      "Term Source REF": {
+        "n_unique": 1,
+        "examples": [
+          "EFO"
+        ]
+      },
+      "Characteristics[visit]": {
+        "n_unique": 2,
+        "examples": [
+          "0",
+          "16"
+        ]
+      },
+      "Characteristics[cdai.response.status.v7]": {
+        "n_unique": 2,
+        "examples": [
+          "Non.Responder",
+          "Responder"
+        ]
+      },
+      "Characteristics[pathotype]": {
+        "n_unique": 5,
+        "examples": [
+          "Fibroid",
+          "Lymphoid",
+          "Myeloid",
+          "TBC",
+          "Ungraded"
+        ]
+      },
+      "Comment[LIBRARY_SOURCE]": {
+        "n_unique": 1,
+        "examples": [
+          "TRANSCRIPTOMIC"
+        ]
+      },
+      "Assay Name": {
+        "n_unique": 184,
+        "examples": [
+          "Sample 1",
+          "Sample 10",
+          "Sample 100",
+          "Sample 101",
+          "Sample 102",
+          "Sample 103",
+          "Sample 104",
+          "Sample 105"
+        ]
+      },
+      "Comment[ENA_RUN]": {
+        "n_unique": 184,
+        "examples": [
+          "ERR9539213",
+          "ERR9539214",
+          "ERR9539215",
+          "ERR9539216",
+          "ERR9539217",
+          "ERR9539218",
+          "ERR9539219",
+          "ERR9539220"
+        ]
+      },
+      "Factor Value[sampling time point]": {
+        "n_unique": 2,
+        "examples": [
+          "0",
+          "16"
+        ]
+      }
+    },
+    "preview_rows": [
+      {
+        "Source Name": "Sample 1",
+        "Characteristics[individual]": "R4RAPAT00002",
+        "Unit[time unit]": "week",
+        "Term Source REF": "EFO",
+        "Characteristics[visit]": "0",
+        "Characteristics[cdai.response.status.v7]": "Responder",
+        "Characteristics[pathotype]": "Fibroid",
+        "Comment[LIBRARY_SOURCE]": "TRANSCRIPTOMIC",
+        "Assay Name": "Sample 1",
+        "Comment[ENA_RUN]": "ERR9539213",
+        "Factor Value[sampling time point]": "0"
+      },
+      {
+        "Source Name": "Sample 1",
+        "Characteristics[individual]": "R4RAPAT00002",
+        "Unit[time unit]": "week",
+        "Term Source REF": "EFO",
+        "Characteristics[visit]": "0",
+        "Characteristics[cdai.response.status.v7]": "Responder",
+        "Characteristics[pathotype]": "Fibroid",
+        "Comment[LIBRARY_SOURCE]": "TRANSCRIPTOMIC",
+        "Assay Name": "Sample 1",
+        "Comment[ENA_RUN]": "ERR9539213",
+        "Factor Value[sampling time point]": "0"
+      },
+      {
+        "Source Name": "Sample 10",
+        "Characteristics[individual]": "R4RAPAT00013",
+        "Unit[time unit]": "week",
+        "Term Source REF": "EFO",
+        "Characteristics[visit]": "0",
+        "Characteristics[cdai.response.status.v7]": "Responder",
+        "Characteristics[pathotype]": "Myeloid",
+        "Comment[LIBRARY_SOURCE]": "TRANSCRIPTOMIC",
+        "Assay Name": "Sample 10",
+        "Comment[ENA_RUN]": "ERR9539214",
+        "Factor Value[sampling time point]": "0"
+      },
+      {
+        "Source Name": "Sample 10",
+        "Characteristics[individual]": "R4RAPAT00013",
+        "Unit[time unit]": "week",
+        "Term Source REF": "EFO",
+        "Characteristics[visit]": "0",
+        "Characteristics[cdai.response.status.v7]": "Responder",
+        "Characteristics[pathotype]": "Myeloid",
+        "Comment[LIBRARY_SOURCE]": "TRANSCRIPTOMIC",
+        "Assay Name": "Sample 10",
+        "Comment[ENA_RUN]": "ERR9539214",
+        "Factor Value[sampling time point]": "0"
+      },
+      {
+        "Source Name": "Sample 100",
+        "Characteristics[individual]": "R4RAPAT00094",
+        "Unit[time unit]": "week",
+        "Term Source REF": "EFO",
+        "Characteristics[visit]": "16",
+        "Characteristics[cdai.response.status.v7]": "Responder",
+        "Characteristics[pathotype]": "Lymphoid",
+        "Comment[LIBRARY_SOURCE]": "TRANSCRIPTOMIC",
+        "Assay Name": "Sample 100",
+        "Comment[ENA_RUN]": "ERR9539215",
+        "Factor Value[sampling time point]": "16"
+      }
+    ]
+  }
+}

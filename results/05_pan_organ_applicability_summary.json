@@ -1,0 +1,4656 @@
+{
+  "GSE45867_RA_TCZ_MTX": {
+    "Tocilizumab": {
+      "cohort": "GSE45867",
+      "disease": "RA",
+      "organ": "Synovium",
+      "drug": "Tocilizumab (W0->W12)",
+      "n_pairs": 12,
+      "mean_das_W0": 4.497,
+      "mean_das_W12": 2.348,
+      "n_das_drop_gt_1_2": 9,
+      "paired_W0_to_W12": {
+        "P_parenchyma": {
+          "n_pairs": 12,
+          "mean_dz": -0.5171,
+          "median_dz": -0.6291,
+          "sd_dz": 0.4421,
+          "wilcoxon_p_z": 0.00342,
+          "paired_t_p_z": 0.00191,
+          "mean_dlog2": -0.1594,
+          "median_dlog2": -0.1332,
+          "wilcoxon_p_log2": 0.00244,
+          "n_neg": 10,
+          "n_pos": 2
+        },
+        "D_damage_fibrosis": {
+          "n_pairs": 12,
+          "mean_dz": -0.5012,
+          "median_dz": -0.195,
+          "sd_dz": 1.1391,
+          "wilcoxon_p_z": 0.2334,
+          "paired_t_p_z": 0.15566,
+          "mean_dlog2": -0.0779,
+          "median_dlog2": -0.0584,
+          "wilcoxon_p_log2": 0.51855,
+          "n_neg": 8,
+          "n_pos": 4
+        },
+        "I_cyt_effector": {
+          "n_pairs": 12,
+          "mean_dz": -0.4188,
+          "median_dz": -0.6737,
+          "sd_dz": 1.0659,
+          "wilcoxon_p_z": 0.2334,
+          "paired_t_p_z": 0.20071,
+          "mean_dlog2": -0.482,
+          "median_dlog2": -0.7623,
+          "wilcoxon_p_log2": 0.07715,
+          "n_neg": 8,
+          "n_pos": 4
+        },
+        "I_reg_tolerance": {
+          "n_pairs": 12,
+          "mean_dz": -0.6732,
+          "median_dz": -0.7738,
+          "sd_dz": 0.4238,
+          "wilcoxon_p_z": 0.00244,
+          "paired_t_p_z": 0.00019,
+          "mean_dlog2": -0.2421,
+          "median_dlog2": -0.2692,
+          "wilcoxon_p_log2": 0.00244,
+          "n_neg": 11,
+          "n_pos": 1
+        },
+        "IFN_core": {
+          "n_pairs": 12,
+          "mean_dz": -0.317,
+          "median_dz": -0.5361,
+          "sd_dz": 1.8839,
+          "wilcoxon_p_z": 0.20361,
+          "paired_t_p_z": 0.57172,
+          "mean_dlog2": -0.2127,
+          "median_dlog2": -0.3421,
+          "wilcoxon_p_log2": 0.20361,
+          "n_neg": 9,
+          "n_pos": 3,
+          "arm_fdr_q": 0.40722
+        },
+        "CD20_Bcell_target": {
+          "n_pairs": 12,
+          "mean_dz": -0.0822,
+          "median_dz": -0.002,
+          "sd_dz": 0.4827,
+          "wilcoxon_p_z": 0.7334,
+          "paired_t_p_z": 0.56736,
+          "mean_dlog2": -0.0745,
+          "median_dlog2": -0.0835,
+          "wilcoxon_p_log2": 0.33936,
+          "n_neg": 6,
+          "n_pos": 6,
+          "arm_fdr_q": 0.88008
+        },
+        "Plasma_cell_longlived": {
+          "n_pairs": 12,
+          "mean_dz": -0.3117,
+          "median_dz": -0.3367,
+          "sd_dz": 0.6967,
+          "wilcoxon_p_z": 0.20361,
+          "paired_t_p_z": 0.14949,
+          "mean_dlog2": -0.3696,
+          "median_dlog2": -0.4768,
+          "wilcoxon_p_log2": 0.2334,
+          "n_neg": 8,
+          "n_pos": 4,
+          "arm_fdr_q": 0.40722
+        },
+        "Immunofibroblast_ELS_niche": {
+          "n_pairs": 12,
+          "mean_dz": -0.9851,
+          "median_dz": -0.9832,
+          "sd_dz": 0.8779,
+          "wilcoxon_p_z": 0.00244,
+          "paired_t_p_z": 0.00253,
+          "mean_dlog2": -0.8671,
+          "median_dlog2": -1.013,
+          "wilcoxon_p_log2": 0.00488,
+          "n_neg": 11,
+          "n_pos": 1,
+          "arm_fdr_q": 0.01464
+        },
+        "Fibrosis_ECM_pure": {
+          "n_pairs": 12,
+          "mean_dz": -0.135,
+          "median_dz": 0.1083,
+          "sd_dz": 1.2374,
+          "wilcoxon_p_z": 0.96973,
+          "paired_t_p_z": 0.7127,
+          "mean_dlog2": 0.1371,
+          "median_dlog2": 0.2115,
+          "wilcoxon_p_log2": 0.42383,
+          "n_neg": 6,
+          "n_pos": 6,
+          "arm_fdr_q": 0.96973
+        },
+        "Myofibroblast_Scar": {
+          "n_pairs": 12,
+          "mean_dz": 0.1269,
+          "median_dz": 0.3555,
+          "sd_dz": 1.2503,
+          "wilcoxon_p_z": 0.51855,
+          "paired_t_p_z": 0.73178,
+          "mean_dlog2": 0.2358,
+          "median_dlog2": 0.2448,
+          "wilcoxon_p_log2": 0.20361,
+          "n_neg": 5,
+          "n_pos": 7
+        },
+        "Apoptosis_Damage_pure": {
+          "n_pairs": 12,
+          "mean_dz": -0.4323,
+          "median_dz": -0.1773,
+          "sd_dz": 1.1112,
+          "wilcoxon_p_z": 0.33936,
+          "paired_t_p_z": 0.2049,
+          "mean_dlog2": -0.1539,
+          "median_dlog2": -0.2071,
+          "wilcoxon_p_log2": 0.30127,
+          "n_neg": 8,
+          "n_pos": 4,
+          "arm_fdr_q": 0.50904
+        }
+      },
+      "els_subcircuit_decomposition": {
+        "subcircuits": {
+          "ELS_Migration": {
+            "n_pairs": 12,
+            "mean_dz": -0.9585,
+            "median_dz": -0.8608,
+            "sd_dz": 0.8462,
+            "wilcoxon_p_z": 0.00244,
+            "paired_t_p_z": 0.00238,
+            "mean_dlog2": -1.5167,
+            "median_dlog2": -1.767,
+            "wilcoxon_p_log2": 0.00928,
+            "n_neg": 11,
+            "n_pos": 1,
+            "genes_present": [
+              "CXCL13",
+              "CCL19",
+              "CCL21"
+            ]
+          },
+          "ELS_Adhesion_Stroma": {
+            "n_pairs": 12,
+            "mean_dz": -1.571,
+            "median_dz": -1.2178,
+            "sd_dz": 1.3997,
+            "wilcoxon_p_z": 0.00098,
+            "paired_t_p_z": 0.00253,
+            "mean_dlog2": -0.774,
+            "median_dlog2": -0.6099,
+            "wilcoxon_p_log2": 0.00098,
+            "n_neg": 11,
+            "n_pos": 1,
+            "genes_present": [
+              "PDPN",
+              "ICAM1",
+              "VCAM1"
+            ]
+          },
+          "ELS_Survival_LT": {
+            "n_pairs": 12,
+            "mean_dz": -0.8464,
+            "median_dz": -0.914,
+            "sd_dz": 0.8214,
+            "wilcoxon_p_z": 0.01611,
+            "paired_t_p_z": 0.0044,
+            "mean_dlog2": -0.6741,
+            "median_dlog2": -0.7204,
+            "wilcoxon_p_log2": 0.00488,
+            "n_neg": 10,
+            "n_pos": 2,
+            "genes_present": [
+              "TNFSF13B",
+              "IL7",
+              "LTBR"
+            ]
+          },
+          "ELS_FAP_only": {
+            "n_pairs": 12,
+            "mean_dz": 0.2763,
+            "median_dz": 0.5457,
+            "sd_dz": 1.2902,
+            "wilcoxon_p_z": 0.33936,
+            "paired_t_p_z": 0.47378,
+            "mean_dlog2": 0.2239,
+            "median_dlog2": 0.4423,
+            "wilcoxon_p_log2": 0.33936,
+            "n_neg": 4,
+            "n_pos": 8,
+            "genes_present": [
+              "FAP"
+            ]
+          },
+          "ELS_common9": {
+            "n_pairs": 12,
+            "mean_dz": -0.9849,
+            "median_dz": -1.0466,
+            "sd_dz": 0.859,
+            "wilcoxon_p_z": 0.00244,
+            "paired_t_p_z": 0.00219,
+            "mean_dlog2": -0.8708,
+            "median_dlog2": -0.9792,
+            "wilcoxon_p_log2": 0.00342,
+            "n_neg": 11,
+            "n_pos": 1,
+            "genes_present": [
+              "PDPN",
+              "FAP",
+              "CXCL13",
+              "CCL19",
+              "CCL21",
+              "ICAM1",
+              "VCAM1",
+              "IL7",
+              "LTBR"
+            ]
+          }
+        },
+        "els_genes": {
+          "PDPN": {
+            "mean_dlog2": -0.5444,
+            "wilcoxon_p": 0.01611,
+            "n_neg": 9,
+            "n_pos": 3
+          },
+          "FAP": {
+            "mean_dlog2": 0.2239,
+            "wilcoxon_p": 0.33936,
+            "n_neg": 4,
+            "n_pos": 8
+          },
+          "CXCL13": {
+            "mean_dlog2": -2.4385,
+            "wilcoxon_p": 0.02686,
+            "n_neg": 9,
+            "n_pos": 3
+          },
+          "CCL19": {
+            "mean_dlog2": -1.6502,
+            "wilcoxon_p": 0.00342,
+            "n_neg": 10,
+            "n_pos": 2
+          },
+          "CCL21": {
+            "mean_dlog2": -0.4615,
+            "wilcoxon_p": 0.07715,
+            "n_neg": 8,
+            "n_pos": 4
+          },
+          "TNFSF13B": {
+            "mean_dlog2": -0.8338,
+            "wilcoxon_p": 0.03418,
+            "n_neg": 8,
+            "n_pos": 4
+          },
+          "ICAM1": {
+            "mean_dlog2": -0.671,
+            "wilcoxon_p": 0.00049,
+            "n_neg": 12,
+            "n_pos": 0
+          },
+          "VCAM1": {
+            "mean_dlog2": -1.1067,
+            "wilcoxon_p": 0.00146,
+            "n_neg": 11,
+            "n_pos": 1
+          },
+          "IL7": {
+            "mean_dlog2": -1.2119,
+            "wilcoxon_p": 0.00146,
+            "n_neg": 11,
+            "n_pos": 1
+          },
+          "LTBR": {
+            "mean_dlog2": 0.0234,
+            "wilcoxon_p": 0.56934,
+            "n_neg": 5,
+            "n_pos": 7
+          }
+        }
+      },
+      "delta_vs_dDAS28": {
+        "IFN_core": {
+          "spearman_dz_vs_dDAS28": 0.0699,
+          "p": 0.82902
+        },
+        "CD20_Bcell_target": {
+          "spearman_dz_vs_dDAS28": -0.4056,
+          "p": 0.19084
+        },
+        "Plasma_cell_longlived": {
+          "spearman_dz_vs_dDAS28": -0.1748,
+          "p": 0.58682
+        },
+        "Immunofibroblast_ELS_niche": {
+          "spearman_dz_vs_dDAS28": -0.1329,
+          "p": 0.6806
+        },
+        "Fibrosis_ECM_pure": {
+          "spearman_dz_vs_dDAS28": 0.4476,
+          "p": 0.14459
+        },
+        "Apoptosis_Damage_pure": {
+          "spearman_dz_vs_dDAS28": 0.1049,
+          "p": 0.74561
+        }
+      },
+      "baseline_S_Immune_vs_Scar_vs_dDAS28": {
+        "spearman_rho": 0.3497,
+        "p": 0.26524
+      },
+      "oldham_fibrosis": {
+        "rho": 0.4615,
+        "p": 0.13095
+      }
+    },
+    "Methotrexate": {
+      "cohort": "GSE45867",
+      "disease": "RA",
+      "organ": "Synovium",
+      "drug": "Methotrexate (W0->W12)",
+      "n_pairs": 8,
+      "mean_das_W0": 4.286,
+      "mean_das_W12": 3.657,
+      "n_das_drop_gt_1_2": 2,
+      "paired_W0_to_W12": {
+        "P_parenchyma": {
+          "n_pairs": 8,
+          "mean_dz": -0.3078,
+          "median_dz": -0.371,
+          "sd_dz": 0.6309,
+          "wilcoxon_p_z": 0.14844,
+          "paired_t_p_z": 0.21004,
+          "mean_dlog2": -0.1552,
+          "median_dlog2": -0.0748,
+          "wilcoxon_p_log2": 0.10938,
+          "n_neg": 7,
+          "n_pos": 1
+        },
+        "D_damage_fibrosis": {
+          "n_pairs": 8,
+          "mean_dz": -0.1496,
+          "median_dz": -0.0804,
+          "sd_dz": 0.9815,
+          "wilcoxon_p_z": 0.84375,
+          "paired_t_p_z": 0.67936,
+          "mean_dlog2": 0.0238,
+          "median_dlog2": 0.0573,
+          "wilcoxon_p_log2": 0.84375,
+          "n_neg": 5,
+          "n_pos": 3
+        },
+        "I_cyt_effector": {
+          "n_pairs": 8,
+          "mean_dz": -0.0278,
+          "median_dz": -0.0575,
+          "sd_dz": 0.4589,
+          "wilcoxon_p_z": 0.94531,
+          "paired_t_p_z": 0.86865,
+          "mean_dlog2": -0.0393,
+          "median_dlog2": 0.0146,
+          "wilcoxon_p_log2": 1.0,
+          "n_neg": 4,
+          "n_pos": 4
+        },
+        "I_reg_tolerance": {
+          "n_pairs": 8,
+          "mean_dz": -0.441,
+          "median_dz": -0.4973,
+          "sd_dz": 0.4685,
+          "wilcoxon_p_z": 0.05469,
+          "paired_t_p_z": 0.03236,
+          "mean_dlog2": -0.1524,
+          "median_dlog2": -0.1426,
+          "wilcoxon_p_log2": 0.00781,
+          "n_neg": 6,
+          "n_pos": 2
+        },
+        "IFN_core": {
+          "n_pairs": 8,
+          "mean_dz": -0.1987,
+          "median_dz": -0.2022,
+          "sd_dz": 0.8829,
+          "wilcoxon_p_z": 0.46094,
+          "paired_t_p_z": 0.54466,
+          "mean_dlog2": -0.0663,
+          "median_dlog2": -0.0789,
+          "wilcoxon_p_log2": 0.54688,
+          "n_neg": 6,
+          "n_pos": 2,
+          "arm_fdr_q": 0.82032
+        },
+        "CD20_Bcell_target": {
+          "n_pairs": 8,
+          "mean_dz": 0.2363,
+          "median_dz": 0.0454,
+          "sd_dz": 0.8546,
+          "wilcoxon_p_z": 0.54688,
+          "paired_t_p_z": 0.4598,
+          "mean_dlog2": 0.1107,
+          "median_dlog2": 0.0566,
+          "wilcoxon_p_log2": 0.38281,
+          "n_neg": 4,
+          "n_pos": 4,
+          "arm_fdr_q": 0.82032
+        },
+        "Plasma_cell_longlived": {
+          "n_pairs": 8,
+          "mean_dz": 0.0382,
+          "median_dz": 0.1457,
+          "sd_dz": 0.5082,
+          "wilcoxon_p_z": 0.46094,
+          "paired_t_p_z": 0.83777,
+          "mean_dlog2": 0.1977,
+          "median_dlog2": 0.3197,
+          "wilcoxon_p_log2": 0.19531,
+          "n_neg": 3,
+          "n_pos": 5,
+          "arm_fdr_q": 0.82032
+        },
+        "Immunofibroblast_ELS_niche": {
+          "n_pairs": 8,
+          "mean_dz": -0.4465,
+          "median_dz": -0.1708,
+          "sd_dz": 1.0514,
+          "wilcoxon_p_z": 0.46094,
+          "paired_t_p_z": 0.26879,
+          "mean_dlog2": -0.3325,
+          "median_dlog2": -0.1596,
+          "wilcoxon_p_log2": 0.46094,
+          "n_neg": 5,
+          "n_pos": 3,
+          "arm_fdr_q": 0.82032
+        },
+        "Fibrosis_ECM_pure": {
+          "n_pairs": 8,
+          "mean_dz": 0.0085,
+          "median_dz": 0.1625,
+          "sd_dz": 1.0412,
+          "wilcoxon_p_z": 0.94531,
+          "paired_t_p_z": 0.98226,
+          "mean_dlog2": 0.1086,
+          "median_dlog2": 0.1263,
+          "wilcoxon_p_log2": 0.54688,
+          "n_neg": 4,
+          "n_pos": 4,
+          "arm_fdr_q": 0.94531
+        },
+        "Myofibroblast_Scar": {
+          "n_pairs": 8,
+          "mean_dz": 0.1541,
+          "median_dz": 0.1932,
+          "sd_dz": 1.0232,
+          "wilcoxon_p_z": 0.74219,
+          "paired_t_p_z": 0.68292,
+          "mean_dlog2": 0.182,
+          "median_dlog2": 0.1493,
+          "wilcoxon_p_log2": 0.25,
+          "n_neg": 3,
+          "n_pos": 5
+        },
+        "Apoptosis_Damage_pure": {
+          "n_pairs": 8,
+          "mean_dz": -0.1067,
+          "median_dz": -0.1097,
+          "sd_dz": 0.886,
+          "wilcoxon_p_z": 0.74219,
+          "paired_t_p_z": 0.74334,
+          "mean_dlog2": -0.0021,
+          "median_dlog2": -0.0287,
+          "wilcoxon_p_log2": 0.64062,
+          "n_neg": 4,
+          "n_pos": 4,
+          "arm_fdr_q": 0.89063
+        }
+      },
+      "els_subcircuit_decomposition": {
+        "subcircuits": {
+          "ELS_Migration": {
+            "n_pairs": 8,
+            "mean_dz": -0.2564,
+            "median_dz": -0.0987,
+            "sd_dz": 0.4983,
+            "wilcoxon_p_z": 0.25,
+            "paired_t_p_z": 0.18896,
+            "mean_dlog2": -0.4571,
+            "median_dlog2": -0.0928,
+            "wilcoxon_p_log2": 0.10938,
+            "n_neg": 6,
+            "n_pos": 2,
+            "genes_present": [
+              "CXCL13",
+              "CCL19",
+              "CCL21"
+            ]
+          },
+          "ELS_Adhesion_Stroma": {
+            "n_pairs": 8,
+            "mean_dz": -0.9944,
+            "median_dz": 0.0016,
+            "sd_dz": 2.0521,
+            "wilcoxon_p_z": 0.64062,
+            "paired_t_p_z": 0.21285,
+            "mean_dlog2": -0.4177,
+            "median_dlog2": -0.0791,
+            "wilcoxon_p_log2": 0.38281,
+            "n_neg": 4,
+            "n_pos": 4,
+            "genes_present": [
+              "PDPN",
+              "ICAM1",
+              "VCAM1"
+            ]
+          },
+          "ELS_Survival_LT": {
+            "n_pairs": 8,
+            "mean_dz": -0.3315,
+            "median_dz": -0.2386,
+            "sd_dz": 0.9797,
+            "wilcoxon_p_z": 0.3125,
+            "paired_t_p_z": 0.37046,
+            "mean_dlog2": -0.29,
+            "median_dlog2": -0.042,
+            "wilcoxon_p_log2": 0.54688,
+            "n_neg": 5,
+            "n_pos": 3,
+            "genes_present": [
+              "TNFSF13B",
+              "IL7",
+              "LTBR"
+            ]
+          },
+          "ELS_FAP_only": {
+            "n_pairs": 8,
+            "mean_dz": 0.2821,
+            "median_dz": 0.886,
+            "sd_dz": 1.4518,
+            "wilcoxon_p_z": 0.84375,
+            "paired_t_p_z": 0.59968,
+            "mean_dlog2": 0.1694,
+            "median_dlog2": 0.5322,
+            "wilcoxon_p_log2": 0.84375,
+            "n_neg": 3,
+            "n_pos": 5,
+            "genes_present": [
+              "FAP"
+            ]
+          },
+          "ELS_common9": {
+            "n_pairs": 8,
+            "mean_dz": -0.4541,
+            "median_dz": -0.189,
+            "sd_dz": 1.0596,
+            "wilcoxon_p_z": 0.46094,
+            "paired_t_p_z": 0.26474,
+            "mean_dlog2": -0.3438,
+            "median_dlog2": -0.1768,
+            "wilcoxon_p_log2": 0.46094,
+            "n_neg": 5,
+            "n_pos": 3,
+            "genes_present": [
+              "PDPN",
+              "FAP",
+              "CXCL13",
+              "CCL19",
+              "CCL21",
+              "ICAM1",
+              "VCAM1",
+              "IL7",
+              "LTBR"
+            ]
+          }
+        },
+        "els_genes": {
+          "PDPN": {
+            "mean_dlog2": -0.3986,
+            "wilcoxon_p": 0.46094,
+            "n_neg": 5,
+            "n_pos": 3
+          },
+          "FAP": {
+            "mean_dlog2": 0.1694,
+            "wilcoxon_p": 0.84375,
+            "n_neg": 3,
+            "n_pos": 5
+          },
+          "CXCL13": {
+            "mean_dlog2": -0.5309,
+            "wilcoxon_p": 0.84375,
+            "n_neg": 4,
+            "n_pos": 4
+          },
+          "CCL19": {
+            "mean_dlog2": -0.6119,
+            "wilcoxon_p": 0.19531,
+            "n_neg": 6,
+            "n_pos": 2
+          },
+          "CCL21": {
+            "mean_dlog2": -0.2284,
+            "wilcoxon_p": 0.54688,
+            "n_neg": 5,
+            "n_pos": 3
+          },
+          "TNFSF13B": {
+            "mean_dlog2": -0.2308,
+            "wilcoxon_p": 0.54688,
+            "n_neg": 4,
+            "n_pos": 4
+          },
+          "ICAM1": {
+            "mean_dlog2": -0.3462,
+            "wilcoxon_p": 0.14844,
+            "n_neg": 5,
+            "n_pos": 3
+          },
+          "VCAM1": {
+            "mean_dlog2": -0.5084,
+            "wilcoxon_p": 0.54688,
+            "n_neg": 4,
+            "n_pos": 4
+          },
+          "IL7": {
+            "mean_dlog2": -0.6355,
+            "wilcoxon_p": 0.38281,
+            "n_neg": 4,
+            "n_pos": 4
+          },
+          "LTBR": {
+            "mean_dlog2": -0.0037,
+            "wilcoxon_p": 0.64062,
+            "n_neg": 5,
+            "n_pos": 3
+          }
+        }
+      },
+      "delta_vs_dDAS28": {
+        "IFN_core": {
+          "spearman_dz_vs_dDAS28": -0.1429,
+          "p": 0.73576
+        },
+        "CD20_Bcell_target": {
+          "spearman_dz_vs_dDAS28": -0.4048,
+          "p": 0.31989
+        },
+        "Plasma_cell_longlived": {
+          "spearman_dz_vs_dDAS28": 0.4286,
+          "p": 0.2894
+        },
+        "Immunofibroblast_ELS_niche": {
+          "spearman_dz_vs_dDAS28": 0.3571,
+          "p": 0.38512
+        },
+        "Fibrosis_ECM_pure": {
+          "spearman_dz_vs_dDAS28": 0.3333,
+          "p": 0.41975
+        },
+        "Apoptosis_Damage_pure": {
+          "spearman_dz_vs_dDAS28": 0.381,
+          "p": 0.35181
+        }
+      },
+      "baseline_S_Immune_vs_Scar_vs_dDAS28": {
+        "spearman_rho": -0.5714,
+        "p": 0.13896
+      },
+      "oldham_fibrosis": {
+        "rho": 0.2143,
+        "p": 0.61034
+      }
+    }
+  },
+  "GSE16879_IBD_IFX": {
+    "UC_Colon": {
+      "cohort": "GSE16879",
+      "disease_organ": "UC_Colon",
+      "drug": "Infliximab (Anti-TNF, W0->W4-6)",
+      "n_pairs": 24,
+      "n_responders": 8,
+      "n_nonresponders": 16,
+      "paired_all": {
+        "CD20_Bcell_target": {
+          "n_pairs": 24,
+          "mean_dz": -0.3396,
+          "median_dz": -0.3169,
+          "sd_dz": 0.7188,
+          "wilcoxon_p_z": 0.02913,
+          "paired_t_p_z": 0.02991,
+          "mean_dlog2": -0.5311,
+          "median_dlog2": -0.5359,
+          "wilcoxon_p_log2": 0.01504,
+          "n_neg": 15,
+          "n_pos": 9
+        },
+        "Plasma_cell_longlived": {
+          "n_pairs": 24,
+          "mean_dz": -0.9269,
+          "median_dz": -0.7222,
+          "sd_dz": 1.0343,
+          "wilcoxon_p_z": 0.00015,
+          "paired_t_p_z": 0.00021,
+          "mean_dlog2": -0.9299,
+          "median_dlog2": -0.8402,
+          "wilcoxon_p_log2": 0.00015,
+          "n_neg": 20,
+          "n_pos": 4
+        },
+        "IFN_core": {
+          "n_pairs": 24,
+          "mean_dz": -0.4836,
+          "median_dz": -0.3213,
+          "sd_dz": 1.0606,
+          "wilcoxon_p_z": 0.07379,
+          "paired_t_p_z": 0.0355,
+          "mean_dlog2": -0.3532,
+          "median_dlog2": -0.148,
+          "wilcoxon_p_log2": 0.0951,
+          "n_neg": 15,
+          "n_pos": 9
+        },
+        "Immunofibroblast_ELS_niche": {
+          "n_pairs": 24,
+          "mean_dz": -0.3876,
+          "median_dz": -0.3345,
+          "sd_dz": 0.7268,
+          "wilcoxon_p_z": 0.00652,
+          "paired_t_p_z": 0.01557,
+          "mean_dlog2": -0.5711,
+          "median_dlog2": -0.5045,
+          "wilcoxon_p_log2": 0.00225,
+          "n_neg": 17,
+          "n_pos": 7
+        },
+        "Apoptosis_Damage_pure": {
+          "n_pairs": 24,
+          "mean_dz": -0.6154,
+          "median_dz": -0.6019,
+          "sd_dz": 0.6445,
+          "wilcoxon_p_z": 0.00013,
+          "paired_t_p_z": 0.0001,
+          "mean_dlog2": -0.6059,
+          "median_dlog2": -0.5916,
+          "wilcoxon_p_log2": 0.00011,
+          "n_neg": 20,
+          "n_pos": 4
+        },
+        "Fibrosis_ECM_pure": {
+          "n_pairs": 24,
+          "mean_dz": -0.3667,
+          "median_dz": -0.2181,
+          "sd_dz": 0.922,
+          "wilcoxon_p_z": 0.03948,
+          "paired_t_p_z": 0.06366,
+          "mean_dlog2": -0.3776,
+          "median_dlog2": -0.1518,
+          "wilcoxon_p_log2": 0.06043,
+          "n_neg": 17,
+          "n_pos": 7
+        },
+        "Myofibroblast_Scar": {
+          "n_pairs": 24,
+          "mean_dz": -0.2133,
+          "median_dz": -0.0792,
+          "sd_dz": 0.8361,
+          "wilcoxon_p_z": 0.26434,
+          "paired_t_p_z": 0.22385,
+          "mean_dlog2": -0.2708,
+          "median_dlog2": -0.0542,
+          "wilcoxon_p_log2": 0.22919,
+          "n_neg": 15,
+          "n_pos": 9
+        },
+        "I_reg_tolerance": {
+          "n_pairs": 24,
+          "mean_dz": -0.2322,
+          "median_dz": -0.1175,
+          "sd_dz": 0.5978,
+          "wilcoxon_p_z": 0.07873,
+          "paired_t_p_z": 0.06961,
+          "mean_dlog2": -0.2047,
+          "median_dlog2": -0.1197,
+          "wilcoxon_p_log2": 0.12803,
+          "n_neg": 14,
+          "n_pos": 10
+        }
+      },
+      "paired_responders": {
+        "CD20_Bcell_target": {
+          "n_pairs": 8,
+          "mean_dz": -0.3257,
+          "median_dz": -0.2877,
+          "sd_dz": 0.686,
+          "wilcoxon_p_z": 0.25,
+          "paired_t_p_z": 0.22117,
+          "mean_dlog2": -0.5573,
+          "median_dlog2": -0.6938,
+          "wilcoxon_p_log2": 0.14844,
+          "n_neg": 5,
+          "n_pos": 3,
+          "arm_fdr_q": 0.25
+        },
+        "Plasma_cell_longlived": {
+          "n_pairs": 8,
+          "mean_dz": -1.3348,
+          "median_dz": -1.463,
+          "sd_dz": 0.7742,
+          "wilcoxon_p_z": 0.00781,
+          "paired_t_p_z": 0.0018,
+          "mean_dlog2": -1.3231,
+          "median_dlog2": -1.4419,
+          "wilcoxon_p_log2": 0.00781,
+          "n_neg": 8,
+          "n_pos": 0,
+          "arm_fdr_q": 0.02343
+        },
+        "IFN_core": {
+          "n_pairs": 8,
+          "mean_dz": -0.9061,
+          "median_dz": -0.9605,
+          "sd_dz": 0.7674,
+          "wilcoxon_p_z": 0.03906,
+          "paired_t_p_z": 0.01243,
+          "mean_dlog2": -0.5965,
+          "median_dlog2": -0.6325,
+          "wilcoxon_p_log2": 0.03906,
+          "n_neg": 7,
+          "n_pos": 1,
+          "arm_fdr_q": 0.07812
+        },
+        "Immunofibroblast_ELS_niche": {
+          "n_pairs": 8,
+          "mean_dz": -0.5159,
+          "median_dz": -0.3345,
+          "sd_dz": 0.6617,
+          "wilcoxon_p_z": 0.05469,
+          "paired_t_p_z": 0.06321,
+          "mean_dlog2": -0.7078,
+          "median_dlog2": -0.4374,
+          "wilcoxon_p_log2": 0.05469,
+          "n_neg": 6,
+          "n_pos": 2,
+          "arm_fdr_q": 0.08203
+        },
+        "Apoptosis_Damage_pure": {
+          "n_pairs": 8,
+          "mean_dz": -0.7603,
+          "median_dz": -0.5547,
+          "sd_dz": 0.6311,
+          "wilcoxon_p_z": 0.00781,
+          "paired_t_p_z": 0.01133,
+          "mean_dlog2": -0.718,
+          "median_dlog2": -0.579,
+          "wilcoxon_p_log2": 0.00781,
+          "n_neg": 8,
+          "n_pos": 0,
+          "arm_fdr_q": 0.02343
+        },
+        "Fibrosis_ECM_pure": {
+          "n_pairs": 8,
+          "mean_dz": -0.3763,
+          "median_dz": -0.31,
+          "sd_dz": 0.5019,
+          "wilcoxon_p_z": 0.07812,
+          "paired_t_p_z": 0.07165,
+          "mean_dlog2": -0.364,
+          "median_dlog2": -0.2394,
+          "wilcoxon_p_log2": 0.19531,
+          "n_neg": 6,
+          "n_pos": 2,
+          "arm_fdr_q": 0.09374
+        },
+        "Myofibroblast_Scar": {
+          "n_pairs": 8,
+          "mean_dz": -0.1238,
+          "median_dz": -0.1091,
+          "sd_dz": 0.4636,
+          "wilcoxon_p_z": 0.54688,
+          "paired_t_p_z": 0.4748,
+          "mean_dlog2": -0.1785,
+          "median_dlog2": -0.0399,
+          "wilcoxon_p_log2": 0.46094,
+          "n_neg": 4,
+          "n_pos": 4
+        },
+        "I_reg_tolerance": {
+          "n_pairs": 8,
+          "mean_dz": -0.3312,
+          "median_dz": -0.3899,
+          "sd_dz": 0.3552,
+          "wilcoxon_p_z": 0.03906,
+          "paired_t_p_z": 0.03354,
+          "mean_dlog2": -0.2796,
+          "median_dlog2": -0.4076,
+          "wilcoxon_p_log2": 0.10938,
+          "n_neg": 6,
+          "n_pos": 2
+        }
+      },
+      "paired_nonresponders": {
+        "CD20_Bcell_target": {
+          "n_pairs": 16,
+          "mean_dz": -0.3466,
+          "median_dz": -0.3169,
+          "sd_dz": 0.7566,
+          "wilcoxon_p_z": 0.07391,
+          "paired_t_p_z": 0.08685,
+          "mean_dlog2": -0.5181,
+          "median_dlog2": -0.4841,
+          "wilcoxon_p_log2": 0.05768,
+          "n_neg": 10,
+          "n_pos": 6,
+          "arm_fdr_q": 0.11087
+        },
+        "Plasma_cell_longlived": {
+          "n_pairs": 16,
+          "mean_dz": -0.7229,
+          "median_dz": -0.4846,
+          "sd_dz": 1.108,
+          "wilcoxon_p_z": 0.0155,
+          "paired_t_p_z": 0.01971,
+          "mean_dlog2": -0.7333,
+          "median_dlog2": -0.4489,
+          "wilcoxon_p_log2": 0.0155,
+          "n_neg": 12,
+          "n_pos": 4,
+          "arm_fdr_q": 0.0465
+        },
+        "IFN_core": {
+          "n_pairs": 16,
+          "mean_dz": -0.2724,
+          "median_dz": -0.0208,
+          "sd_dz": 1.1433,
+          "wilcoxon_p_z": 0.70572,
+          "paired_t_p_z": 0.3557,
+          "mean_dlog2": -0.2315,
+          "median_dlog2": 0.0641,
+          "wilcoxon_p_log2": 0.74356,
+          "n_neg": 8,
+          "n_pos": 8,
+          "arm_fdr_q": 0.70572
+        },
+        "Immunofibroblast_ELS_niche": {
+          "n_pairs": 16,
+          "mean_dz": -0.3234,
+          "median_dz": -0.3345,
+          "sd_dz": 0.7698,
+          "wilcoxon_p_z": 0.0654,
+          "paired_t_p_z": 0.11352,
+          "mean_dlog2": -0.5027,
+          "median_dlog2": -0.548,
+          "wilcoxon_p_log2": 0.02899,
+          "n_neg": 11,
+          "n_pos": 5,
+          "arm_fdr_q": 0.11087
+        },
+        "Apoptosis_Damage_pure": {
+          "n_pairs": 16,
+          "mean_dz": -0.543,
+          "median_dz": -0.6428,
+          "sd_dz": 0.6591,
+          "wilcoxon_p_z": 0.01099,
+          "paired_t_p_z": 0.0049,
+          "mean_dlog2": -0.5499,
+          "median_dlog2": -0.63,
+          "wilcoxon_p_log2": 0.00763,
+          "n_neg": 12,
+          "n_pos": 4,
+          "arm_fdr_q": 0.0465
+        },
+        "Fibrosis_ECM_pure": {
+          "n_pairs": 16,
+          "mean_dz": -0.3619,
+          "median_dz": -0.1355,
+          "sd_dz": 1.0889,
+          "wilcoxon_p_z": 0.17535,
+          "paired_t_p_z": 0.20359,
+          "mean_dlog2": -0.3843,
+          "median_dlog2": -0.1518,
+          "wilcoxon_p_log2": 0.14386,
+          "n_neg": 11,
+          "n_pos": 5,
+          "arm_fdr_q": 0.21042
+        },
+        "Myofibroblast_Scar": {
+          "n_pairs": 16,
+          "mean_dz": -0.2581,
+          "median_dz": -0.0792,
+          "sd_dz": 0.9824,
+          "wilcoxon_p_z": 0.37546,
+          "paired_t_p_z": 0.30991,
+          "mean_dlog2": -0.3169,
+          "median_dlog2": -0.0684,
+          "wilcoxon_p_log2": 0.34839,
+          "n_neg": 11,
+          "n_pos": 5
+        },
+        "I_reg_tolerance": {
+          "n_pairs": 16,
+          "mean_dz": -0.1827,
+          "median_dz": -0.0196,
+          "sd_dz": 0.6937,
+          "wilcoxon_p_z": 0.4332,
+          "paired_t_p_z": 0.30875,
+          "mean_dlog2": -0.1672,
+          "median_dlog2": -0.0321,
+          "wilcoxon_p_log2": 0.40375,
+          "n_neg": 8,
+          "n_pos": 8
+        }
+      },
+      "delta_resp_vs_nonresp": {
+        "CD20_Bcell_target": {
+          "resp_mean_dz": -0.3257,
+          "nonresp_mean_dz": -0.3466,
+          "mwu_exact_p": 0.88098
+        },
+        "Plasma_cell_longlived": {
+          "resp_mean_dz": -1.3348,
+          "nonresp_mean_dz": -0.7229,
+          "mwu_exact_p": 0.17193
+        },
+        "IFN_core": {
+          "resp_mean_dz": -0.9061,
+          "nonresp_mean_dz": -0.2724,
+          "mwu_exact_p": 0.05231
+        },
+        "Immunofibroblast_ELS_niche": {
+          "resp_mean_dz": -0.5159,
+          "nonresp_mean_dz": -0.3234,
+          "mwu_exact_p": 0.74172
+        },
+        "Apoptosis_Damage_pure": {
+          "resp_mean_dz": -0.7603,
+          "nonresp_mean_dz": -0.543,
+          "mwu_exact_p": 0.83396
+        },
+        "Fibrosis_ECM_pure": {
+          "resp_mean_dz": -0.3763,
+          "nonresp_mean_dz": -0.3619,
+          "mwu_exact_p": 0.6968
+        },
+        "Myofibroblast_Scar": {
+          "resp_mean_dz": -0.1238,
+          "nonresp_mean_dz": -0.2581,
+          "mwu_exact_p": 0.92844
+        },
+        "I_reg_tolerance": {
+          "resp_mean_dz": -0.3312,
+          "nonresp_mean_dz": -0.1827,
+          "mwu_exact_p": 0.48958
+        }
+      },
+      "baseline_resp_prediction": {
+        "CD20_Bcell_target": {
+          "auroc_higher_predicts_resp": 0.375,
+          "mwu_exact_p": 0.35028
+        },
+        "Plasma_cell_longlived": {
+          "auroc_higher_predicts_resp": 0.3125,
+          "mwu_exact_p": 0.15312
+        },
+        "IFN_core": {
+          "auroc_higher_predicts_resp": 0.25,
+          "mwu_exact_p": 0.05231
+        },
+        "Immunofibroblast_ELS_niche": {
+          "auroc_higher_predicts_resp": 0.1484,
+          "mwu_exact_p": 0.00451
+        },
+        "Apoptosis_Damage_pure": {
+          "auroc_higher_predicts_resp": 0.2656,
+          "mwu_exact_p": 0.07023
+        },
+        "Fibrosis_ECM_pure": {
+          "auroc_higher_predicts_resp": 0.2578,
+          "mwu_exact_p": 0.06074
+        },
+        "Myofibroblast_Scar": {
+          "auroc_higher_predicts_resp": 0.2891,
+          "mwu_exact_p": 0.10564
+        },
+        "I_reg_tolerance": {
+          "auroc_higher_predicts_resp": 0.2266,
+          "mwu_exact_p": 0.03243
+        }
+      },
+      "baseline_S_Immune_vs_Scar": {
+        "auroc": 0.4688,
+        "mwu_exact_p": 0.83396
+      },
+      "mucosal_composition_and_healthy_ctrl_responders": {
+        "n_controls": 6,
+        "modules": {
+          "Epithelium_core": {
+            "base_mean_z": 0.2026,
+            "post_mean_z": -0.3016,
+            "mean_dz": -0.5043,
+            "wilcoxon_p_dz": 0.00781,
+            "healthy_ctrl_mean_z": 0.3164,
+            "base_vs_ctrl_mwu_p": 0.662,
+            "post_vs_ctrl_mwu_p": 0.0293
+          },
+          "PanFib_Stromal_HK": {
+            "base_mean_z": -0.4436,
+            "post_mean_z": -1.0496,
+            "mean_dz": -0.606,
+            "wilcoxon_p_dz": 0.03906,
+            "healthy_ctrl_mean_z": -1.3773,
+            "base_vs_ctrl_mwu_p": 0.04262,
+            "post_vs_ctrl_mwu_p": 0.41359
+          },
+          "Fibrosis_ECM_pure": {
+            "base_mean_z": -0.3538,
+            "post_mean_z": -0.7301,
+            "mean_dz": -0.3763,
+            "wilcoxon_p_dz": 0.07812,
+            "healthy_ctrl_mean_z": -1.6645,
+            "base_vs_ctrl_mwu_p": 0.00799,
+            "post_vs_ctrl_mwu_p": 0.0293
+          }
+        },
+        "ecm_minus_panfib_hk_log2_shift": {
+          "mean_delta_log2_ratio": 0.176,
+          "wilcoxon_p": 0.14844
+        }
+      }
+    },
+    "CD_Colon": {
+      "cohort": "GSE16879",
+      "disease_organ": "CD_Colon",
+      "drug": "Infliximab (Anti-TNF, W0->W4-6)",
+      "n_pairs": 18,
+      "n_responders": 11,
+      "n_nonresponders": 7,
+      "paired_all": {
+        "CD20_Bcell_target": {
+          "n_pairs": 18,
+          "mean_dz": -0.2196,
+          "median_dz": -0.2397,
+          "sd_dz": 0.7641,
+          "wilcoxon_p_z": 0.36922,
+          "paired_t_p_z": 0.23933,
+          "mean_dlog2": -0.3231,
+          "median_dlog2": -0.3011,
+          "wilcoxon_p_log2": 0.32473,
+          "n_neg": 10,
+          "n_pos": 8
+        },
+        "Plasma_cell_longlived": {
+          "n_pairs": 18,
+          "mean_dz": -0.8094,
+          "median_dz": -0.7912,
+          "sd_dz": 0.8403,
+          "wilcoxon_p_z": 0.00084,
+          "paired_t_p_z": 0.00077,
+          "mean_dlog2": -0.686,
+          "median_dlog2": -0.6174,
+          "wilcoxon_p_log2": 0.00105,
+          "n_neg": 16,
+          "n_pos": 2
+        },
+        "IFN_core": {
+          "n_pairs": 18,
+          "mean_dz": -0.504,
+          "median_dz": -0.3822,
+          "sd_dz": 1.1322,
+          "wilcoxon_p_z": 0.11871,
+          "paired_t_p_z": 0.07612,
+          "mean_dlog2": -0.4543,
+          "median_dlog2": -0.3898,
+          "wilcoxon_p_log2": 0.16735,
+          "n_neg": 11,
+          "n_pos": 7
+        },
+        "Immunofibroblast_ELS_niche": {
+          "n_pairs": 18,
+          "mean_dz": -0.7658,
+          "median_dz": -0.833,
+          "sd_dz": 0.8348,
+          "wilcoxon_p_z": 0.00158,
+          "paired_t_p_z": 0.00117,
+          "mean_dlog2": -0.9049,
+          "median_dlog2": -1.0515,
+          "wilcoxon_p_log2": 0.00193,
+          "n_neg": 15,
+          "n_pos": 3
+        },
+        "Apoptosis_Damage_pure": {
+          "n_pairs": 18,
+          "mean_dz": -0.6088,
+          "median_dz": -0.6885,
+          "sd_dz": 0.7035,
+          "wilcoxon_p_z": 0.00193,
+          "paired_t_p_z": 0.00189,
+          "mean_dlog2": -0.5388,
+          "median_dlog2": -0.5227,
+          "wilcoxon_p_log2": 0.00084,
+          "n_neg": 15,
+          "n_pos": 3
+        },
+        "Fibrosis_ECM_pure": {
+          "n_pairs": 18,
+          "mean_dz": -0.4662,
+          "median_dz": -0.391,
+          "sd_dz": 0.7939,
+          "wilcoxon_p_z": 0.01823,
+          "paired_t_p_z": 0.02337,
+          "mean_dlog2": -0.5173,
+          "median_dlog2": -0.4651,
+          "wilcoxon_p_log2": 0.01823,
+          "n_neg": 13,
+          "n_pos": 5
+        },
+        "Myofibroblast_Scar": {
+          "n_pairs": 18,
+          "mean_dz": -0.3782,
+          "median_dz": -0.3844,
+          "sd_dz": 0.7175,
+          "wilcoxon_p_z": 0.03849,
+          "paired_t_p_z": 0.03904,
+          "mean_dlog2": -0.4401,
+          "median_dlog2": -0.4518,
+          "wilcoxon_p_log2": 0.03849,
+          "n_neg": 13,
+          "n_pos": 5
+        },
+        "I_reg_tolerance": {
+          "n_pairs": 18,
+          "mean_dz": -0.4654,
+          "median_dz": -0.5798,
+          "sd_dz": 0.7378,
+          "wilcoxon_p_z": 0.01041,
+          "paired_t_p_z": 0.01595,
+          "mean_dlog2": -0.3171,
+          "median_dlog2": -0.3836,
+          "wilcoxon_p_log2": 0.02081,
+          "n_neg": 14,
+          "n_pos": 4
+        }
+      },
+      "paired_responders": {
+        "CD20_Bcell_target": {
+          "n_pairs": 11,
+          "mean_dz": -0.2492,
+          "median_dz": -0.3692,
+          "sd_dz": 0.8887,
+          "wilcoxon_p_z": 0.6377,
+          "paired_t_p_z": 0.37424,
+          "mean_dlog2": -0.3766,
+          "median_dlog2": -0.3701,
+          "wilcoxon_p_log2": 0.57715,
+          "n_neg": 6,
+          "n_pos": 5,
+          "arm_fdr_q": 0.6377
+        },
+        "Plasma_cell_longlived": {
+          "n_pairs": 11,
+          "mean_dz": -1.1861,
+          "median_dz": -1.3809,
+          "sd_dz": 0.7079,
+          "wilcoxon_p_z": 0.00098,
+          "paired_t_p_z": 0.00024,
+          "mean_dlog2": -0.9862,
+          "median_dlog2": -1.2529,
+          "wilcoxon_p_log2": 0.00195,
+          "n_neg": 11,
+          "n_pos": 0,
+          "arm_fdr_q": 0.00294
+        },
+        "IFN_core": {
+          "n_pairs": 11,
+          "mean_dz": -0.816,
+          "median_dz": -0.4883,
+          "sd_dz": 1.1548,
+          "wilcoxon_p_z": 0.04199,
+          "paired_t_p_z": 0.04109,
+          "mean_dlog2": -0.7938,
+          "median_dlog2": -0.5793,
+          "wilcoxon_p_log2": 0.05371,
+          "n_neg": 8,
+          "n_pos": 3,
+          "arm_fdr_q": 0.05039
+        },
+        "Immunofibroblast_ELS_niche": {
+          "n_pairs": 11,
+          "mean_dz": -1.1289,
+          "median_dz": -1.2932,
+          "sd_dz": 0.5083,
+          "wilcoxon_p_z": 0.00098,
+          "paired_t_p_z": 2e-05,
+          "mean_dlog2": -1.2778,
+          "median_dlog2": -1.491,
+          "wilcoxon_p_log2": 0.00098,
+          "n_neg": 11,
+          "n_pos": 0,
+          "arm_fdr_q": 0.00294
+        },
+        "Apoptosis_Damage_pure": {
+          "n_pairs": 11,
+          "mean_dz": -0.8341,
+          "median_dz": -0.6965,
+          "sd_dz": 0.6666,
+          "wilcoxon_p_z": 0.00293,
+          "paired_t_p_z": 0.00198,
+          "mean_dlog2": -0.7222,
+          "median_dlog2": -0.652,
+          "wilcoxon_p_log2": 0.00195,
+          "n_neg": 10,
+          "n_pos": 1,
+          "arm_fdr_q": 0.00439
+        },
+        "Fibrosis_ECM_pure": {
+          "n_pairs": 11,
+          "mean_dz": -0.7445,
+          "median_dz": -0.5983,
+          "sd_dz": 0.6415,
+          "wilcoxon_p_z": 0.00195,
+          "paired_t_p_z": 0.00322,
+          "mean_dlog2": -0.8198,
+          "median_dlog2": -0.6483,
+          "wilcoxon_p_log2": 0.00195,
+          "n_neg": 10,
+          "n_pos": 1,
+          "arm_fdr_q": 0.0039
+        },
+        "Myofibroblast_Scar": {
+          "n_pairs": 11,
+          "mean_dz": -0.67,
+          "median_dz": -0.5859,
+          "sd_dz": 0.5805,
+          "wilcoxon_p_z": 0.00488,
+          "paired_t_p_z": 0.00333,
+          "mean_dlog2": -0.7466,
+          "median_dlog2": -0.6132,
+          "wilcoxon_p_log2": 0.00488,
+          "n_neg": 10,
+          "n_pos": 1
+        },
+        "I_reg_tolerance": {
+          "n_pairs": 11,
+          "mean_dz": -0.794,
+          "median_dz": -0.7625,
+          "sd_dz": 0.4914,
+          "wilcoxon_p_z": 0.00195,
+          "paired_t_p_z": 0.00032,
+          "mean_dlog2": -0.5571,
+          "median_dlog2": -0.4869,
+          "wilcoxon_p_log2": 0.00293,
+          "n_neg": 10,
+          "n_pos": 1
+        }
+      },
+      "paired_nonresponders": {
+        "CD20_Bcell_target": {
+          "n_pairs": 7,
+          "mean_dz": -0.1731,
+          "median_dz": -0.1214,
+          "sd_dz": 0.5777,
+          "wilcoxon_p_z": 0.57812,
+          "paired_t_p_z": 0.4581,
+          "mean_dlog2": -0.239,
+          "median_dlog2": -0.2321,
+          "wilcoxon_p_log2": 0.46875,
+          "n_neg": 4,
+          "n_pos": 3,
+          "arm_fdr_q": 0.9375
+        },
+        "Plasma_cell_longlived": {
+          "n_pairs": 7,
+          "mean_dz": -0.2176,
+          "median_dz": -0.1835,
+          "sd_dz": 0.7047,
+          "wilcoxon_p_z": 0.46875,
+          "paired_t_p_z": 0.44526,
+          "mean_dlog2": -0.2142,
+          "median_dlog2": -0.2316,
+          "wilcoxon_p_log2": 0.46875,
+          "n_neg": 5,
+          "n_pos": 2,
+          "arm_fdr_q": 0.9375
+        },
+        "IFN_core": {
+          "n_pairs": 7,
+          "mean_dz": -0.0137,
+          "median_dz": 0.0531,
+          "sd_dz": 0.9749,
+          "wilcoxon_p_z": 0.9375,
+          "paired_t_p_z": 0.97151,
+          "mean_dlog2": 0.0793,
+          "median_dlog2": 0.0205,
+          "wilcoxon_p_log2": 0.6875,
+          "n_neg": 3,
+          "n_pos": 4,
+          "arm_fdr_q": 0.9375
+        },
+        "Immunofibroblast_ELS_niche": {
+          "n_pairs": 7,
+          "mean_dz": -0.1953,
+          "median_dz": -0.0222,
+          "sd_dz": 0.9603,
+          "wilcoxon_p_z": 0.6875,
+          "paired_t_p_z": 0.60995,
+          "mean_dlog2": -0.3189,
+          "median_dlog2": -0.0848,
+          "wilcoxon_p_log2": 0.57812,
+          "n_neg": 4,
+          "n_pos": 3,
+          "arm_fdr_q": 0.9375
+        },
+        "Apoptosis_Damage_pure": {
+          "n_pairs": 7,
+          "mean_dz": -0.2549,
+          "median_dz": -0.0867,
+          "sd_dz": 0.6498,
+          "wilcoxon_p_z": 0.29688,
+          "paired_t_p_z": 0.33941,
+          "mean_dlog2": -0.2505,
+          "median_dlog2": -0.164,
+          "wilcoxon_p_log2": 0.21875,
+          "n_neg": 5,
+          "n_pos": 2,
+          "arm_fdr_q": 0.9375
+        },
+        "Fibrosis_ECM_pure": {
+          "n_pairs": 7,
+          "mean_dz": -0.0288,
+          "median_dz": 0.0856,
+          "sd_dz": 0.8571,
+          "wilcoxon_p_z": 0.9375,
+          "paired_t_p_z": 0.93212,
+          "mean_dlog2": -0.042,
+          "median_dlog2": 0.1266,
+          "wilcoxon_p_log2": 0.9375,
+          "n_neg": 3,
+          "n_pos": 4,
+          "arm_fdr_q": 0.9375
+        },
+        "Myofibroblast_Scar": {
+          "n_pairs": 7,
+          "mean_dz": 0.0804,
+          "median_dz": 0.1805,
+          "sd_dz": 0.7039,
+          "wilcoxon_p_z": 0.8125,
+          "paired_t_p_z": 0.77268,
+          "mean_dlog2": 0.0416,
+          "median_dlog2": 0.1821,
+          "wilcoxon_p_log2": 0.9375,
+          "n_neg": 3,
+          "n_pos": 4
+        },
+        "I_reg_tolerance": {
+          "n_pairs": 7,
+          "mean_dz": 0.0511,
+          "median_dz": -0.0883,
+          "sd_dz": 0.7941,
+          "wilcoxon_p_z": 0.9375,
+          "paired_t_p_z": 0.87048,
+          "mean_dlog2": 0.0599,
+          "median_dlog2": -0.033,
+          "wilcoxon_p_log2": 1.0,
+          "n_neg": 4,
+          "n_pos": 3
+        }
+      },
+      "delta_resp_vs_nonresp": {
+        "CD20_Bcell_target": {
+          "resp_mean_dz": -0.2492,
+          "nonresp_mean_dz": -0.1731,
+          "mwu_exact_p": 0.9298
+        },
+        "Plasma_cell_longlived": {
+          "resp_mean_dz": -1.1861,
+          "nonresp_mean_dz": -0.2176,
+          "mwu_exact_p": 0.02042
+        },
+        "IFN_core": {
+          "resp_mean_dz": -0.816,
+          "nonresp_mean_dz": -0.0137,
+          "mwu_exact_p": 0.12594
+        },
+        "Immunofibroblast_ELS_niche": {
+          "resp_mean_dz": -1.1289,
+          "nonresp_mean_dz": -0.1953,
+          "mwu_exact_p": 0.03457
+        },
+        "Apoptosis_Damage_pure": {
+          "resp_mean_dz": -0.8341,
+          "nonresp_mean_dz": -0.2549,
+          "mwu_exact_p": 0.06926
+        },
+        "Fibrosis_ECM_pure": {
+          "resp_mean_dz": -0.7445,
+          "nonresp_mean_dz": -0.0288,
+          "mwu_exact_p": 0.08534
+        },
+        "Myofibroblast_Scar": {
+          "resp_mean_dz": -0.67,
+          "nonresp_mean_dz": 0.0804,
+          "mwu_exact_p": 0.04412
+        },
+        "I_reg_tolerance": {
+          "resp_mean_dz": -0.794,
+          "nonresp_mean_dz": 0.0511,
+          "mwu_exact_p": 0.02042
+        }
+      },
+      "baseline_resp_prediction": {
+        "CD20_Bcell_target": {
+          "auroc_higher_predicts_resp": 0.2338,
+          "mwu_exact_p": 0.06926
+        },
+        "Plasma_cell_longlived": {
+          "auroc_higher_predicts_resp": 0.1948,
+          "mwu_exact_p": 0.03457
+        },
+        "IFN_core": {
+          "auroc_higher_predicts_resp": 0.2857,
+          "mwu_exact_p": 0.15089
+        },
+        "Immunofibroblast_ELS_niche": {
+          "auroc_higher_predicts_resp": 0.0909,
+          "mwu_exact_p": 0.00283
+        },
+        "Apoptosis_Damage_pure": {
+          "auroc_higher_predicts_resp": 0.0,
+          "mwu_exact_p": 6e-05
+        },
+        "Fibrosis_ECM_pure": {
+          "auroc_higher_predicts_resp": 0.0909,
+          "mwu_exact_p": 0.00283
+        },
+        "Myofibroblast_Scar": {
+          "auroc_higher_predicts_resp": 0.0779,
+          "mwu_exact_p": 0.00189
+        },
+        "I_reg_tolerance": {
+          "auroc_higher_predicts_resp": 0.1558,
+          "mwu_exact_p": 0.0154
+        }
+      },
+      "baseline_S_Immune_vs_Scar": {
+        "auroc": 0.6104,
+        "mwu_exact_p": 0.47895
+      },
+      "mucosal_composition_and_healthy_ctrl_responders": {
+        "n_controls": 6,
+        "modules": {
+          "Epithelium_core": {
+            "base_mean_z": 0.1014,
+            "post_mean_z": 0.1525,
+            "mean_dz": 0.0512,
+            "wilcoxon_p_dz": 0.96582,
+            "healthy_ctrl_mean_z": 0.3988,
+            "base_vs_ctrl_mwu_p": 0.21606,
+            "post_vs_ctrl_mwu_p": 0.52489
+          },
+          "PanFib_Stromal_HK": {
+            "base_mean_z": -0.4583,
+            "post_mean_z": -1.057,
+            "mean_dz": -0.5986,
+            "wilcoxon_p_dz": 0.00098,
+            "healthy_ctrl_mean_z": -0.9951,
+            "base_vs_ctrl_mwu_p": 0.12153,
+            "post_vs_ctrl_mwu_p": 1.0
+          },
+          "Fibrosis_ECM_pure": {
+            "base_mean_z": -0.3818,
+            "post_mean_z": -1.1262,
+            "mean_dz": -0.7445,
+            "wilcoxon_p_dz": 0.00195,
+            "healthy_ctrl_mean_z": -1.2635,
+            "base_vs_ctrl_mwu_p": 0.01034,
+            "post_vs_ctrl_mwu_p": 0.30107
+          }
+        },
+        "ecm_minus_panfib_hk_log2_shift": {
+          "mean_delta_log2_ratio": -0.1999,
+          "wilcoxon_p": 0.41309
+        }
+      }
+    },
+    "CD_Ileum": {
+      "cohort": "GSE16879",
+      "disease_organ": "CD_Ileum",
+      "drug": "Infliximab (Anti-TNF, W0->W4-6)",
+      "n_pairs": 18,
+      "n_responders": 8,
+      "n_nonresponders": 10,
+      "paired_all": {
+        "CD20_Bcell_target": {
+          "n_pairs": 18,
+          "mean_dz": -0.6039,
+          "median_dz": -0.613,
+          "sd_dz": 0.6344,
+          "wilcoxon_p_z": 0.00053,
+          "paired_t_p_z": 0.00085,
+          "mean_dlog2": -0.6163,
+          "median_dlog2": -0.5804,
+          "wilcoxon_p_log2": 0.00042,
+          "n_neg": 15,
+          "n_pos": 3
+        },
+        "Plasma_cell_longlived": {
+          "n_pairs": 18,
+          "mean_dz": -0.577,
+          "median_dz": -0.5754,
+          "sd_dz": 0.4515,
+          "wilcoxon_p_z": 8e-05,
+          "paired_t_p_z": 5e-05,
+          "mean_dlog2": -0.5485,
+          "median_dlog2": -0.6083,
+          "wilcoxon_p_log2": 1e-05,
+          "n_neg": 16,
+          "n_pos": 2
+        },
+        "IFN_core": {
+          "n_pairs": 18,
+          "mean_dz": 0.3318,
+          "median_dz": 0.1683,
+          "sd_dz": 1.3318,
+          "wilcoxon_p_z": 0.49508,
+          "paired_t_p_z": 0.3053,
+          "mean_dlog2": 0.1449,
+          "median_dlog2": 0.0799,
+          "wilcoxon_p_log2": 0.83173,
+          "n_neg": 7,
+          "n_pos": 11
+        },
+        "Immunofibroblast_ELS_niche": {
+          "n_pairs": 18,
+          "mean_dz": -0.5072,
+          "median_dz": -0.4342,
+          "sd_dz": 0.403,
+          "wilcoxon_p_z": 2e-05,
+          "paired_t_p_z": 5e-05,
+          "mean_dlog2": -0.8418,
+          "median_dlog2": -0.6447,
+          "wilcoxon_p_log2": 2e-05,
+          "n_neg": 17,
+          "n_pos": 1
+        },
+        "Apoptosis_Damage_pure": {
+          "n_pairs": 18,
+          "mean_dz": -0.3541,
+          "median_dz": -0.3156,
+          "sd_dz": 0.5066,
+          "wilcoxon_p_z": 0.01203,
+          "paired_t_p_z": 0.00866,
+          "mean_dlog2": -0.497,
+          "median_dlog2": -0.441,
+          "wilcoxon_p_log2": 0.00033,
+          "n_neg": 14,
+          "n_pos": 4
+        },
+        "Fibrosis_ECM_pure": {
+          "n_pairs": 18,
+          "mean_dz": -0.3609,
+          "median_dz": -0.334,
+          "sd_dz": 0.5437,
+          "wilcoxon_p_z": 0.01823,
+          "paired_t_p_z": 0.0119,
+          "mean_dlog2": -0.3824,
+          "median_dlog2": -0.3871,
+          "wilcoxon_p_log2": 0.01203,
+          "n_neg": 13,
+          "n_pos": 5
+        },
+        "Myofibroblast_Scar": {
+          "n_pairs": 18,
+          "mean_dz": -0.1842,
+          "median_dz": -0.1967,
+          "sd_dz": 0.5961,
+          "wilcoxon_p_z": 0.22875,
+          "paired_t_p_z": 0.20734,
+          "mean_dlog2": -0.2462,
+          "median_dlog2": -0.2507,
+          "wilcoxon_p_log2": 0.11871,
+          "n_neg": 12,
+          "n_pos": 6
+        },
+        "I_reg_tolerance": {
+          "n_pairs": 18,
+          "mean_dz": -0.3076,
+          "median_dz": -0.2637,
+          "sd_dz": 0.3862,
+          "wilcoxon_p_z": 0.00336,
+          "paired_t_p_z": 0.00357,
+          "mean_dlog2": -0.2655,
+          "median_dlog2": -0.2098,
+          "wilcoxon_p_log2": 0.00658,
+          "n_neg": 15,
+          "n_pos": 3
+        }
+      },
+      "paired_responders": {
+        "CD20_Bcell_target": {
+          "n_pairs": 8,
+          "mean_dz": -0.698,
+          "median_dz": -0.6348,
+          "sd_dz": 0.546,
+          "wilcoxon_p_z": 0.01562,
+          "paired_t_p_z": 0.00856,
+          "mean_dlog2": -0.7386,
+          "median_dlog2": -0.6939,
+          "wilcoxon_p_log2": 0.01562,
+          "n_neg": 7,
+          "n_pos": 1,
+          "arm_fdr_q": 0.03124
+        },
+        "Plasma_cell_longlived": {
+          "n_pairs": 8,
+          "mean_dz": -0.7286,
+          "median_dz": -0.7143,
+          "sd_dz": 0.5232,
+          "wilcoxon_p_z": 0.01562,
+          "paired_t_p_z": 0.00561,
+          "mean_dlog2": -0.7075,
+          "median_dlog2": -0.6939,
+          "wilcoxon_p_log2": 0.00781,
+          "n_neg": 7,
+          "n_pos": 1,
+          "arm_fdr_q": 0.03124
+        },
+        "IFN_core": {
+          "n_pairs": 8,
+          "mean_dz": 0.2707,
+          "median_dz": 0.2622,
+          "sd_dz": 0.8455,
+          "wilcoxon_p_z": 0.25,
+          "paired_t_p_z": 0.39533,
+          "mean_dlog2": 0.1335,
+          "median_dlog2": 0.1218,
+          "wilcoxon_p_log2": 0.19531,
+          "n_neg": 2,
+          "n_pos": 6,
+          "arm_fdr_q": 0.25
+        },
+        "Immunofibroblast_ELS_niche": {
+          "n_pairs": 8,
+          "mean_dz": -0.727,
+          "median_dz": -0.6953,
+          "sd_dz": 0.4705,
+          "wilcoxon_p_z": 0.00781,
+          "paired_t_p_z": 0.00327,
+          "mean_dlog2": -1.1645,
+          "median_dlog2": -1.0463,
+          "wilcoxon_p_log2": 0.00781,
+          "n_neg": 8,
+          "n_pos": 0,
+          "arm_fdr_q": 0.03124
+        },
+        "Apoptosis_Damage_pure": {
+          "n_pairs": 8,
+          "mean_dz": -0.3205,
+          "median_dz": -0.2817,
+          "sd_dz": 0.5137,
+          "wilcoxon_p_z": 0.25,
+          "paired_t_p_z": 0.12097,
+          "mean_dlog2": -0.5463,
+          "median_dlog2": -0.4689,
+          "wilcoxon_p_log2": 0.02344,
+          "n_neg": 6,
+          "n_pos": 2,
+          "arm_fdr_q": 0.25
+        },
+        "Fibrosis_ECM_pure": {
+          "n_pairs": 8,
+          "mean_dz": -0.6326,
+          "median_dz": -0.7421,
+          "sd_dz": 0.4984,
+          "wilcoxon_p_z": 0.02344,
+          "paired_t_p_z": 0.00886,
+          "mean_dlog2": -0.6438,
+          "median_dlog2": -0.6945,
+          "wilcoxon_p_log2": 0.02344,
+          "n_neg": 7,
+          "n_pos": 1,
+          "arm_fdr_q": 0.03516
+        },
+        "Myofibroblast_Scar": {
+          "n_pairs": 8,
+          "mean_dz": -0.3395,
+          "median_dz": -0.1967,
+          "sd_dz": 0.5459,
+          "wilcoxon_p_z": 0.19531,
+          "paired_t_p_z": 0.12199,
+          "mean_dlog2": -0.4243,
+          "median_dlog2": -0.3239,
+          "wilcoxon_p_log2": 0.10938,
+          "n_neg": 6,
+          "n_pos": 2
+        },
+        "I_reg_tolerance": {
+          "n_pairs": 8,
+          "mean_dz": -0.3462,
+          "median_dz": -0.328,
+          "sd_dz": 0.407,
+          "wilcoxon_p_z": 0.07812,
+          "paired_t_p_z": 0.04703,
+          "mean_dlog2": -0.2745,
+          "median_dlog2": -0.2499,
+          "wilcoxon_p_log2": 0.10938,
+          "n_neg": 7,
+          "n_pos": 1
+        }
+      },
+      "paired_nonresponders": {
+        "CD20_Bcell_target": {
+          "n_pairs": 10,
+          "mean_dz": -0.5286,
+          "median_dz": -0.2228,
+          "sd_dz": 0.717,
+          "wilcoxon_p_z": 0.01953,
+          "paired_t_p_z": 0.04464,
+          "mean_dlog2": -0.5185,
+          "median_dlog2": -0.2777,
+          "wilcoxon_p_log2": 0.01953,
+          "n_neg": 8,
+          "n_pos": 2,
+          "arm_fdr_q": 0.03906
+        },
+        "Plasma_cell_longlived": {
+          "n_pairs": 10,
+          "mean_dz": -0.4558,
+          "median_dz": -0.4657,
+          "sd_dz": 0.368,
+          "wilcoxon_p_z": 0.00586,
+          "paired_t_p_z": 0.00353,
+          "mean_dlog2": -0.4212,
+          "median_dlog2": -0.471,
+          "wilcoxon_p_log2": 0.00195,
+          "n_neg": 9,
+          "n_pos": 1,
+          "arm_fdr_q": 0.01758
+        },
+        "IFN_core": {
+          "n_pairs": 10,
+          "mean_dz": 0.3807,
+          "median_dz": -0.068,
+          "sd_dz": 1.6699,
+          "wilcoxon_p_z": 1.0,
+          "paired_t_p_z": 0.48922,
+          "mean_dlog2": 0.1541,
+          "median_dlog2": -0.1835,
+          "wilcoxon_p_log2": 0.76953,
+          "n_neg": 5,
+          "n_pos": 5,
+          "arm_fdr_q": 1.0
+        },
+        "Immunofibroblast_ELS_niche": {
+          "n_pairs": 10,
+          "mean_dz": -0.3313,
+          "median_dz": -0.2832,
+          "sd_dz": 0.2392,
+          "wilcoxon_p_z": 0.00391,
+          "paired_t_p_z": 0.00177,
+          "mean_dlog2": -0.5837,
+          "median_dlog2": -0.4281,
+          "wilcoxon_p_log2": 0.00391,
+          "n_neg": 9,
+          "n_pos": 1,
+          "arm_fdr_q": 0.01758
+        },
+        "Apoptosis_Damage_pure": {
+          "n_pairs": 10,
+          "mean_dz": -0.3811,
+          "median_dz": -0.3495,
+          "sd_dz": 0.527,
+          "wilcoxon_p_z": 0.02734,
+          "paired_t_p_z": 0.04803,
+          "mean_dlog2": -0.4575,
+          "median_dlog2": -0.441,
+          "wilcoxon_p_log2": 0.00977,
+          "n_neg": 8,
+          "n_pos": 2,
+          "arm_fdr_q": 0.04101
+        },
+        "Fibrosis_ECM_pure": {
+          "n_pairs": 10,
+          "mean_dz": -0.1435,
+          "median_dz": -0.141,
+          "sd_dz": 0.4969,
+          "wilcoxon_p_z": 0.49219,
+          "paired_t_p_z": 0.38509,
+          "mean_dlog2": -0.1733,
+          "median_dlog2": -0.168,
+          "wilcoxon_p_log2": 0.375,
+          "n_neg": 6,
+          "n_pos": 4,
+          "arm_fdr_q": 0.59063
+        },
+        "Myofibroblast_Scar": {
+          "n_pairs": 10,
+          "mean_dz": -0.0599,
+          "median_dz": -0.2014,
+          "sd_dz": 0.6331,
+          "wilcoxon_p_z": 0.76953,
+          "paired_t_p_z": 0.77153,
+          "mean_dlog2": -0.1037,
+          "median_dlog2": -0.1658,
+          "wilcoxon_p_log2": 0.69531,
+          "n_neg": 6,
+          "n_pos": 4
+        },
+        "I_reg_tolerance": {
+          "n_pairs": 10,
+          "mean_dz": -0.2767,
+          "median_dz": -0.2514,
+          "sd_dz": 0.388,
+          "wilcoxon_p_z": 0.02734,
+          "paired_t_p_z": 0.05058,
+          "mean_dlog2": -0.2582,
+          "median_dlog2": -0.1806,
+          "wilcoxon_p_log2": 0.04883,
+          "n_neg": 8,
+          "n_pos": 2
+        }
+      },
+      "delta_resp_vs_nonresp": {
+        "CD20_Bcell_target": {
+          "resp_mean_dz": -0.698,
+          "nonresp_mean_dz": -0.5286,
+          "mwu_exact_p": 0.31542
+        },
+        "Plasma_cell_longlived": {
+          "resp_mean_dz": -0.7286,
+          "nonresp_mean_dz": -0.4558,
+          "mwu_exact_p": 0.14571
+        },
+        "IFN_core": {
+          "resp_mean_dz": 0.2707,
+          "nonresp_mean_dz": 0.3807,
+          "mwu_exact_p": 0.69647
+        },
+        "Immunofibroblast_ELS_niche": {
+          "resp_mean_dz": -0.727,
+          "nonresp_mean_dz": -0.3313,
+          "mwu_exact_p": 0.0676
+        },
+        "Apoptosis_Damage_pure": {
+          "resp_mean_dz": -0.3205,
+          "nonresp_mean_dz": -0.3811,
+          "mwu_exact_p": 0.69647
+        },
+        "Fibrosis_ECM_pure": {
+          "resp_mean_dz": -0.6326,
+          "nonresp_mean_dz": -0.1435,
+          "mwu_exact_p": 0.05453
+        },
+        "Myofibroblast_Scar": {
+          "resp_mean_dz": -0.3395,
+          "nonresp_mean_dz": -0.0599,
+          "mwu_exact_p": 0.51479
+        },
+        "I_reg_tolerance": {
+          "resp_mean_dz": -0.3462,
+          "nonresp_mean_dz": -0.2767,
+          "mwu_exact_p": 0.63344
+        }
+      },
+      "baseline_resp_prediction": {
+        "CD20_Bcell_target": {
+          "auroc_higher_predicts_resp": 0.5,
+          "mwu_exact_p": 1.0
+        },
+        "Plasma_cell_longlived": {
+          "auroc_higher_predicts_resp": 0.225,
+          "mwu_exact_p": 0.05453
+        },
+        "IFN_core": {
+          "auroc_higher_predicts_resp": 0.3875,
+          "mwu_exact_p": 0.45976
+        },
+        "Immunofibroblast_ELS_niche": {
+          "auroc_higher_predicts_resp": 0.4,
+          "mwu_exact_p": 0.51479
+        },
+        "Apoptosis_Damage_pure": {
+          "auroc_higher_predicts_resp": 0.4125,
+          "mwu_exact_p": 0.5726
+        },
+        "Fibrosis_ECM_pure": {
+          "auroc_higher_predicts_resp": 0.3,
+          "mwu_exact_p": 0.17281
+        },
+        "Myofibroblast_Scar": {
+          "auroc_higher_predicts_resp": 0.2625,
+          "mwu_exact_p": 0.1011
+        },
+        "I_reg_tolerance": {
+          "auroc_higher_predicts_resp": 0.2625,
+          "mwu_exact_p": 0.1011
+        }
+      },
+      "baseline_S_Immune_vs_Scar": {
+        "auroc": 0.5875,
+        "mwu_exact_p": 0.5726
+      },
+      "mucosal_composition_and_healthy_ctrl_responders": {
+        "n_controls": 6,
+        "modules": {
+          "Epithelium_core": {
+            "base_mean_z": 0.0268,
+            "post_mean_z": 0.2121,
+            "mean_dz": 0.1853,
+            "wilcoxon_p_dz": 0.14844,
+            "healthy_ctrl_mean_z": -0.5006,
+            "base_vs_ctrl_mwu_p": 0.0293,
+            "post_vs_ctrl_mwu_p": 0.00799
+          },
+          "PanFib_Stromal_HK": {
+            "base_mean_z": -0.3633,
+            "post_mean_z": -1.045,
+            "mean_dz": -0.6817,
+            "wilcoxon_p_dz": 0.03906,
+            "healthy_ctrl_mean_z": -0.9421,
+            "base_vs_ctrl_mwu_p": 0.22844,
+            "post_vs_ctrl_mwu_p": 0.94972
+          },
+          "Fibrosis_ECM_pure": {
+            "base_mean_z": -0.3019,
+            "post_mean_z": -0.9345,
+            "mean_dz": -0.6326,
+            "wilcoxon_p_dz": 0.02344,
+            "healthy_ctrl_mean_z": -1.1972,
+            "base_vs_ctrl_mwu_p": 0.00466,
+            "post_vs_ctrl_mwu_p": 0.28238
+          }
+        },
+        "ecm_minus_panfib_hk_log2_shift": {
+          "mean_delta_log2_ratio": -0.093,
+          "wilcoxon_p": 0.94531
+        }
+      }
+    }
+  },
+  "GSE73661_UC_VDZ_IFX_PBO": {
+    "VDZ": {
+      "n_baseline": 41,
+      "intervals": {
+        "W0_to_W6": {
+          "n_pairs": 27,
+          "n_healed_mayo01": 6,
+          "n_not_healed_mayo23": 21,
+          "paired_all": {
+            "CD20_Bcell_target": {
+              "n_pairs": 27,
+              "mean_dz": -0.1293,
+              "median_dz": -0.0887,
+              "sd_dz": 0.9183,
+              "wilcoxon_p_z": 0.42702,
+              "paired_t_p_z": 0.47101,
+              "mean_dlog2": -0.1039,
+              "median_dlog2": -0.0561,
+              "wilcoxon_p_log2": 0.39974,
+              "n_neg": 16,
+              "n_pos": 11
+            },
+            "Plasma_cell_longlived": {
+              "n_pairs": 27,
+              "mean_dz": -0.2251,
+              "median_dz": -0.0856,
+              "sd_dz": 0.8985,
+              "wilcoxon_p_z": 0.30119,
+              "paired_t_p_z": 0.20443,
+              "mean_dlog2": -0.1904,
+              "median_dlog2": -0.0884,
+              "wilcoxon_p_log2": 0.26867,
+              "n_neg": 15,
+              "n_pos": 12
+            },
+            "IFN_core": {
+              "n_pairs": 27,
+              "mean_dz": -0.4325,
+              "median_dz": -0.1557,
+              "sd_dz": 0.7795,
+              "wilcoxon_p_z": 0.00889,
+              "paired_t_p_z": 0.00781,
+              "mean_dlog2": -0.2321,
+              "median_dlog2": -0.1617,
+              "wilcoxon_p_log2": 0.02,
+              "n_neg": 20,
+              "n_pos": 7
+            },
+            "Immunofibroblast_ELS_niche": {
+              "n_pairs": 27,
+              "mean_dz": -0.1215,
+              "median_dz": -0.0482,
+              "sd_dz": 0.5954,
+              "wilcoxon_p_z": 0.24834,
+              "paired_t_p_z": 0.29877,
+              "mean_dlog2": -0.055,
+              "median_dlog2": -0.0661,
+              "wilcoxon_p_log2": 0.45532,
+              "n_neg": 15,
+              "n_pos": 12
+            },
+            "Apoptosis_Damage_pure": {
+              "n_pairs": 27,
+              "mean_dz": -0.1256,
+              "median_dz": -0.026,
+              "sd_dz": 0.4493,
+              "wilcoxon_p_z": 0.31257,
+              "paired_t_p_z": 0.15834,
+              "mean_dlog2": -0.1075,
+              "median_dlog2": -0.1,
+              "wilcoxon_p_log2": 0.16235,
+              "n_neg": 14,
+              "n_pos": 13
+            },
+            "Fibrosis_ECM_pure": {
+              "n_pairs": 27,
+              "mean_dz": -0.0419,
+              "median_dz": -0.2431,
+              "sd_dz": 0.9966,
+              "wilcoxon_p_z": 0.71398,
+              "paired_t_p_z": 0.8286,
+              "mean_dlog2": -0.0041,
+              "median_dlog2": -0.1057,
+              "wilcoxon_p_log2": 0.7496,
+              "n_neg": 15,
+              "n_pos": 12
+            },
+            "Myofibroblast_Scar": {
+              "n_pairs": 27,
+              "mean_dz": 0.0154,
+              "median_dz": -0.2287,
+              "sd_dz": 1.0356,
+              "wilcoxon_p_z": 0.91531,
+              "paired_t_p_z": 0.93891,
+              "mean_dlog2": 0.0165,
+              "median_dlog2": -0.1777,
+              "wilcoxon_p_log2": 0.87792,
+              "n_neg": 14,
+              "n_pos": 13
+            }
+          },
+          "paired_healed": {
+            "CD20_Bcell_target": {
+              "n_pairs": 6,
+              "mean_dz": 0.0017,
+              "median_dz": 0.2138,
+              "sd_dz": 0.6494,
+              "wilcoxon_p_z": 1.0,
+              "paired_t_p_z": 0.99525,
+              "mean_dlog2": 0.0796,
+              "median_dlog2": 0.4047,
+              "wilcoxon_p_log2": 0.84375,
+              "n_neg": 3,
+              "n_pos": 3,
+              "arm_fdr_q": 1.0
+            },
+            "Plasma_cell_longlived": {
+              "n_pairs": 6,
+              "mean_dz": -0.6851,
+              "median_dz": -0.8625,
+              "sd_dz": 0.9789,
+              "wilcoxon_p_z": 0.21875,
+              "paired_t_p_z": 0.14712,
+              "mean_dlog2": -0.5089,
+              "median_dlog2": -0.7318,
+              "wilcoxon_p_log2": 0.21875,
+              "n_neg": 4,
+              "n_pos": 2,
+              "arm_fdr_q": 0.4375
+            },
+            "IFN_core": {
+              "n_pairs": 6,
+              "mean_dz": -1.0515,
+              "median_dz": -1.12,
+              "sd_dz": 0.7003,
+              "wilcoxon_p_z": 0.0625,
+              "paired_t_p_z": 0.01433,
+              "mean_dlog2": -0.5616,
+              "median_dlog2": -0.5971,
+              "wilcoxon_p_log2": 0.0625,
+              "n_neg": 5,
+              "n_pos": 1,
+              "arm_fdr_q": 0.375
+            },
+            "Immunofibroblast_ELS_niche": {
+              "n_pairs": 6,
+              "mean_dz": -0.1551,
+              "median_dz": 0.0001,
+              "sd_dz": 0.3104,
+              "wilcoxon_p_z": 0.84375,
+              "paired_t_p_z": 0.27542,
+              "mean_dlog2": -0.054,
+              "median_dlog2": 0.0332,
+              "wilcoxon_p_log2": 1.0,
+              "n_neg": 3,
+              "n_pos": 3,
+              "arm_fdr_q": 1.0
+            },
+            "Apoptosis_Damage_pure": {
+              "n_pairs": 6,
+              "mean_dz": -0.3234,
+              "median_dz": -0.4287,
+              "sd_dz": 0.5303,
+              "wilcoxon_p_z": 0.15625,
+              "paired_t_p_z": 0.1955,
+              "mean_dlog2": -0.2278,
+              "median_dlog2": -0.254,
+              "wilcoxon_p_log2": 0.21875,
+              "n_neg": 5,
+              "n_pos": 1,
+              "arm_fdr_q": 0.4375
+            },
+            "Fibrosis_ECM_pure": {
+              "n_pairs": 6,
+              "mean_dz": -0.1837,
+              "median_dz": -0.2983,
+              "sd_dz": 0.494,
+              "wilcoxon_p_z": 0.4375,
+              "paired_t_p_z": 0.40422,
+              "mean_dlog2": -0.0948,
+              "median_dlog2": -0.1934,
+              "wilcoxon_p_log2": 0.6875,
+              "n_neg": 4,
+              "n_pos": 2,
+              "arm_fdr_q": 0.65625
+            },
+            "Myofibroblast_Scar": {
+              "n_pairs": 6,
+              "mean_dz": -0.0877,
+              "median_dz": -0.2062,
+              "sd_dz": 0.6429,
+              "wilcoxon_p_z": 0.84375,
+              "paired_t_p_z": 0.75172,
+              "mean_dlog2": -0.0777,
+              "median_dlog2": -0.2004,
+              "wilcoxon_p_log2": 0.84375,
+              "n_neg": 3,
+              "n_pos": 3
+            }
+          },
+          "paired_not_healed": {
+            "CD20_Bcell_target": {
+              "n_pairs": 21,
+              "mean_dz": -0.1667,
+              "median_dz": -0.101,
+              "sd_dz": 0.9921,
+              "wilcoxon_p_z": 0.39258,
+              "paired_t_p_z": 0.45032,
+              "mean_dlog2": -0.1564,
+              "median_dlog2": -0.1115,
+              "wilcoxon_p_log2": 0.27221,
+              "n_neg": 13,
+              "n_pos": 8,
+              "arm_fdr_q": 0.78516
+            },
+            "Plasma_cell_longlived": {
+              "n_pairs": 21,
+              "mean_dz": -0.0937,
+              "median_dz": -0.017,
+              "sd_dz": 0.8534,
+              "wilcoxon_p_z": 0.75929,
+              "paired_t_p_z": 0.62054,
+              "mean_dlog2": -0.0994,
+              "median_dlog2": -0.072,
+              "wilcoxon_p_log2": 0.5854,
+              "n_neg": 11,
+              "n_pos": 10,
+              "arm_fdr_q": 0.91869
+            },
+            "IFN_core": {
+              "n_pairs": 21,
+              "mean_dz": -0.2556,
+              "median_dz": -0.0735,
+              "sd_dz": 0.7207,
+              "wilcoxon_p_z": 0.13728,
+              "paired_t_p_z": 0.1198,
+              "mean_dlog2": -0.138,
+              "median_dlog2": -0.0645,
+              "wilcoxon_p_log2": 0.22899,
+              "n_neg": 15,
+              "n_pos": 6,
+              "arm_fdr_q": 0.78516
+            },
+            "Immunofibroblast_ELS_niche": {
+              "n_pairs": 21,
+              "mean_dz": -0.1119,
+              "median_dz": -0.0679,
+              "sd_dz": 0.6605,
+              "wilcoxon_p_z": 0.37372,
+              "paired_t_p_z": 0.44675,
+              "mean_dlog2": -0.0553,
+              "median_dlog2": -0.0821,
+              "wilcoxon_p_log2": 0.4948,
+              "n_neg": 12,
+              "n_pos": 9,
+              "arm_fdr_q": 0.78516
+            },
+            "Apoptosis_Damage_pure": {
+              "n_pairs": 21,
+              "mean_dz": -0.0691,
+              "median_dz": 0.0295,
+              "sd_dz": 0.4207,
+              "wilcoxon_p_z": 0.91869,
+              "paired_t_p_z": 0.46059,
+              "mean_dlog2": -0.0732,
+              "median_dlog2": -0.0737,
+              "wilcoxon_p_log2": 0.41198,
+              "n_neg": 9,
+              "n_pos": 12,
+              "arm_fdr_q": 0.91869
+            },
+            "Fibrosis_ECM_pure": {
+              "n_pairs": 21,
+              "mean_dz": -0.0015,
+              "median_dz": -0.1698,
+              "sd_dz": 1.1057,
+              "wilcoxon_p_z": 0.91869,
+              "paired_t_p_z": 0.99526,
+              "mean_dlog2": 0.0219,
+              "median_dlog2": -0.1057,
+              "wilcoxon_p_log2": 0.91869,
+              "n_neg": 11,
+              "n_pos": 10,
+              "arm_fdr_q": 0.91869
+            },
+            "Myofibroblast_Scar": {
+              "n_pairs": 21,
+              "mean_dz": 0.0449,
+              "median_dz": -0.2287,
+              "sd_dz": 1.1344,
+              "wilcoxon_p_z": 1.0,
+              "paired_t_p_z": 0.8579,
+              "mean_dlog2": 0.0434,
+              "median_dlog2": -0.1777,
+              "wilcoxon_p_log2": 0.97286,
+              "n_neg": 11,
+              "n_pos": 10
+            }
+          },
+          "delta_healed_vs_not": {
+            "CD20_Bcell_target": {
+              "healed_mean_dz": 0.0017,
+              "not_healed_mean_dz": -0.1667,
+              "mwu_exact_p": 0.47616
+            },
+            "Plasma_cell_longlived": {
+              "healed_mean_dz": -0.6851,
+              "not_healed_mean_dz": -0.0937,
+              "mwu_exact_p": 0.23887
+            },
+            "IFN_core": {
+              "healed_mean_dz": -1.0515,
+              "not_healed_mean_dz": -0.2556,
+              "mwu_exact_p": 0.03051
+            },
+            "Immunofibroblast_ELS_niche": {
+              "healed_mean_dz": -0.1551,
+              "not_healed_mean_dz": -0.1119,
+              "mwu_exact_p": 0.97737
+            },
+            "Apoptosis_Damage_pure": {
+              "healed_mean_dz": -0.3234,
+              "not_healed_mean_dz": -0.0691,
+              "mwu_exact_p": 0.17516
+            },
+            "Fibrosis_ECM_pure": {
+              "healed_mean_dz": -0.1837,
+              "not_healed_mean_dz": -0.0015,
+              "mwu_exact_p": 0.93214
+            },
+            "Myofibroblast_Scar": {
+              "healed_mean_dz": -0.0877,
+              "not_healed_mean_dz": 0.0449,
+              "mwu_exact_p": 0.97737
+            }
+          }
+        },
+        "W0_to_W52": {
+          "n_pairs": 19,
+          "n_healed_mayo01": 13,
+          "n_not_healed_mayo23": 6,
+          "paired_all": {
+            "CD20_Bcell_target": {
+              "n_pairs": 19,
+              "mean_dz": -0.4198,
+              "median_dz": -0.759,
+              "sd_dz": 1.0516,
+              "wilcoxon_p_z": 0.12319,
+              "paired_t_p_z": 0.09889,
+              "mean_dlog2": -0.4155,
+              "median_dlog2": -0.7011,
+              "wilcoxon_p_log2": 0.1564,
+              "n_neg": 13,
+              "n_pos": 6
+            },
+            "Plasma_cell_longlived": {
+              "n_pairs": 19,
+              "mean_dz": -0.8215,
+              "median_dz": -1.0715,
+              "sd_dz": 1.1598,
+              "wilcoxon_p_z": 0.00714,
+              "paired_t_p_z": 0.00635,
+              "mean_dlog2": -0.6315,
+              "median_dlog2": -0.848,
+              "wilcoxon_p_log2": 0.01236,
+              "n_neg": 15,
+              "n_pos": 4
+            },
+            "IFN_core": {
+              "n_pairs": 19,
+              "mean_dz": -0.6393,
+              "median_dz": -0.6194,
+              "sd_dz": 0.9059,
+              "wilcoxon_p_z": 0.00458,
+              "paired_t_p_z": 0.00651,
+              "mean_dlog2": -0.3134,
+              "median_dlog2": -0.2558,
+              "wilcoxon_p_log2": 0.01236,
+              "n_neg": 16,
+              "n_pos": 3
+            },
+            "Immunofibroblast_ELS_niche": {
+              "n_pairs": 19,
+              "mean_dz": -0.6034,
+              "median_dz": -0.7994,
+              "sd_dz": 0.7613,
+              "wilcoxon_p_z": 0.00392,
+              "paired_t_p_z": 0.00283,
+              "mean_dlog2": -0.5651,
+              "median_dlog2": -0.903,
+              "wilcoxon_p_log2": 0.02299,
+              "n_neg": 16,
+              "n_pos": 3
+            },
+            "Apoptosis_Damage_pure": {
+              "n_pairs": 19,
+              "mean_dz": -0.2322,
+              "median_dz": -0.3071,
+              "sd_dz": 0.562,
+              "wilcoxon_p_z": 0.07988,
+              "paired_t_p_z": 0.08844,
+              "mean_dlog2": -0.3406,
+              "median_dlog2": -0.3367,
+              "wilcoxon_p_log2": 0.01597,
+              "n_neg": 12,
+              "n_pos": 7
+            },
+            "Fibrosis_ECM_pure": {
+              "n_pairs": 19,
+              "mean_dz": -0.5967,
+              "median_dz": -0.5737,
+              "sd_dz": 1.1873,
+              "wilcoxon_p_z": 0.07283,
+              "paired_t_p_z": 0.04188,
+              "mean_dlog2": -0.4353,
+              "median_dlog2": -0.4054,
+              "wilcoxon_p_log2": 0.09551,
+              "n_neg": 14,
+              "n_pos": 5
+            },
+            "Myofibroblast_Scar": {
+              "n_pairs": 19,
+              "mean_dz": -0.3977,
+              "median_dz": -0.2791,
+              "sd_dz": 1.1736,
+              "wilcoxon_p_z": 0.13362,
+              "paired_t_p_z": 0.15695,
+              "mean_dlog2": -0.3823,
+              "median_dlog2": -0.2609,
+              "wilcoxon_p_log2": 0.13362,
+              "n_neg": 13,
+              "n_pos": 6
+            }
+          },
+          "paired_healed": {
+            "CD20_Bcell_target": {
+              "n_pairs": 13,
+              "mean_dz": -0.6437,
+              "median_dz": -0.9252,
+              "sd_dz": 1.05,
+              "wilcoxon_p_z": 0.05737,
+              "paired_t_p_z": 0.04724,
+              "mean_dlog2": -0.6785,
+              "median_dlog2": -0.9825,
+              "wilcoxon_p_log2": 0.04785,
+              "n_neg": 9,
+              "n_pos": 4,
+              "arm_fdr_q": 0.05737
+            },
+            "Plasma_cell_longlived": {
+              "n_pairs": 13,
+              "mean_dz": -1.388,
+              "median_dz": -1.6028,
+              "sd_dz": 0.7463,
+              "wilcoxon_p_z": 0.00024,
+              "paired_t_p_z": 2e-05,
+              "mean_dlog2": -1.0663,
+              "median_dlog2": -1.2534,
+              "wilcoxon_p_log2": 0.00073,
+              "n_neg": 13,
+              "n_pos": 0,
+              "arm_fdr_q": 0.00144
+            },
+            "IFN_core": {
+              "n_pairs": 13,
+              "mean_dz": -0.8291,
+              "median_dz": -0.6819,
+              "sd_dz": 0.8111,
+              "wilcoxon_p_z": 0.00464,
+              "paired_t_p_z": 0.00312,
+              "mean_dlog2": -0.4137,
+              "median_dlog2": -0.3628,
+              "wilcoxon_p_log2": 0.0105,
+              "n_neg": 11,
+              "n_pos": 2,
+              "arm_fdr_q": 0.00696
+            },
+            "Immunofibroblast_ELS_niche": {
+              "n_pairs": 13,
+              "mean_dz": -0.8916,
+              "median_dz": -1.0741,
+              "sd_dz": 0.5154,
+              "wilcoxon_p_z": 0.00049,
+              "paired_t_p_z": 4e-05,
+              "mean_dlog2": -0.8509,
+              "median_dlog2": -1.0978,
+              "wilcoxon_p_log2": 0.0061,
+              "n_neg": 12,
+              "n_pos": 1,
+              "arm_fdr_q": 0.00147
+            },
+            "Apoptosis_Damage_pure": {
+              "n_pairs": 13,
+              "mean_dz": -0.4868,
+              "median_dz": -0.3804,
+              "sd_dz": 0.39,
+              "wilcoxon_p_z": 0.00122,
+              "paired_t_p_z": 0.00073,
+              "mean_dlog2": -0.5644,
+              "median_dlog2": -0.6231,
+              "wilcoxon_p_log2": 0.00171,
+              "n_neg": 11,
+              "n_pos": 2,
+              "arm_fdr_q": 0.00244
+            },
+            "Fibrosis_ECM_pure": {
+              "n_pairs": 13,
+              "mean_dz": -1.0522,
+              "median_dz": -0.8603,
+              "sd_dz": 1.0612,
+              "wilcoxon_p_z": 0.0061,
+              "paired_t_p_z": 0.00382,
+              "mean_dlog2": -0.8078,
+              "median_dlog2": -0.6262,
+              "wilcoxon_p_log2": 0.00806,
+              "n_neg": 12,
+              "n_pos": 1,
+              "arm_fdr_q": 0.00732
+            },
+            "Myofibroblast_Scar": {
+              "n_pairs": 13,
+              "mean_dz": -0.7893,
+              "median_dz": -0.5819,
+              "sd_dz": 1.1362,
+              "wilcoxon_p_z": 0.01343,
+              "paired_t_p_z": 0.02766,
+              "mean_dlog2": -0.7603,
+              "median_dlog2": -0.5387,
+              "wilcoxon_p_log2": 0.01343,
+              "n_neg": 11,
+              "n_pos": 2
+            }
+          },
+          "paired_not_healed": {
+            "CD20_Bcell_target": {
+              "n_pairs": 6,
+              "mean_dz": 0.0653,
+              "median_dz": -0.1395,
+              "sd_dz": 0.9604,
+              "wilcoxon_p_z": 1.0,
+              "paired_t_p_z": 0.87429,
+              "mean_dlog2": 0.1543,
+              "median_dlog2": -0.0719,
+              "wilcoxon_p_log2": 0.84375,
+              "n_neg": 4,
+              "n_pos": 2,
+              "arm_fdr_q": 1.0
+            },
+            "Plasma_cell_longlived": {
+              "n_pairs": 6,
+              "mean_dz": 0.4061,
+              "median_dz": 0.5855,
+              "sd_dz": 0.9289,
+              "wilcoxon_p_z": 0.3125,
+              "paired_t_p_z": 0.33321,
+              "mean_dlog2": 0.3106,
+              "median_dlog2": 0.5072,
+              "wilcoxon_p_log2": 0.3125,
+              "n_neg": 2,
+              "n_pos": 4,
+              "arm_fdr_q": 0.625
+            },
+            "IFN_core": {
+              "n_pairs": 6,
+              "mean_dz": -0.228,
+              "median_dz": -0.2556,
+              "sd_dz": 1.0388,
+              "wilcoxon_p_z": 0.4375,
+              "paired_t_p_z": 0.61384,
+              "mean_dlog2": -0.096,
+              "median_dlog2": -0.0789,
+              "wilcoxon_p_log2": 0.5625,
+              "n_neg": 5,
+              "n_pos": 1,
+              "arm_fdr_q": 0.65625
+            },
+            "Immunofibroblast_ELS_niche": {
+              "n_pairs": 6,
+              "mean_dz": 0.0211,
+              "median_dz": -0.1166,
+              "sd_dz": 0.8745,
+              "wilcoxon_p_z": 1.0,
+              "paired_t_p_z": 0.95516,
+              "mean_dlog2": 0.0541,
+              "median_dlog2": -0.0121,
+              "wilcoxon_p_log2": 1.0,
+              "n_neg": 4,
+              "n_pos": 2,
+              "arm_fdr_q": 1.0
+            },
+            "Apoptosis_Damage_pure": {
+              "n_pairs": 6,
+              "mean_dz": 0.3194,
+              "median_dz": 0.2817,
+              "sd_dz": 0.4879,
+              "wilcoxon_p_z": 0.21875,
+              "paired_t_p_z": 0.16972,
+              "mean_dlog2": 0.1443,
+              "median_dlog2": 0.0594,
+              "wilcoxon_p_log2": 0.6875,
+              "n_neg": 1,
+              "n_pos": 5,
+              "arm_fdr_q": 0.625
+            },
+            "Fibrosis_ECM_pure": {
+              "n_pairs": 6,
+              "mean_dz": 0.3904,
+              "median_dz": 0.411,
+              "sd_dz": 0.8142,
+              "wilcoxon_p_z": 0.3125,
+              "paired_t_p_z": 0.29311,
+              "mean_dlog2": 0.3716,
+              "median_dlog2": 0.4014,
+              "wilcoxon_p_log2": 0.3125,
+              "n_neg": 2,
+              "n_pos": 4,
+              "arm_fdr_q": 0.625
+            },
+            "Myofibroblast_Scar": {
+              "n_pairs": 6,
+              "mean_dz": 0.4509,
+              "median_dz": 0.464,
+              "sd_dz": 0.7727,
+              "wilcoxon_p_z": 0.3125,
+              "paired_t_p_z": 0.21226,
+              "mean_dlog2": 0.4367,
+              "median_dlog2": 0.4498,
+              "wilcoxon_p_log2": 0.3125,
+              "n_neg": 2,
+              "n_pos": 4
+            }
+          },
+          "delta_healed_vs_not": {
+            "CD20_Bcell_target": {
+              "healed_mean_dz": -0.6437,
+              "not_healed_mean_dz": 0.0653,
+              "mwu_exact_p": 0.17912
+            },
+            "Plasma_cell_longlived": {
+              "healed_mean_dz": -1.388,
+              "not_healed_mean_dz": 0.4061,
+              "mwu_exact_p": 0.00221
+            },
+            "IFN_core": {
+              "healed_mean_dz": -0.8291,
+              "not_healed_mean_dz": -0.228,
+              "mwu_exact_p": 0.36761
+            },
+            "Immunofibroblast_ELS_niche": {
+              "healed_mean_dz": -0.8916,
+              "not_healed_mean_dz": 0.0211,
+              "mwu_exact_p": 0.01246
+            },
+            "Apoptosis_Damage_pure": {
+              "healed_mean_dz": -0.4868,
+              "not_healed_mean_dz": 0.3194,
+              "mwu_exact_p": 0.00472
+            },
+            "Fibrosis_ECM_pure": {
+              "healed_mean_dz": -1.0522,
+              "not_healed_mean_dz": 0.3904,
+              "mwu_exact_p": 0.00663
+            },
+            "Myofibroblast_Scar": {
+              "healed_mean_dz": -0.7893,
+              "not_healed_mean_dz": 0.4509,
+              "mwu_exact_p": 0.02853
+            }
+          },
+          "baseline_S_Immune_vs_Scar": {
+            "auroc": 0.5897,
+            "mwu_exact_p": 0.57887
+          },
+          "mucosal_composition_and_healthy_ctrl_healed": {
+            "n_controls": 12,
+            "modules": {
+              "Epithelium_core": {
+                "base_mean_z": 0.2534,
+                "post_mean_z": 0.084,
+                "mean_dz": -0.1694,
+                "wilcoxon_p_dz": 0.14648,
+                "healthy_ctrl_mean_z": 0.1658,
+                "base_vs_ctrl_mwu_p": 0.18607,
+                "post_vs_ctrl_mwu_p": 0.61141
+              },
+              "PanFib_Stromal_HK": {
+                "base_mean_z": -0.2087,
+                "post_mean_z": -1.1479,
+                "mean_dz": -0.9392,
+                "wilcoxon_p_dz": 0.00464,
+                "healthy_ctrl_mean_z": -1.6456,
+                "base_vs_ctrl_mwu_p": 4e-05,
+                "post_vs_ctrl_mwu_p": 0.00798
+              },
+              "Fibrosis_ECM_pure": {
+                "base_mean_z": -0.1784,
+                "post_mean_z": -1.2307,
+                "mean_dz": -1.0522,
+                "wilcoxon_p_dz": 0.0061,
+                "healthy_ctrl_mean_z": -2.0799,
+                "base_vs_ctrl_mwu_p": 0.0,
+                "post_vs_ctrl_mwu_p": 0.00076
+              }
+            },
+            "ecm_minus_panfib_hk_log2_shift": {
+              "mean_delta_log2_ratio": 0.0251,
+              "wilcoxon_p": 0.6355
+            }
+          }
+        }
+      }
+    },
+    "IFX": {
+      "n_baseline": 23,
+      "intervals": {
+        "W0_to_W4_W6": {
+          "n_pairs": 23,
+          "n_healed_mayo01": 8,
+          "n_not_healed_mayo23": 15,
+          "paired_all": {
+            "CD20_Bcell_target": {
+              "n_pairs": 23,
+              "mean_dz": -0.4987,
+              "median_dz": -0.4129,
+              "sd_dz": 0.94,
+              "wilcoxon_p_z": 0.01487,
+              "paired_t_p_z": 0.01849,
+              "mean_dlog2": -0.5163,
+              "median_dlog2": -0.4148,
+              "wilcoxon_p_log2": 0.01631,
+              "n_neg": 17,
+              "n_pos": 6
+            },
+            "Plasma_cell_longlived": {
+              "n_pairs": 23,
+              "mean_dz": -1.1522,
+              "median_dz": -1.18,
+              "sd_dz": 1.1722,
+              "wilcoxon_p_z": 0.0003,
+              "paired_t_p_z": 0.00011,
+              "mean_dlog2": -0.6801,
+              "median_dlog2": -0.7053,
+              "wilcoxon_p_log2": 0.00025,
+              "n_neg": 20,
+              "n_pos": 3
+            },
+            "IFN_core": {
+              "n_pairs": 23,
+              "mean_dz": -0.4741,
+              "median_dz": -0.3038,
+              "sd_dz": 1.1561,
+              "wilcoxon_p_z": 0.09175,
+              "paired_t_p_z": 0.06198,
+              "mean_dlog2": -0.2089,
+              "median_dlog2": -0.1815,
+              "wilcoxon_p_log2": 0.11143,
+              "n_neg": 15,
+              "n_pos": 8
+            },
+            "Immunofibroblast_ELS_niche": {
+              "n_pairs": 23,
+              "mean_dz": -0.5427,
+              "median_dz": -0.595,
+              "sd_dz": 0.7219,
+              "wilcoxon_p_z": 0.00074,
+              "paired_t_p_z": 0.00157,
+              "mean_dlog2": -0.4428,
+              "median_dlog2": -0.4745,
+              "wilcoxon_p_log2": 0.00434,
+              "n_neg": 20,
+              "n_pos": 3
+            },
+            "Apoptosis_Damage_pure": {
+              "n_pairs": 23,
+              "mean_dz": -0.6295,
+              "median_dz": -0.5583,
+              "sd_dz": 0.6891,
+              "wilcoxon_p_z": 0.00025,
+              "paired_t_p_z": 0.00024,
+              "mean_dlog2": -0.5192,
+              "median_dlog2": -0.4589,
+              "wilcoxon_p_log2": 0.00011,
+              "n_neg": 18,
+              "n_pos": 5
+            },
+            "Fibrosis_ECM_pure": {
+              "n_pairs": 23,
+              "mean_dz": -0.5612,
+              "median_dz": -0.309,
+              "sd_dz": 1.2172,
+              "wilcoxon_p_z": 0.01787,
+              "paired_t_p_z": 0.03773,
+              "mean_dlog2": -0.3507,
+              "median_dlog2": -0.1619,
+              "wilcoxon_p_log2": 0.07487,
+              "n_neg": 15,
+              "n_pos": 8
+            },
+            "Myofibroblast_Scar": {
+              "n_pairs": 23,
+              "mean_dz": -0.4069,
+              "median_dz": -0.1586,
+              "sd_dz": 1.1514,
+              "wilcoxon_p_z": 0.10454,
+              "paired_t_p_z": 0.10418,
+              "mean_dlog2": -0.3167,
+              "median_dlog2": -0.1268,
+              "wilcoxon_p_log2": 0.15107,
+              "n_neg": 14,
+              "n_pos": 9
+            }
+          },
+          "paired_healed": {
+            "CD20_Bcell_target": {
+              "n_pairs": 8,
+              "mean_dz": -0.6902,
+              "median_dz": -0.5994,
+              "sd_dz": 0.8278,
+              "wilcoxon_p_z": 0.07812,
+              "paired_t_p_z": 0.05047,
+              "mean_dlog2": -0.7079,
+              "median_dlog2": -0.6013,
+              "wilcoxon_p_log2": 0.10938,
+              "n_neg": 6,
+              "n_pos": 2,
+              "arm_fdr_q": 0.09374
+            },
+            "Plasma_cell_longlived": {
+              "n_pairs": 8,
+              "mean_dz": -1.9093,
+              "median_dz": -1.9462,
+              "sd_dz": 0.6949,
+              "wilcoxon_p_z": 0.00781,
+              "paired_t_p_z": 0.00011,
+              "mean_dlog2": -1.1416,
+              "median_dlog2": -1.2135,
+              "wilcoxon_p_log2": 0.00781,
+              "n_neg": 8,
+              "n_pos": 0,
+              "arm_fdr_q": 0.01562
+            },
+            "IFN_core": {
+              "n_pairs": 8,
+              "mean_dz": -0.9844,
+              "median_dz": -1.4699,
+              "sd_dz": 1.1802,
+              "wilcoxon_p_z": 0.05469,
+              "paired_t_p_z": 0.0504,
+              "mean_dlog2": -0.4212,
+              "median_dlog2": -0.6618,
+              "wilcoxon_p_log2": 0.07812,
+              "n_neg": 6,
+              "n_pos": 2,
+              "arm_fdr_q": 0.08203
+            },
+            "Immunofibroblast_ELS_niche": {
+              "n_pairs": 8,
+              "mean_dz": -0.8075,
+              "median_dz": -0.611,
+              "sd_dz": 0.631,
+              "wilcoxon_p_z": 0.00781,
+              "paired_t_p_z": 0.00852,
+              "mean_dlog2": -0.6235,
+              "median_dlog2": -0.5086,
+              "wilcoxon_p_log2": 0.01562,
+              "n_neg": 8,
+              "n_pos": 0,
+              "arm_fdr_q": 0.01562
+            },
+            "Apoptosis_Damage_pure": {
+              "n_pairs": 8,
+              "mean_dz": -1.0655,
+              "median_dz": -1.0747,
+              "sd_dz": 0.5435,
+              "wilcoxon_p_z": 0.00781,
+              "paired_t_p_z": 0.00086,
+              "mean_dlog2": -0.7612,
+              "median_dlog2": -0.6948,
+              "wilcoxon_p_log2": 0.00781,
+              "n_neg": 8,
+              "n_pos": 0,
+              "arm_fdr_q": 0.01562
+            },
+            "Fibrosis_ECM_pure": {
+              "n_pairs": 8,
+              "mean_dz": -0.7399,
+              "median_dz": -0.3532,
+              "sd_dz": 1.141,
+              "wilcoxon_p_z": 0.19531,
+              "paired_t_p_z": 0.10927,
+              "mean_dlog2": -0.417,
+              "median_dlog2": -0.1663,
+              "wilcoxon_p_log2": 0.46094,
+              "n_neg": 5,
+              "n_pos": 3,
+              "arm_fdr_q": 0.19531
+            },
+            "Myofibroblast_Scar": {
+              "n_pairs": 8,
+              "mean_dz": -0.4446,
+              "median_dz": -0.1406,
+              "sd_dz": 1.1016,
+              "wilcoxon_p_z": 0.46094,
+              "paired_t_p_z": 0.29119,
+              "mean_dlog2": -0.3327,
+              "median_dlog2": -0.0927,
+              "wilcoxon_p_log2": 0.46094,
+              "n_neg": 5,
+              "n_pos": 3
+            }
+          },
+          "paired_not_healed": {
+            "CD20_Bcell_target": {
+              "n_pairs": 15,
+              "mean_dz": -0.3966,
+              "median_dz": -0.2259,
+              "sd_dz": 1.0069,
+              "wilcoxon_p_z": 0.0946,
+              "paired_t_p_z": 0.14944,
+              "mean_dlog2": -0.4142,
+              "median_dlog2": -0.2347,
+              "wilcoxon_p_log2": 0.0946,
+              "n_neg": 11,
+              "n_pos": 4,
+              "arm_fdr_q": 0.11352
+            },
+            "Plasma_cell_longlived": {
+              "n_pairs": 15,
+              "mean_dz": -0.7484,
+              "median_dz": -0.6089,
+              "sd_dz": 1.1898,
+              "wilcoxon_p_z": 0.04126,
+              "paired_t_p_z": 0.0288,
+              "mean_dlog2": -0.434,
+              "median_dlog2": -0.2438,
+              "wilcoxon_p_log2": 0.03534,
+              "n_neg": 12,
+              "n_pos": 3,
+              "arm_fdr_q": 0.08252
+            },
+            "IFN_core": {
+              "n_pairs": 15,
+              "mean_dz": -0.2019,
+              "median_dz": -0.144,
+              "sd_dz": 1.0843,
+              "wilcoxon_p_z": 0.76154,
+              "paired_t_p_z": 0.48272,
+              "mean_dlog2": -0.0957,
+              "median_dlog2": -0.0368,
+              "wilcoxon_p_log2": 0.71973,
+              "n_neg": 9,
+              "n_pos": 6,
+              "arm_fdr_q": 0.76154
+            },
+            "Immunofibroblast_ELS_niche": {
+              "n_pairs": 15,
+              "mean_dz": -0.4015,
+              "median_dz": -0.595,
+              "sd_dz": 0.7472,
+              "wilcoxon_p_z": 0.03015,
+              "paired_t_p_z": 0.05629,
+              "mean_dlog2": -0.3465,
+              "median_dlog2": -0.4745,
+              "wilcoxon_p_log2": 0.073,
+              "n_neg": 12,
+              "n_pos": 3,
+              "arm_fdr_q": 0.08252
+            },
+            "Apoptosis_Damage_pure": {
+              "n_pairs": 15,
+              "mean_dz": -0.397,
+              "median_dz": -0.1653,
+              "sd_dz": 0.6572,
+              "wilcoxon_p_z": 0.04126,
+              "paired_t_p_z": 0.03463,
+              "mean_dlog2": -0.3901,
+              "median_dlog2": -0.2783,
+              "wilcoxon_p_log2": 0.00836,
+              "n_neg": 10,
+              "n_pos": 5,
+              "arm_fdr_q": 0.08252
+            },
+            "Fibrosis_ECM_pure": {
+              "n_pairs": 15,
+              "mean_dz": -0.4658,
+              "median_dz": -0.309,
+              "sd_dz": 1.2842,
+              "wilcoxon_p_z": 0.05536,
+              "paired_t_p_z": 0.18185,
+              "mean_dlog2": -0.3154,
+              "median_dlog2": -0.1619,
+              "wilcoxon_p_log2": 0.13538,
+              "n_neg": 10,
+              "n_pos": 5,
+              "arm_fdr_q": 0.08304
+            },
+            "Myofibroblast_Scar": {
+              "n_pairs": 15,
+              "mean_dz": -0.3869,
+              "median_dz": -0.1949,
+              "sd_dz": 1.2146,
+              "wilcoxon_p_z": 0.15143,
+              "paired_t_p_z": 0.23767,
+              "mean_dlog2": -0.3082,
+              "median_dlog2": -0.1297,
+              "wilcoxon_p_log2": 0.20776,
+              "n_neg": 9,
+              "n_pos": 6
+            }
+          },
+          "delta_healed_vs_not": {
+            "CD20_Bcell_target": {
+              "healed_mean_dz": -0.6902,
+              "not_healed_mean_dz": -0.3966,
+              "mwu_exact_p": 0.54786
+            },
+            "Plasma_cell_longlived": {
+              "healed_mean_dz": -1.9093,
+              "not_healed_mean_dz": -0.7484,
+              "mwu_exact_p": 0.01052
+            },
+            "IFN_core": {
+              "healed_mean_dz": -0.9844,
+              "not_healed_mean_dz": -0.2019,
+              "mwu_exact_p": 0.13145
+            },
+            "Immunofibroblast_ELS_niche": {
+              "healed_mean_dz": -0.8075,
+              "not_healed_mean_dz": -0.4015,
+              "mwu_exact_p": 0.3246
+            },
+            "Apoptosis_Damage_pure": {
+              "healed_mean_dz": -1.0655,
+              "not_healed_mean_dz": -0.397,
+              "mwu_exact_p": 0.02347
+            },
+            "Fibrosis_ECM_pure": {
+              "healed_mean_dz": -0.7399,
+              "not_healed_mean_dz": -0.4658,
+              "mwu_exact_p": 0.77633
+            },
+            "Myofibroblast_Scar": {
+              "healed_mean_dz": -0.4446,
+              "not_healed_mean_dz": -0.3869,
+              "mwu_exact_p": 0.97482
+            }
+          }
+        }
+      }
+    },
+    "PBO": {
+      "n_baseline": 3,
+      "intervals": {
+        "W0_to_W6": {
+          "n_pairs": 3,
+          "n_healed_mayo01": 1,
+          "n_not_healed_mayo23": 2,
+          "paired_all": {
+            "CD20_Bcell_target": {
+              "n_pairs": 3,
+              "mean_dz": 1.8456,
+              "median_dz": 1.8201,
+              "sd_dz": 0.4738,
+              "wilcoxon_p_z": 0.25,
+              "paired_t_p_z": 0.02127,
+              "mean_dlog2": 1.4764,
+              "median_dlog2": 1.2142,
+              "wilcoxon_p_log2": 0.25,
+              "n_neg": 0,
+              "n_pos": 3
+            },
+            "Plasma_cell_longlived": {
+              "n_pairs": 3,
+              "mean_dz": 0.3469,
+              "median_dz": 0.3844,
+              "sd_dz": 0.6014,
+              "wilcoxon_p_z": 0.5,
+              "paired_t_p_z": 0.42296,
+              "mean_dlog2": 0.311,
+              "median_dlog2": 0.1134,
+              "wilcoxon_p_log2": 0.25,
+              "n_neg": 1,
+              "n_pos": 2
+            },
+            "IFN_core": {
+              "n_pairs": 3,
+              "mean_dz": -0.8184,
+              "median_dz": -0.7741,
+              "sd_dz": 1.1493,
+              "wilcoxon_p_z": 0.5,
+              "paired_t_p_z": 0.34273,
+              "mean_dlog2": -0.1663,
+              "median_dlog2": -0.1109,
+              "wilcoxon_p_log2": 0.5,
+              "n_neg": 2,
+              "n_pos": 1
+            },
+            "Immunofibroblast_ELS_niche": {
+              "n_pairs": 3,
+              "mean_dz": 0.2843,
+              "median_dz": 0.1153,
+              "sd_dz": 0.7795,
+              "wilcoxon_p_z": 0.75,
+              "paired_t_p_z": 0.59213,
+              "mean_dlog2": 0.4982,
+              "median_dlog2": 0.3751,
+              "wilcoxon_p_log2": 0.25,
+              "n_neg": 1,
+              "n_pos": 2
+            },
+            "Apoptosis_Damage_pure": {
+              "n_pairs": 3,
+              "mean_dz": 3.9376,
+              "median_dz": 3.8749,
+              "sd_dz": 1.1525,
+              "wilcoxon_p_z": 0.25,
+              "paired_t_p_z": 0.02739,
+              "mean_dlog2": 0.3383,
+              "median_dlog2": 0.352,
+              "wilcoxon_p_log2": 0.25,
+              "n_neg": 0,
+              "n_pos": 3
+            },
+            "Fibrosis_ECM_pure": {
+              "n_pairs": 3,
+              "mean_dz": 1.1252,
+              "median_dz": 0.6401,
+              "sd_dz": 1.2763,
+              "wilcoxon_p_z": 0.25,
+              "paired_t_p_z": 0.26631,
+              "mean_dlog2": 0.3049,
+              "median_dlog2": 0.1247,
+              "wilcoxon_p_log2": 0.75,
+              "n_neg": 0,
+              "n_pos": 3
+            },
+            "Myofibroblast_Scar": {
+              "n_pairs": 3,
+              "mean_dz": 0.5645,
+              "median_dz": 0.3661,
+              "sd_dz": 1.3698,
+              "wilcoxon_p_z": 0.75,
+              "paired_t_p_z": 0.54942,
+              "mean_dlog2": 0.2427,
+              "median_dlog2": 0.0418,
+              "wilcoxon_p_log2": 0.75,
+              "n_neg": 1,
+              "n_pos": 2
+            }
+          },
+          "paired_healed": {},
+          "paired_not_healed": {},
+          "delta_healed_vs_not": {}
+        }
+      }
+    }
+  },
+  "GSE11903_Psoriasis_Etanercept_5TP": {
+    "cohort": "GSE11903",
+    "disease": "Psoriasis",
+    "organ": "Skin_Epidermal_NonFibrotic",
+    "drug": "Etanercept (Anti-TNF, 5 timepoints W0->W12)",
+    "n_patients": 15,
+    "n_responders": 11,
+    "n_nonresponders": 4,
+    "trajectories_by_week": {
+      "W0": {
+        "CD20_Bcell_target": {
+          "mean_z_all": -0.0,
+          "mean_z_resp": 0.1583,
+          "sem_z_resp": 0.2906,
+          "mean_z_nonresp": -0.4353,
+          "sem_z_nonresp": 0.209
+        },
+        "Plasma_cell_longlived": {
+          "mean_z_all": 0.0,
+          "mean_z_resp": 0.0844,
+          "sem_z_resp": 0.1265,
+          "mean_z_nonresp": -0.2321,
+          "sem_z_nonresp": 0.271
+        },
+        "IFN_core": {
+          "mean_z_all": -0.0,
+          "mean_z_resp": -0.0826,
+          "sem_z_resp": 0.3094,
+          "mean_z_nonresp": 0.2272,
+          "sem_z_nonresp": 0.319
+        },
+        "Immunofibroblast_ELS_niche": {
+          "mean_z_all": 0.0,
+          "mean_z_resp": 0.1222,
+          "sem_z_resp": 0.1442,
+          "mean_z_nonresp": -0.336,
+          "sem_z_nonresp": 0.384
+        },
+        "Apoptosis_Damage_pure": {
+          "mean_z_all": -0.0,
+          "mean_z_resp": 0.1392,
+          "sem_z_resp": 0.1937,
+          "mean_z_nonresp": -0.3828,
+          "sem_z_nonresp": 0.3062
+        },
+        "Fibrosis_ECM_pure": {
+          "mean_z_all": 0.0,
+          "mean_z_resp": 0.1609,
+          "sem_z_resp": 0.1628,
+          "mean_z_nonresp": -0.4426,
+          "sem_z_nonresp": 0.583
+        }
+      },
+      "W1": {
+        "CD20_Bcell_target": {
+          "mean_z_all": -0.3699,
+          "mean_z_resp": -0.3697,
+          "sem_z_resp": 0.1295,
+          "mean_z_nonresp": -0.3703,
+          "sem_z_nonresp": 0.2121
+        },
+        "Plasma_cell_longlived": {
+          "mean_z_all": -0.383,
+          "mean_z_resp": -0.3662,
+          "sem_z_resp": 0.1015,
+          "mean_z_nonresp": -0.4293,
+          "sem_z_nonresp": 0.3389
+        },
+        "IFN_core": {
+          "mean_z_all": -0.0359,
+          "mean_z_resp": -0.0502,
+          "sem_z_resp": 0.2622,
+          "mean_z_nonresp": 0.0034,
+          "sem_z_nonresp": 0.3489
+        },
+        "Immunofibroblast_ELS_niche": {
+          "mean_z_all": 0.1565,
+          "mean_z_resp": 0.2428,
+          "sem_z_resp": 0.1246,
+          "mean_z_nonresp": -0.0809,
+          "sem_z_nonresp": 0.1878
+        },
+        "Apoptosis_Damage_pure": {
+          "mean_z_all": 0.6003,
+          "mean_z_resp": 0.6199,
+          "sem_z_resp": 0.1616,
+          "mean_z_nonresp": 0.5464,
+          "sem_z_nonresp": 0.3071
+        },
+        "Fibrosis_ECM_pure": {
+          "mean_z_all": 0.3576,
+          "mean_z_resp": 0.3699,
+          "sem_z_resp": 0.2257,
+          "mean_z_nonresp": 0.3237,
+          "sem_z_nonresp": 0.5337
+        }
+      },
+      "W2": {
+        "CD20_Bcell_target": {
+          "mean_z_all": -0.4904,
+          "mean_z_resp": -0.4881,
+          "sem_z_resp": 0.1415,
+          "mean_z_nonresp": -0.4969,
+          "sem_z_nonresp": 0.0892
+        },
+        "Plasma_cell_longlived": {
+          "mean_z_all": -0.4326,
+          "mean_z_resp": -0.4592,
+          "sem_z_resp": 0.0834,
+          "mean_z_nonresp": -0.3594,
+          "sem_z_nonresp": 0.3122
+        },
+        "IFN_core": {
+          "mean_z_all": -0.2689,
+          "mean_z_resp": -0.3279,
+          "sem_z_resp": 0.3422,
+          "mean_z_nonresp": -0.1066,
+          "sem_z_nonresp": 0.6164
+        },
+        "Immunofibroblast_ELS_niche": {
+          "mean_z_all": -0.01,
+          "mean_z_resp": 0.0494,
+          "sem_z_resp": 0.0919,
+          "mean_z_nonresp": -0.1734,
+          "sem_z_nonresp": 0.1929
+        },
+        "Apoptosis_Damage_pure": {
+          "mean_z_all": 0.244,
+          "mean_z_resp": 0.2592,
+          "sem_z_resp": 0.1097,
+          "mean_z_nonresp": 0.2023,
+          "sem_z_nonresp": 0.1723
+        },
+        "Fibrosis_ECM_pure": {
+          "mean_z_all": 0.6408,
+          "mean_z_resp": 0.794,
+          "sem_z_resp": 0.2417,
+          "mean_z_nonresp": 0.2197,
+          "sem_z_nonresp": 0.642
+        }
+      },
+      "W4": {
+        "CD20_Bcell_target": {
+          "mean_z_all": 2.7422,
+          "mean_z_resp": 3.8939,
+          "sem_z_resp": 4.384,
+          "mean_z_nonresp": -0.1371,
+          "sem_z_nonresp": 0.3656
+        },
+        "Plasma_cell_longlived": {
+          "mean_z_all": -0.544,
+          "mean_z_resp": -0.6701,
+          "sem_z_resp": 0.1765,
+          "mean_z_nonresp": -0.229,
+          "sem_z_nonresp": 0.3672
+        },
+        "IFN_core": {
+          "mean_z_all": -0.8617,
+          "mean_z_resp": -1.2791,
+          "sem_z_resp": 0.3779,
+          "mean_z_nonresp": 0.1818,
+          "sem_z_nonresp": 0.187
+        },
+        "Immunofibroblast_ELS_niche": {
+          "mean_z_all": 0.0812,
+          "mean_z_resp": 0.1255,
+          "sem_z_resp": 0.0867,
+          "mean_z_nonresp": -0.0296,
+          "sem_z_nonresp": 0.1867
+        },
+        "Apoptosis_Damage_pure": {
+          "mean_z_all": 0.4493,
+          "mean_z_resp": 0.4407,
+          "sem_z_resp": 0.206,
+          "mean_z_nonresp": 0.4706,
+          "sem_z_nonresp": 0.1492
+        },
+        "Fibrosis_ECM_pure": {
+          "mean_z_all": 0.9809,
+          "mean_z_resp": 1.3671,
+          "sem_z_resp": 0.1265,
+          "mean_z_nonresp": 0.0156,
+          "sem_z_nonresp": 0.7155
+        }
+      },
+      "W12": {
+        "CD20_Bcell_target": {
+          "mean_z_all": 0.0895,
+          "mean_z_resp": -0.1078,
+          "sem_z_resp": 0.2772,
+          "mean_z_nonresp": 0.6321,
+          "sem_z_nonresp": 0.6264
+        },
+        "Plasma_cell_longlived": {
+          "mean_z_all": -0.3479,
+          "mean_z_resp": -0.7594,
+          "sem_z_resp": 0.163,
+          "mean_z_nonresp": 0.7839,
+          "sem_z_nonresp": 0.874
+        },
+        "IFN_core": {
+          "mean_z_all": -1.7745,
+          "mean_z_resp": -2.1004,
+          "sem_z_resp": 0.3673,
+          "mean_z_nonresp": -0.8785,
+          "sem_z_nonresp": 0.5728
+        },
+        "Immunofibroblast_ELS_niche": {
+          "mean_z_all": -0.2276,
+          "mean_z_resp": -0.188,
+          "sem_z_resp": 0.1397,
+          "mean_z_nonresp": -0.3365,
+          "sem_z_nonresp": 0.2358
+        },
+        "Apoptosis_Damage_pure": {
+          "mean_z_all": -0.5338,
+          "mean_z_resp": -0.4873,
+          "sem_z_resp": 0.452,
+          "mean_z_nonresp": -0.6617,
+          "sem_z_nonresp": 0.5537
+        },
+        "Fibrosis_ECM_pure": {
+          "mean_z_all": 0.8354,
+          "mean_z_resp": 1.0172,
+          "sem_z_resp": 0.2379,
+          "mean_z_nonresp": 0.3354,
+          "sem_z_nonresp": 0.3621
+        }
+      },
+      "NL": {
+        "CD20_Bcell_target": {
+          "mean_z_all": -0.4206,
+          "mean_z_resp": -0.3122,
+          "sem_z_resp": 0.1024,
+          "mean_z_nonresp": -0.7186,
+          "sem_z_nonresp": 0.13
+        },
+        "Plasma_cell_longlived": {
+          "mean_z_all": -0.8728,
+          "mean_z_resp": -0.8123,
+          "sem_z_resp": 0.1102,
+          "mean_z_nonresp": -1.0391,
+          "sem_z_nonresp": 0.2273
+        },
+        "IFN_core": {
+          "mean_z_all": -2.4598,
+          "mean_z_resp": -2.5339,
+          "sem_z_resp": 0.1587,
+          "mean_z_nonresp": -2.2561,
+          "sem_z_nonresp": 0.5153
+        },
+        "Immunofibroblast_ELS_niche": {
+          "mean_z_all": -0.4841,
+          "mean_z_resp": -0.4207,
+          "sem_z_resp": 0.1362,
+          "mean_z_nonresp": -0.6582,
+          "sem_z_nonresp": 0.0769
+        },
+        "Apoptosis_Damage_pure": {
+          "mean_z_all": -0.5753,
+          "mean_z_resp": -0.5294,
+          "sem_z_resp": 0.0798,
+          "mean_z_nonresp": -0.7017,
+          "sem_z_nonresp": 0.4104
+        },
+        "Fibrosis_ECM_pure": {
+          "mean_z_all": 0.3357,
+          "mean_z_resp": 0.4612,
+          "sem_z_resp": 0.2353,
+          "mean_z_nonresp": -0.0094,
+          "sem_z_nonresp": 0.4512
+        }
+      }
+    },
+    "paired_W0_to_W12_all": {
+      "CD20_Bcell_target": {
+        "n_pairs": 15,
+        "mean_dz": 0.0895,
+        "median_dz": -0.2505,
+        "sd_dz": 1.1415,
+        "wilcoxon_p_z": 0.93408,
+        "paired_t_p_z": 0.7659,
+        "mean_dlog2": -0.0051,
+        "median_dlog2": -0.0021,
+        "wilcoxon_p_log2": 0.93408,
+        "n_neg": 9,
+        "n_pos": 6
+      },
+      "Plasma_cell_longlived": {
+        "n_pairs": 15,
+        "mean_dz": -0.3479,
+        "median_dz": -0.7392,
+        "sd_dz": 1.1362,
+        "wilcoxon_p_z": 0.12054,
+        "paired_t_p_z": 0.25544,
+        "mean_dlog2": -0.1313,
+        "median_dlog2": -0.175,
+        "wilcoxon_p_log2": 0.10699,
+        "n_neg": 11,
+        "n_pos": 4
+      },
+      "IFN_core": {
+        "n_pairs": 15,
+        "mean_dz": -1.7745,
+        "median_dz": -1.9884,
+        "sd_dz": 1.2768,
+        "wilcoxon_p_z": 0.00031,
+        "paired_t_p_z": 0.0001,
+        "mean_dlog2": -2.1852,
+        "median_dlog2": -2.3691,
+        "wilcoxon_p_log2": 0.00031,
+        "n_neg": 13,
+        "n_pos": 2
+      },
+      "Immunofibroblast_ELS_niche": {
+        "n_pairs": 15,
+        "mean_dz": -0.2276,
+        "median_dz": -0.19,
+        "sd_dz": 0.6195,
+        "wilcoxon_p_z": 0.3028,
+        "paired_t_p_z": 0.17673,
+        "mean_dlog2": -0.3036,
+        "median_dlog2": -0.2223,
+        "wilcoxon_p_log2": 0.15143,
+        "n_neg": 10,
+        "n_pos": 5
+      },
+      "Apoptosis_Damage_pure": {
+        "n_pairs": 15,
+        "mean_dz": -0.5338,
+        "median_dz": -0.0912,
+        "sd_dz": 1.5386,
+        "wilcoxon_p_z": 0.45428,
+        "paired_t_p_z": 0.20041,
+        "mean_dlog2": -0.1958,
+        "median_dlog2": 0.0052,
+        "wilcoxon_p_log2": 0.52448,
+        "n_neg": 8,
+        "n_pos": 7
+      },
+      "Fibrosis_ECM_pure": {
+        "n_pairs": 15,
+        "mean_dz": 0.8354,
+        "median_dz": 1.044,
+        "sd_dz": 0.7464,
+        "wilcoxon_p_z": 0.00201,
+        "paired_t_p_z": 0.00069,
+        "mean_dlog2": 0.472,
+        "median_dlog2": 0.3613,
+        "wilcoxon_p_log2": 0.00201,
+        "n_neg": 2,
+        "n_pos": 13
+      },
+      "Myofibroblast_Scar": {
+        "n_pairs": 15,
+        "mean_dz": 0.91,
+        "median_dz": 1.198,
+        "sd_dz": 0.747,
+        "wilcoxon_p_z": 0.00061,
+        "paired_t_p_z": 0.00033,
+        "mean_dlog2": 0.4827,
+        "median_dlog2": 0.2961,
+        "wilcoxon_p_log2": 0.00116,
+        "n_neg": 1,
+        "n_pos": 14
+      }
+    },
+    "paired_W0_to_W12_resp": {
+      "CD20_Bcell_target": {
+        "n_pairs": 11,
+        "mean_dz": -0.2661,
+        "median_dz": -0.3822,
+        "sd_dz": 1.0213,
+        "wilcoxon_p_z": 0.24023,
+        "paired_t_p_z": 0.40771,
+        "mean_dlog2": -0.0417,
+        "median_dlog2": -0.0132,
+        "wilcoxon_p_log2": 0.46484,
+        "n_neg": 9,
+        "n_pos": 2,
+        "arm_fdr_q": 0.28828
+      },
+      "Plasma_cell_longlived": {
+        "n_pairs": 11,
+        "mean_dz": -0.8438,
+        "median_dz": -0.9641,
+        "sd_dz": 0.4651,
+        "wilcoxon_p_z": 0.00195,
+        "paired_t_p_z": 0.00013,
+        "mean_dlog2": -0.2785,
+        "median_dlog2": -0.2452,
+        "wilcoxon_p_log2": 0.00684,
+        "n_neg": 10,
+        "n_pos": 1,
+        "arm_fdr_q": 0.00585
+      },
+      "IFN_core": {
+        "n_pairs": 11,
+        "mean_dz": -2.0178,
+        "median_dz": -2.4589,
+        "sd_dz": 1.2508,
+        "wilcoxon_p_z": 0.00195,
+        "paired_t_p_z": 0.00032,
+        "mean_dlog2": -2.4565,
+        "median_dlog2": -3.0386,
+        "wilcoxon_p_log2": 0.00195,
+        "n_neg": 10,
+        "n_pos": 1,
+        "arm_fdr_q": 0.00585
+      },
+      "Immunofibroblast_ELS_niche": {
+        "n_pairs": 11,
+        "mean_dz": -0.3101,
+        "median_dz": -0.2029,
+        "sd_dz": 0.5171,
+        "wilcoxon_p_z": 0.10156,
+        "paired_t_p_z": 0.07471,
+        "mean_dlog2": -0.41,
+        "median_dlog2": -0.3005,
+        "wilcoxon_p_log2": 0.04199,
+        "n_neg": 9,
+        "n_pos": 2,
+        "arm_fdr_q": 0.15234
+      },
+      "Apoptosis_Damage_pure": {
+        "n_pairs": 11,
+        "mean_dz": -0.6265,
+        "median_dz": -0.0912,
+        "sd_dz": 1.7678,
+        "wilcoxon_p_z": 0.6377,
+        "paired_t_p_z": 0.26705,
+        "mean_dlog2": -0.3121,
+        "median_dlog2": -0.0784,
+        "wilcoxon_p_log2": 0.27832,
+        "n_neg": 6,
+        "n_pos": 5,
+        "arm_fdr_q": 0.6377
+      },
+      "Fibrosis_ECM_pure": {
+        "n_pairs": 11,
+        "mean_dz": 0.8562,
+        "median_dz": 1.044,
+        "sd_dz": 0.8397,
+        "wilcoxon_p_z": 0.01855,
+        "paired_t_p_z": 0.00698,
+        "mean_dlog2": 0.5043,
+        "median_dlog2": 0.6092,
+        "wilcoxon_p_log2": 0.01855,
+        "n_neg": 2,
+        "n_pos": 9,
+        "arm_fdr_q": 0.0371
+      },
+      "Myofibroblast_Scar": {
+        "n_pairs": 11,
+        "mean_dz": 0.9032,
+        "median_dz": 1.198,
+        "sd_dz": 0.8107,
+        "wilcoxon_p_z": 0.00684,
+        "paired_t_p_z": 0.00414,
+        "mean_dlog2": 0.5274,
+        "median_dlog2": 0.5633,
+        "wilcoxon_p_log2": 0.00977,
+        "n_neg": 1,
+        "n_pos": 10
+      }
+    },
+    "paired_W0_to_W12_nonresp": {
+      "CD20_Bcell_target": {
+        "n_pairs": 4,
+        "mean_dz": 1.0674,
+        "median_dz": 0.9783,
+        "sd_dz": 0.9301,
+        "wilcoxon_p_z": 0.125,
+        "paired_t_p_z": 0.10545,
+        "mean_dlog2": 0.0955,
+        "median_dlog2": 0.1105,
+        "wilcoxon_p_log2": 0.375,
+        "n_neg": 0,
+        "n_pos": 4,
+        "arm_fdr_q": 0.375
+      },
+      "Plasma_cell_longlived": {
+        "n_pairs": 4,
+        "mean_dz": 1.016,
+        "median_dz": 0.991,
+        "sd_dz": 1.3861,
+        "wilcoxon_p_z": 0.375,
+        "paired_t_p_z": 0.2389,
+        "mean_dlog2": 0.2737,
+        "median_dlog2": 0.2143,
+        "wilcoxon_p_log2": 0.375,
+        "n_neg": 1,
+        "n_pos": 3,
+        "arm_fdr_q": 0.5625
+      },
+      "IFN_core": {
+        "n_pairs": 4,
+        "mean_dz": -1.1057,
+        "median_dz": -0.825,
+        "sd_dz": 1.2568,
+        "wilcoxon_p_z": 0.25,
+        "paired_t_p_z": 0.17671,
+        "mean_dlog2": -1.4389,
+        "median_dlog2": -1.0966,
+        "wilcoxon_p_log2": 0.25,
+        "n_neg": 3,
+        "n_pos": 1,
+        "arm_fdr_q": 0.5
+      },
+      "Immunofibroblast_ELS_niche": {
+        "n_pairs": 4,
+        "mean_dz": -0.0005,
+        "median_dz": 0.2969,
+        "sd_dz": 0.8979,
+        "wilcoxon_p_z": 0.875,
+        "paired_t_p_z": 0.99911,
+        "mean_dlog2": -0.0108,
+        "median_dlog2": 0.2442,
+        "wilcoxon_p_log2": 1.0,
+        "n_neg": 1,
+        "n_pos": 3,
+        "arm_fdr_q": 0.875
+      },
+      "Apoptosis_Damage_pure": {
+        "n_pairs": 4,
+        "mean_dz": -0.2789,
+        "median_dz": -0.2143,
+        "sd_dz": 0.7159,
+        "wilcoxon_p_z": 0.625,
+        "paired_t_p_z": 0.49268,
+        "mean_dlog2": 0.124,
+        "median_dlog2": 0.1954,
+        "wilcoxon_p_log2": 0.375,
+        "n_neg": 2,
+        "n_pos": 2,
+        "arm_fdr_q": 0.75
+      },
+      "Fibrosis_ECM_pure": {
+        "n_pairs": 4,
+        "mean_dz": 0.778,
+        "median_dz": 0.8218,
+        "sd_dz": 0.4932,
+        "wilcoxon_p_z": 0.125,
+        "paired_t_p_z": 0.05106,
+        "mean_dlog2": 0.3831,
+        "median_dlog2": 0.3544,
+        "wilcoxon_p_log2": 0.125,
+        "n_neg": 0,
+        "n_pos": 4,
+        "arm_fdr_q": 0.375
+      },
+      "Myofibroblast_Scar": {
+        "n_pairs": 4,
+        "mean_dz": 0.9287,
+        "median_dz": 1.0084,
+        "sd_dz": 0.6424,
+        "wilcoxon_p_z": 0.125,
+        "paired_t_p_z": 0.06295,
+        "mean_dlog2": 0.3595,
+        "median_dlog2": 0.2795,
+        "wilcoxon_p_log2": 0.125,
+        "n_neg": 0,
+        "n_pos": 4
+      }
+    },
+    "delta_W12_resp_vs_nonresp": {
+      "CD20_Bcell_target": {
+        "resp_mean_dz": -0.2661,
+        "nonresp_mean_dz": 1.0674,
+        "mwu_exact_p": 0.03956
+      },
+      "Plasma_cell_longlived": {
+        "resp_mean_dz": -0.8438,
+        "nonresp_mean_dz": 1.016,
+        "mwu_exact_p": 0.00586
+      },
+      "IFN_core": {
+        "resp_mean_dz": -2.0178,
+        "nonresp_mean_dz": -1.1057,
+        "mwu_exact_p": 0.34286
+      },
+      "Immunofibroblast_ELS_niche": {
+        "resp_mean_dz": -0.3101,
+        "nonresp_mean_dz": -0.0005,
+        "mwu_exact_p": 0.22564
+      },
+      "Apoptosis_Damage_pure": {
+        "resp_mean_dz": -0.6265,
+        "nonresp_mean_dz": -0.2789,
+        "mwu_exact_p": 0.94945
+      },
+      "Fibrosis_ECM_pure": {
+        "resp_mean_dz": 0.8562,
+        "nonresp_mean_dz": 0.778,
+        "mwu_exact_p": 0.85128
+      },
+      "Myofibroblast_Scar": {
+        "resp_mean_dz": 0.9032,
+        "nonresp_mean_dz": 0.9287,
+        "mwu_exact_p": 0.94945
+      }
+    },
+    "strict_nested_5tp_lopocv": {
+      "canonical3_CD20_ELS_Fib": {
+        "ridge_1.0": {
+          "n_transitions": 58,
+          "mse_linear": 11.6174,
+          "mse_constant_drift": 22.2638,
+          "mse_persistence": 22.2558,
+          "r2_vs_mean": -0.0875,
+          "skill_vs_persistence": 0.478,
+          "skill_vs_drift": 0.4782,
+          "by_module": {
+            "CD20_Bcell_target": {
+              "r2_vs_mean": -0.0806,
+              "skill_vs_persistence": 0.4922
+            },
+            "Immunofibroblast_ELS_niche": {
+              "r2_vs_mean": -2.513,
+              "skill_vs_persistence": -1.4385
+            },
+            "Fibrosis_ECM_pure": {
+              "r2_vs_mean": 0.1572,
+              "skill_vs_persistence": -0.248
+            }
+          }
+        },
+        "ridge_2.0": {
+          "n_transitions": 58,
+          "mse_linear": 11.5234,
+          "mse_constant_drift": 22.2638,
+          "mse_persistence": 22.2558,
+          "r2_vs_mean": -0.0787,
+          "skill_vs_persistence": 0.4822,
+          "skill_vs_drift": 0.4824,
+          "by_module": {
+            "CD20_Bcell_target": {
+              "r2_vs_mean": -0.0749,
+              "skill_vs_persistence": 0.4949
+            },
+            "Immunofibroblast_ELS_niche": {
+              "r2_vs_mean": -2.4246,
+              "skill_vs_persistence": -1.3771
+            },
+            "Fibrosis_ECM_pure": {
+              "r2_vs_mean": 0.2557,
+              "skill_vs_persistence": -0.1021
+            }
+          }
+        },
+        "ridge_5.0": {
+          "n_transitions": 58,
+          "mse_linear": 11.3583,
+          "mse_constant_drift": 22.2638,
+          "mse_persistence": 22.2558,
+          "r2_vs_mean": -0.0632,
+          "skill_vs_persistence": 0.4896,
+          "skill_vs_drift": 0.4898,
+          "by_module": {
+            "CD20_Bcell_target": {
+              "r2_vs_mean": -0.0645,
+              "skill_vs_persistence": 0.4997
+            },
+            "Immunofibroblast_ELS_niche": {
+              "r2_vs_mean": -2.1015,
+              "skill_vs_persistence": -1.1529
+            },
+            "Fibrosis_ECM_pure": {
+              "r2_vs_mean": 0.3848,
+              "skill_vs_persistence": 0.089
+            }
+          }
+        }
+      },
+      "ifn3_IFN_ELS_Fib": {
+        "ridge_1.0": {
+          "n_transitions": 58,
+          "mse_linear": 0.5945,
+          "mse_constant_drift": 0.7006,
+          "mse_persistence": 0.7604,
+          "r2_vs_mean": 0.3772,
+          "skill_vs_persistence": 0.2182,
+          "skill_vs_drift": 0.1515,
+          "by_module": {
+            "IFN_core": {
+              "r2_vs_mean": 0.388,
+              "skill_vs_persistence": 0.2286
+            },
+            "Immunofibroblast_ELS_niche": {
+              "r2_vs_mean": 0.0481,
+              "skill_vs_persistence": 0.3393
+            },
+            "Fibrosis_ECM_pure": {
+              "r2_vs_mean": 0.4211,
+              "skill_vs_persistence": 0.1428
+            }
+          }
+        },
+        "ridge_2.0": {
+          "n_transitions": 58,
+          "mse_linear": 0.5915,
+          "mse_constant_drift": 0.7006,
+          "mse_persistence": 0.7604,
+          "r2_vs_mean": 0.3804,
+          "skill_vs_persistence": 0.2221,
+          "skill_vs_drift": 0.1557,
+          "by_module": {
+            "IFN_core": {
+              "r2_vs_mean": 0.393,
+              "skill_vs_persistence": 0.2348
+            },
+            "Immunofibroblast_ELS_niche": {
+              "r2_vs_mean": 0.0508,
+              "skill_vs_persistence": 0.3411
+            },
+            "Fibrosis_ECM_pure": {
+              "r2_vs_mean": 0.4206,
+              "skill_vs_persistence": 0.1421
+            }
+          }
+        },
+        "ridge_5.0": {
+          "n_transitions": 58,
+          "mse_linear": 0.5877,
+          "mse_constant_drift": 0.7006,
+          "mse_persistence": 0.7604,
+          "r2_vs_mean": 0.3843,
+          "skill_vs_persistence": 0.2271,
+          "skill_vs_drift": 0.1611,
+          "by_module": {
+            "IFN_core": {
+              "r2_vs_mean": 0.4017,
+              "skill_vs_persistence": 0.2458
+            },
+            "Immunofibroblast_ELS_niche": {
+              "r2_vs_mean": 0.0541,
+              "skill_vs_persistence": 0.3434
+            },
+            "Fibrosis_ECM_pure": {
+              "r2_vs_mean": 0.4153,
+              "skill_vs_persistence": 0.1342
+            }
+          }
+        }
+      }
+    }
+  },
+  "global_bh_fdr_96_tests": [
+    {
+      "arm": "pSS Salivary | Anti-CD20 W48 (n=5)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": -0.8957,
+      "p_nominal": 0.01587,
+      "q_global_bh96": 0.06624
+    },
+    {
+      "arm": "pSS Salivary | Anti-CD20 W48 (n=5)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": -0.4297,
+      "p_nominal": 0.73016,
+      "q_global_bh96": 0.81868
+    },
+    {
+      "arm": "pSS Salivary | Anti-CD20 W48 (n=5)",
+      "module": "IFN_core",
+      "mean_dz": 0.3287,
+      "p_nominal": 0.90476,
+      "q_global_bh96": 0.97592
+    },
+    {
+      "arm": "pSS Salivary | Anti-CD20 W48 (n=5)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.4786,
+      "p_nominal": 0.28571,
+      "q_global_bh96": 0.4812
+    },
+    {
+      "arm": "pSS Salivary | Anti-CD20 W48 (n=5)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.3436,
+      "p_nominal": 0.11111,
+      "q_global_bh96": 0.25397
+    },
+    {
+      "arm": "pSS Salivary | Anti-CD20 W48 (n=5)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": -0.0712,
+      "p_nominal": 0.73016,
+      "q_global_bh96": 0.81868
+    },
+    {
+      "arm": "RA Synovium | Anti-CD20 W12 (n=12)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": -0.2671,
+      "p_nominal": 0.06396,
+      "q_global_bh96": 0.18466
+    },
+    {
+      "arm": "RA Synovium | Anti-CD20 W12 (n=12)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": -0.2825,
+      "p_nominal": 0.10986,
+      "q_global_bh96": 0.25397
+    },
+    {
+      "arm": "RA Synovium | Anti-CD20 W12 (n=12)",
+      "module": "IFN_core",
+      "mean_dz": -0.1627,
+      "p_nominal": 0.10986,
+      "q_global_bh96": 0.25397
+    },
+    {
+      "arm": "RA Synovium | Anti-CD20 W12 (n=12)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.1787,
+      "p_nominal": 0.42383,
+      "q_global_bh96": 0.62596
+    },
+    {
+      "arm": "RA Synovium | Anti-CD20 W12 (n=12)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.1835,
+      "p_nominal": 0.2334,
+      "q_global_bh96": 0.42857
+    },
+    {
+      "arm": "RA Synovium | Anti-CD20 W12 (n=12)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": -0.0471,
+      "p_nominal": 0.62207,
+      "q_global_bh96": 0.76524
+    },
+    {
+      "arm": "RA Synovium | Anti-IL6R TCZ W12 (n=12)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": -0.0822,
+      "p_nominal": 0.7334,
+      "q_global_bh96": 0.81868
+    },
+    {
+      "arm": "RA Synovium | Anti-IL6R TCZ W12 (n=12)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": -0.3117,
+      "p_nominal": 0.20361,
+      "q_global_bh96": 0.39891
+    },
+    {
+      "arm": "RA Synovium | Anti-IL6R TCZ W12 (n=12)",
+      "module": "IFN_core",
+      "mean_dz": -0.317,
+      "p_nominal": 0.20361,
+      "q_global_bh96": 0.39891
+    },
+    {
+      "arm": "RA Synovium | Anti-IL6R TCZ W12 (n=12)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.9851,
+      "p_nominal": 0.00244,
+      "q_global_bh96": 0.02342
+    },
+    {
+      "arm": "RA Synovium | Anti-IL6R TCZ W12 (n=12)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.4323,
+      "p_nominal": 0.33936,
+      "q_global_bh96": 0.52546
+    },
+    {
+      "arm": "RA Synovium | Anti-IL6R TCZ W12 (n=12)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": -0.135,
+      "p_nominal": 0.96973,
+      "q_global_bh96": 1.0
+    },
+    {
+      "arm": "RA Synovium | MTX W12 (n=8)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": 0.2363,
+      "p_nominal": 0.54688,
+      "q_global_bh96": 0.70947
+    },
+    {
+      "arm": "RA Synovium | MTX W12 (n=8)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": 0.0382,
+      "p_nominal": 0.46094,
+      "q_global_bh96": 0.63215
+    },
+    {
+      "arm": "RA Synovium | MTX W12 (n=8)",
+      "module": "IFN_core",
+      "mean_dz": -0.1987,
+      "p_nominal": 0.46094,
+      "q_global_bh96": 0.63215
+    },
+    {
+      "arm": "RA Synovium | MTX W12 (n=8)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.4465,
+      "p_nominal": 0.46094,
+      "q_global_bh96": 0.63215
+    },
+    {
+      "arm": "RA Synovium | MTX W12 (n=8)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.1067,
+      "p_nominal": 0.74219,
+      "q_global_bh96": 0.81897
+    },
+    {
+      "arm": "RA Synovium | MTX W12 (n=8)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": 0.0085,
+      "p_nominal": 0.94531,
+      "q_global_bh96": 0.98641
+    },
+    {
+      "arm": "SSc Skin FA | Anti-CD20 6M (n=10)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": 0.0217,
+      "p_nominal": 0.43164,
+      "q_global_bh96": 0.62687
+    },
+    {
+      "arm": "SSc Skin FA | Anti-CD20 6M (n=10)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": -0.2527,
+      "p_nominal": 0.10547,
+      "q_global_bh96": 0.25397
+    },
+    {
+      "arm": "SSc Skin FA | Anti-CD20 6M (n=10)",
+      "module": "IFN_core",
+      "mean_dz": 0.08,
+      "p_nominal": 0.55664,
+      "q_global_bh96": 0.7125
+    },
+    {
+      "arm": "SSc Skin FA | Anti-CD20 6M (n=10)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.5784,
+      "p_nominal": 0.00195,
+      "q_global_bh96": 0.0208
+    },
+    {
+      "arm": "SSc Skin FA | Anti-CD20 6M (n=10)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.3235,
+      "p_nominal": 0.10547,
+      "q_global_bh96": 0.25397
+    },
+    {
+      "arm": "SSc Skin FA | Anti-CD20 6M (n=10)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": -0.2394,
+      "p_nominal": 0.16016,
+      "q_global_bh96": 0.33425
+    },
+    {
+      "arm": "SSc Skin | Anti-TGF-$\\beta$ W24 (n=10)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": -0.2775,
+      "p_nominal": 0.32227,
+      "q_global_bh96": 0.50718
+    },
+    {
+      "arm": "SSc Skin | Anti-TGF-$\\beta$ W24 (n=10)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": -0.3193,
+      "p_nominal": 0.16016,
+      "q_global_bh96": 0.33425
+    },
+    {
+      "arm": "SSc Skin | Anti-TGF-$\\beta$ W24 (n=10)",
+      "module": "IFN_core",
+      "mean_dz": 0.1212,
+      "p_nominal": 0.69531,
+      "q_global_bh96": 0.81402
+    },
+    {
+      "arm": "SSc Skin | Anti-TGF-$\\beta$ W24 (n=10)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.5161,
+      "p_nominal": 0.04883,
+      "q_global_bh96": 0.15626
+    },
+    {
+      "arm": "SSc Skin | Anti-TGF-$\\beta$ W24 (n=10)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.1654,
+      "p_nominal": 0.375,
+      "q_global_bh96": 0.5625
+    },
+    {
+      "arm": "SSc Skin | Anti-TGF-$\\beta$ W24 (n=10)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": -0.2406,
+      "p_nominal": 0.49219,
+      "q_global_bh96": 0.64726
+    },
+    {
+      "arm": "Psoriasis Skin | Anti-TNF W12 Resp (n=11)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": -0.2661,
+      "p_nominal": 0.24023,
+      "q_global_bh96": 0.42857
+    },
+    {
+      "arm": "Psoriasis Skin | Anti-TNF W12 Resp (n=11)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": -0.8438,
+      "p_nominal": 0.00195,
+      "q_global_bh96": 0.0208
+    },
+    {
+      "arm": "Psoriasis Skin | Anti-TNF W12 Resp (n=11)",
+      "module": "IFN_core",
+      "mean_dz": -2.0178,
+      "p_nominal": 0.00195,
+      "q_global_bh96": 0.0208
+    },
+    {
+      "arm": "Psoriasis Skin | Anti-TNF W12 Resp (n=11)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.3101,
+      "p_nominal": 0.10156,
+      "q_global_bh96": 0.25397
+    },
+    {
+      "arm": "Psoriasis Skin | Anti-TNF W12 Resp (n=11)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.6265,
+      "p_nominal": 0.6377,
+      "q_global_bh96": 0.76524
+    },
+    {
+      "arm": "Psoriasis Skin | Anti-TNF W12 Resp (n=11)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": 0.8562,
+      "p_nominal": 0.01855,
+      "q_global_bh96": 0.0742
+    },
+    {
+      "arm": "Psoriasis Skin | Anti-TNF W12 NonR (n=4)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": 1.0674,
+      "p_nominal": 0.125,
+      "q_global_bh96": 0.27273
+    },
+    {
+      "arm": "Psoriasis Skin | Anti-TNF W12 NonR (n=4)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": 1.016,
+      "p_nominal": 0.375,
+      "q_global_bh96": 0.5625
+    },
+    {
+      "arm": "Psoriasis Skin | Anti-TNF W12 NonR (n=4)",
+      "module": "IFN_core",
+      "mean_dz": -1.1057,
+      "p_nominal": 0.25,
+      "q_global_bh96": 0.42857
+    },
+    {
+      "arm": "Psoriasis Skin | Anti-TNF W12 NonR (n=4)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.0005,
+      "p_nominal": 0.875,
+      "q_global_bh96": 0.95455
+    },
+    {
+      "arm": "Psoriasis Skin | Anti-TNF W12 NonR (n=4)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.2789,
+      "p_nominal": 0.625,
+      "q_global_bh96": 0.76524
+    },
+    {
+      "arm": "Psoriasis Skin | Anti-TNF W12 NonR (n=4)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": 0.778,
+      "p_nominal": 0.125,
+      "q_global_bh96": 0.27273
+    },
+    {
+      "arm": "UC Colon | Anti-TNF W4-6 Resp (n=8)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": -0.3257,
+      "p_nominal": 0.25,
+      "q_global_bh96": 0.42857
+    },
+    {
+      "arm": "UC Colon | Anti-TNF W4-6 Resp (n=8)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": -1.3348,
+      "p_nominal": 0.00781,
+      "q_global_bh96": 0.04165
+    },
+    {
+      "arm": "UC Colon | Anti-TNF W4-6 Resp (n=8)",
+      "module": "IFN_core",
+      "mean_dz": -0.9061,
+      "p_nominal": 0.03906,
+      "q_global_bh96": 0.13392
+    },
+    {
+      "arm": "UC Colon | Anti-TNF W4-6 Resp (n=8)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.5159,
+      "p_nominal": 0.05469,
+      "q_global_bh96": 0.16936
+    },
+    {
+      "arm": "UC Colon | Anti-TNF W4-6 Resp (n=8)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.7603,
+      "p_nominal": 0.00781,
+      "q_global_bh96": 0.04165
+    },
+    {
+      "arm": "UC Colon | Anti-TNF W4-6 Resp (n=8)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": -0.3763,
+      "p_nominal": 0.07812,
+      "q_global_bh96": 0.20832
+    },
+    {
+      "arm": "UC Colon | Anti-TNF W4-6 NonR (n=16)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": -0.3466,
+      "p_nominal": 0.07391,
+      "q_global_bh96": 0.20272
+    },
+    {
+      "arm": "UC Colon | Anti-TNF W4-6 NonR (n=16)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": -0.7229,
+      "p_nominal": 0.0155,
+      "q_global_bh96": 0.06624
+    },
+    {
+      "arm": "UC Colon | Anti-TNF W4-6 NonR (n=16)",
+      "module": "IFN_core",
+      "mean_dz": -0.2724,
+      "p_nominal": 0.70572,
+      "q_global_bh96": 0.81625
+    },
+    {
+      "arm": "UC Colon | Anti-TNF W4-6 NonR (n=16)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.3234,
+      "p_nominal": 0.0654,
+      "q_global_bh96": 0.18466
+    },
+    {
+      "arm": "UC Colon | Anti-TNF W4-6 NonR (n=16)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.543,
+      "p_nominal": 0.01099,
+      "q_global_bh96": 0.05553
+    },
+    {
+      "arm": "UC Colon | Anti-TNF W4-6 NonR (n=16)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": -0.3619,
+      "p_nominal": 0.17535,
+      "q_global_bh96": 0.35816
+    },
+    {
+      "arm": "CD Colon | Anti-TNF W4-6 Resp (n=11)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": -0.2492,
+      "p_nominal": 0.6377,
+      "q_global_bh96": 0.76524
+    },
+    {
+      "arm": "CD Colon | Anti-TNF W4-6 Resp (n=11)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": -1.1861,
+      "p_nominal": 0.00098,
+      "q_global_bh96": 0.0208
+    },
+    {
+      "arm": "CD Colon | Anti-TNF W4-6 Resp (n=11)",
+      "module": "IFN_core",
+      "mean_dz": -0.816,
+      "p_nominal": 0.04199,
+      "q_global_bh96": 0.139
+    },
+    {
+      "arm": "CD Colon | Anti-TNF W4-6 Resp (n=11)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -1.1289,
+      "p_nominal": 0.00098,
+      "q_global_bh96": 0.0208
+    },
+    {
+      "arm": "CD Colon | Anti-TNF W4-6 Resp (n=11)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.8341,
+      "p_nominal": 0.00293,
+      "q_global_bh96": 0.02557
+    },
+    {
+      "arm": "CD Colon | Anti-TNF W4-6 Resp (n=11)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": -0.7445,
+      "p_nominal": 0.00195,
+      "q_global_bh96": 0.0208
+    },
+    {
+      "arm": "CD Colon | Anti-TNF W4-6 NonR (n=7)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": -0.1731,
+      "p_nominal": 0.57812,
+      "q_global_bh96": 0.73026
+    },
+    {
+      "arm": "CD Colon | Anti-TNF W4-6 NonR (n=7)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": -0.2176,
+      "p_nominal": 0.46875,
+      "q_global_bh96": 0.6338
+    },
+    {
+      "arm": "CD Colon | Anti-TNF W4-6 NonR (n=7)",
+      "module": "IFN_core",
+      "mean_dz": -0.0137,
+      "p_nominal": 0.9375,
+      "q_global_bh96": 0.98641
+    },
+    {
+      "arm": "CD Colon | Anti-TNF W4-6 NonR (n=7)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.1953,
+      "p_nominal": 0.6875,
+      "q_global_bh96": 0.81402
+    },
+    {
+      "arm": "CD Colon | Anti-TNF W4-6 NonR (n=7)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.2549,
+      "p_nominal": 0.29688,
+      "q_global_bh96": 0.49139
+    },
+    {
+      "arm": "CD Colon | Anti-TNF W4-6 NonR (n=7)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": -0.0288,
+      "p_nominal": 0.9375,
+      "q_global_bh96": 0.98641
+    },
+    {
+      "arm": "CD Ileum | Anti-TNF W4-6 Resp (n=8)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": -0.698,
+      "p_nominal": 0.01562,
+      "q_global_bh96": 0.06624
+    },
+    {
+      "arm": "CD Ileum | Anti-TNF W4-6 Resp (n=8)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": -0.7286,
+      "p_nominal": 0.01562,
+      "q_global_bh96": 0.06624
+    },
+    {
+      "arm": "CD Ileum | Anti-TNF W4-6 Resp (n=8)",
+      "module": "IFN_core",
+      "mean_dz": 0.2707,
+      "p_nominal": 0.25,
+      "q_global_bh96": 0.42857
+    },
+    {
+      "arm": "CD Ileum | Anti-TNF W4-6 Resp (n=8)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.727,
+      "p_nominal": 0.00781,
+      "q_global_bh96": 0.04165
+    },
+    {
+      "arm": "CD Ileum | Anti-TNF W4-6 Resp (n=8)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.3205,
+      "p_nominal": 0.25,
+      "q_global_bh96": 0.42857
+    },
+    {
+      "arm": "CD Ileum | Anti-TNF W4-6 Resp (n=8)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": -0.6326,
+      "p_nominal": 0.02344,
+      "q_global_bh96": 0.08655
+    },
+    {
+      "arm": "CD Ileum | Anti-TNF W4-6 NonR (n=10)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": -0.5286,
+      "p_nominal": 0.01953,
+      "q_global_bh96": 0.075
+    },
+    {
+      "arm": "CD Ileum | Anti-TNF W4-6 NonR (n=10)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": -0.4558,
+      "p_nominal": 0.00586,
+      "q_global_bh96": 0.03904
+    },
+    {
+      "arm": "CD Ileum | Anti-TNF W4-6 NonR (n=10)",
+      "module": "IFN_core",
+      "mean_dz": 0.3807,
+      "p_nominal": 1.0,
+      "q_global_bh96": 1.0
+    },
+    {
+      "arm": "CD Ileum | Anti-TNF W4-6 NonR (n=10)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.3313,
+      "p_nominal": 0.00391,
+      "q_global_bh96": 0.03128
+    },
+    {
+      "arm": "CD Ileum | Anti-TNF W4-6 NonR (n=10)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.3811,
+      "p_nominal": 0.02734,
+      "q_global_bh96": 0.09721
+    },
+    {
+      "arm": "CD Ileum | Anti-TNF W4-6 NonR (n=10)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": -0.1435,
+      "p_nominal": 0.49219,
+      "q_global_bh96": 0.64726
+    },
+    {
+      "arm": "UC Colon | Anti-$\\alpha_4\\beta_7$ VDZ W52 Healed (n=13)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": -0.6437,
+      "p_nominal": 0.05737,
+      "q_global_bh96": 0.17211
+    },
+    {
+      "arm": "UC Colon | Anti-$\\alpha_4\\beta_7$ VDZ W52 Healed (n=13)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": -1.388,
+      "p_nominal": 0.00024,
+      "q_global_bh96": 0.0208
+    },
+    {
+      "arm": "UC Colon | Anti-$\\alpha_4\\beta_7$ VDZ W52 Healed (n=13)",
+      "module": "IFN_core",
+      "mean_dz": -0.8291,
+      "p_nominal": 0.00464,
+      "q_global_bh96": 0.03426
+    },
+    {
+      "arm": "UC Colon | Anti-$\\alpha_4\\beta_7$ VDZ W52 Healed (n=13)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": -0.8916,
+      "p_nominal": 0.00049,
+      "q_global_bh96": 0.0208
+    },
+    {
+      "arm": "UC Colon | Anti-$\\alpha_4\\beta_7$ VDZ W52 Healed (n=13)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": -0.4868,
+      "p_nominal": 0.00122,
+      "q_global_bh96": 0.0208
+    },
+    {
+      "arm": "UC Colon | Anti-$\\alpha_4\\beta_7$ VDZ W52 Healed (n=13)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": -1.0522,
+      "p_nominal": 0.0061,
+      "q_global_bh96": 0.03904
+    },
+    {
+      "arm": "UC Colon | Anti-$\\alpha_4\\beta_7$ VDZ W52 NotHealed (n=6)",
+      "module": "CD20_Bcell_target",
+      "mean_dz": 0.0653,
+      "p_nominal": 1.0,
+      "q_global_bh96": 1.0
+    },
+    {
+      "arm": "UC Colon | Anti-$\\alpha_4\\beta_7$ VDZ W52 NotHealed (n=6)",
+      "module": "Plasma_cell_longlived",
+      "mean_dz": 0.4061,
+      "p_nominal": 0.3125,
+      "q_global_bh96": 0.5
+    },
+    {
+      "arm": "UC Colon | Anti-$\\alpha_4\\beta_7$ VDZ W52 NotHealed (n=6)",
+      "module": "IFN_core",
+      "mean_dz": -0.228,
+      "p_nominal": 0.4375,
+      "q_global_bh96": 0.62687
+    },
+    {
+      "arm": "UC Colon | Anti-$\\alpha_4\\beta_7$ VDZ W52 NotHealed (n=6)",
+      "module": "Immunofibroblast_ELS_niche",
+      "mean_dz": 0.0211,
+      "p_nominal": 1.0,
+      "q_global_bh96": 1.0
+    },
+    {
+      "arm": "UC Colon | Anti-$\\alpha_4\\beta_7$ VDZ W52 NotHealed (n=6)",
+      "module": "Apoptosis_Damage_pure",
+      "mean_dz": 0.3194,
+      "p_nominal": 0.21875,
+      "q_global_bh96": 0.42
+    },
+    {
+      "arm": "UC Colon | Anti-$\\alpha_4\\beta_7$ VDZ W52 NotHealed (n=6)",
+      "module": "Fibrosis_ECM_pure",
+      "mean_dz": 0.3904,
+      "p_nominal": 0.3125,
+      "q_global_bh96": 0.5
+    }
+  ]
+}

@@ -1,0 +1,964 @@
+{
+  "GSE45867": {
+    "gse_id": "GSE45867",
+    "series_title": "Effects of tocilizumab versus methotrexate therapy on gene expression profiles in the early rheumatoid arthrtis synovium",
+    "n_samples": 40,
+    "platforms": [
+      "GPL570"
+    ],
+    "gpl_files": {
+      "GPL570": "c:\\Users\\sukuy\\Desktop\\debug\\pan_autoimmune_dynamics\\data\\GPL570.annot.gz"
+    },
+    "n_preview_rows": 5000,
+    "val_min": -5.1945,
+    "val_median": 0.0,
+    "val_max": 9.6566,
+    "nan_frac_preview": 0.0,
+    "char_rows_summary": [
+      {
+        "n_unique": 2,
+        "examples": [
+          "gender: F",
+          "gender: M"
+        ]
+      },
+      {
+        "n_unique": 15,
+        "examples": [
+          "age: 25",
+          "age: 29",
+          "age: 31",
+          "age: 41",
+          "age: 48",
+          "age: 49",
+          "age: 53",
+          "age: 58"
+        ]
+      },
+      {
+        "n_unique": 38,
+        "examples": [
+          "disease activity score (das)-28crp: 1.21",
+          "disease activity score (das)-28crp: 1.22",
+          "disease activity score (das)-28crp: 1.47",
+          "disease activity score (das)-28crp: 1.61",
+          "disease activity score (das)-28crp: 1.81",
+          "disease activity score (das)-28crp: 2.36",
+          "disease activity score (das)-28crp: 2.41",
+          "disease activity score (das)-28crp: 2.45"
+        ]
+      }
+    ],
+    "sample_previews": [
+      {
+        "gsm": "GSM1116933",
+        "title": "Synovial tissue prior to Tocilizumab therapy, repl 1",
+        "source": "Knee synovial biopsies, obtained by needle arthroscopy, in untreated patient with early rheumatoid arthritis (< 1 year disease duration)",
+        "chars": [
+          "gender: F",
+          "age: 65",
+          "disease activity score (das)-28crp: 4.26"
+        ]
+      },
+      {
+        "gsm": "GSM1116934",
+        "title": "Synovial tissue after to Tocilizumab therapy, repl 1",
+        "source": "Knee synovial biopsies, obtained by needle arthroscopy, 12 weeks after initiation of Tocilizumab therapy (8 mg/kg, q1m)",
+        "chars": [
+          "gender: F",
+          "age: 65",
+          "disease activity score (das)-28crp: 2.89"
+        ]
+      },
+      {
+        "gsm": "GSM1116935",
+        "title": "Synovial tissue prior to Tocilizumab therapy, repl 2",
+        "source": "Knee synovial biopsies, obtained by needle arthroscopy, in untreated patient with early rheumatoid arthritis (< 1 year disease duration)",
+        "chars": [
+          "gender: M",
+          "age: 49",
+          "disease activity score (das)-28crp: 5.67"
+        ]
+      },
+      {
+        "gsm": "GSM1116936",
+        "title": "Synovial tissue after to Tocilizumab therapy, repl 2",
+        "source": "Knee synovial biopsies, obtained by needle arthroscopy, 12 weeks after initiation of Tocilizumab therapy (8 mg/kg, q1m)",
+        "chars": [
+          "gender: M",
+          "age: 49",
+          "disease activity score (das)-28crp: 1.22"
+        ]
+      },
+      {
+        "gsm": "GSM1116937",
+        "title": "Synovial tissue prior to Tocilizumab therapy, repl 3",
+        "source": "Knee synovial biopsies, obtained by needle arthroscopy, in untreated patient with early rheumatoid arthritis (< 1 year disease duration)",
+        "chars": [
+          "gender: F",
+          "age: 41",
+          "disease activity score (das)-28crp: 5.07"
+        ]
+      },
+      {
+        "gsm": "GSM1116938",
+        "title": "Synovial tissue after to Tocilizumab therapy, repl 3",
+        "source": "Knee synovial biopsies, obtained by needle arthroscopy, 12 weeks after initiation of Tocilizumab therapy (8 mg/kg, q1m)",
+        "chars": [
+          "gender: F",
+          "age: 41",
+          "disease activity score (das)-28crp: 2.64"
+        ]
+      },
+      {
+        "gsm": "GSM1116939",
+        "title": "Synovial tissue prior to Tocilizumab therapy, repl 4",
+        "source": "Knee synovial biopsies, obtained by needle arthroscopy, in untreated patient with early rheumatoid arthritis (< 1 year disease duration)",
+        "chars": [
+          "gender: F",
+          "age: 29",
+          "disease activity score (das)-28crp: 4.98"
+        ]
+      },
+      {
+        "gsm": "GSM1116940",
+        "title": "Synovial tissue after to Tocilizumab therapy, repl 4",
+        "source": "Knee synovial biopsies, obtained by needle arthroscopy, 12 weeks after initiation of Tocilizumab therapy (8 mg/kg, q1m)",
+        "chars": [
+          "gender: F",
+          "age: 29",
+          "disease activity score (das)-28crp: 1.21"
+        ]
+      },
+      {
+        "gsm": "GSM1116941",
+        "title": "Synovial tissue prior to Tocilizumab therapy, repl 5",
+        "source": "Knee synovial biopsies, obtained by needle arthroscopy, in untreated patient with early rheumatoid arthritis (< 1 year disease duration)",
+        "chars": [
+          "gender: M",
+          "age: 48",
+          "disease activity score (das)-28crp: 4.08"
+        ]
+      },
+      {
+        "gsm": "GSM1116942",
+        "title": "Synovial tissue after to Tocilizumab therapy, repl 5",
+        "source": "Knee synovial biopsies, obtained by needle arthroscopy, 12 weeks after initiation of Tocilizumab therapy (8 mg/kg, q1m)",
+        "chars": [
+          "gender: M",
+          "age: 48",
+          "disease activity score (das)-28crp: 1.47"
+        ]
+      },
+      {
+        "gsm": "GSM1116943",
+        "title": "Synovial tissue prior to Tocilizumab therapy, repl 6",
+        "source": "Knee synovial biopsies, obtained by needle arthroscopy, in untreated patient with early rheumatoid arthritis (< 1 year disease duration)",
+        "chars": [
+          "gender: F",
+          "age: 66",
+          "disease activity score (das)-28crp: 6.88"
+        ]
+      },
+      {
+        "gsm": "GSM1116944",
+        "title": "Synovial tissue after to Tocilizumab therapy, repl 6",
+        "source": "Knee synovial biopsies, obtained by needle arthroscopy, 12 weeks after initiation of Tocilizumab therapy (8 mg/kg, q1m)",
+        "chars": [
+          "gender: F",
+          "age: 66",
+          "disease activity score (das)-28crp: 3.46"
+        ]
+      }
+    ]
+  },
+  "GSE16879": {
+    "gse_id": "GSE16879",
+    "series_title": "Mucosal expression profiling in patients with inflammatory bowel disease before and after first infliximab treatment",
+    "n_samples": 133,
+    "platforms": [
+      "GPL570"
+    ],
+    "gpl_files": {
+      "GPL570": "c:\\Users\\sukuy\\Desktop\\debug\\pan_autoimmune_dynamics\\data\\GPL570.annot.gz"
+    },
+    "n_preview_rows": 5000,
+    "val_min": 0.0,
+    "val_median": 19.8,
+    "val_max": 68421.7,
+    "nan_frac_preview": 0.0,
+    "char_rows_summary": [
+      {
+        "n_unique": 2,
+        "examples": [
+          "tissue: Colon",
+          "tissue: Ileum"
+        ]
+      },
+      {
+        "n_unique": 3,
+        "examples": [
+          "disease: CD",
+          "disease: Control",
+          "disease: UC"
+        ]
+      },
+      {
+        "n_unique": 3,
+        "examples": [
+          "response to infliximab: No",
+          "response to infliximab: Not applicable",
+          "response to infliximab: Yes"
+        ]
+      },
+      {
+        "n_unique": 3,
+        "examples": [
+          "before or after first infliximab treatment: After first infliximab treatment",
+          "before or after first infliximab treatment: Before first infliximab treatment",
+          "before or after first infliximab treatment: Not applicable"
+        ]
+      }
+    ],
+    "sample_previews": [
+      {
+        "gsm": "GSM364627",
+        "title": "CO1",
+        "source": "Colonic mucosal biopsy from control individual",
+        "chars": [
+          "tissue: Colon",
+          "disease: Control",
+          "response to infliximab: Not applicable",
+          "before or after first infliximab treatment: Not applicable"
+        ]
+      },
+      {
+        "gsm": "GSM364628",
+        "title": "CO2",
+        "source": "Colonic mucosal biopsy from control individual",
+        "chars": [
+          "tissue: Colon",
+          "disease: Control",
+          "response to infliximab: Not applicable",
+          "before or after first infliximab treatment: Not applicable"
+        ]
+      },
+      {
+        "gsm": "GSM364629",
+        "title": "CO3",
+        "source": "Colonic mucosal biopsy from control individual",
+        "chars": [
+          "tissue: Colon",
+          "disease: Control",
+          "response to infliximab: Not applicable",
+          "before or after first infliximab treatment: Not applicable"
+        ]
+      },
+      {
+        "gsm": "GSM364630",
+        "title": "CO4",
+        "source": "Colonic mucosal biopsy from control individual",
+        "chars": [
+          "tissue: Colon",
+          "disease: Control",
+          "response to infliximab: Not applicable",
+          "before or after first infliximab treatment: Not applicable"
+        ]
+      },
+      {
+        "gsm": "GSM364631",
+        "title": "CO5",
+        "source": "Colonic mucosal biopsy from control individual",
+        "chars": [
+          "tissue: Colon",
+          "disease: Control",
+          "response to infliximab: Not applicable",
+          "before or after first infliximab treatment: Not applicable"
+        ]
+      },
+      {
+        "gsm": "GSM364632",
+        "title": "CO6",
+        "source": "Colonic mucosal biopsy from control individual",
+        "chars": [
+          "tissue: Colon",
+          "disease: Control",
+          "response to infliximab: Not applicable",
+          "before or after first infliximab treatment: Not applicable"
+        ]
+      },
+      {
+        "gsm": "GSM364633",
+        "title": "UCR1_beforeT",
+        "source": "Colonic mucosal biopsy from UC responder before first infliximab treatment",
+        "chars": [
+          "tissue: Colon",
+          "disease: UC",
+          "response to infliximab: Yes",
+          "before or after first infliximab treatment: Before first infliximab treatment"
+        ]
+      },
+      {
+        "gsm": "GSM364634",
+        "title": "UCR2_beforeT",
+        "source": "Colonic mucosal biopsy from UC responder before first infliximab treatment",
+        "chars": [
+          "tissue: Colon",
+          "disease: UC",
+          "response to infliximab: Yes",
+          "before or after first infliximab treatment: Before first infliximab treatment"
+        ]
+      },
+      {
+        "gsm": "GSM364635",
+        "title": "UCR3_beforeT",
+        "source": "Colonic mucosal biopsy from UC responder before first infliximab treatment",
+        "chars": [
+          "tissue: Colon",
+          "disease: UC",
+          "response to infliximab: Yes",
+          "before or after first infliximab treatment: Before first infliximab treatment"
+        ]
+      },
+      {
+        "gsm": "GSM364636",
+        "title": "UCR4_beforeT",
+        "source": "Colonic mucosal biopsy from UC responder before first infliximab treatment",
+        "chars": [
+          "tissue: Colon",
+          "disease: UC",
+          "response to infliximab: Yes",
+          "before or after first infliximab treatment: Before first infliximab treatment"
+        ]
+      },
+      {
+        "gsm": "GSM364637",
+        "title": "UCR5_beforeT",
+        "source": "Colonic mucosal biopsy from UC responder before first infliximab treatment",
+        "chars": [
+          "tissue: Colon",
+          "disease: UC",
+          "response to infliximab: Yes",
+          "before or after first infliximab treatment: Before first infliximab treatment"
+        ]
+      },
+      {
+        "gsm": "GSM364638",
+        "title": "UCR6_beforeT",
+        "source": "Colonic mucosal biopsy from UC responder before first infliximab treatment",
+        "chars": [
+          "tissue: Colon",
+          "disease: UC",
+          "response to infliximab: Yes",
+          "before or after first infliximab treatment: Before first infliximab treatment"
+        ]
+      }
+    ]
+  },
+  "GSE73661": {
+    "gse_id": "GSE73661",
+    "series_title": "The effect of vedolizumab (anti-α4β7-integrin) therapy on colonic mucosal gene expression in patients with ulcerative colitis (UC)",
+    "n_samples": 178,
+    "platforms": [
+      "GPL6244"
+    ],
+    "gpl_files": {
+      "GPL6244": "c:\\Users\\sukuy\\Desktop\\debug\\pan_autoimmune_dynamics\\data\\GPL6244.annot.gz"
+    },
+    "n_preview_rows": 5000,
+    "val_min": 1.9707,
+    "val_median": 6.4154,
+    "val_max": 14.0552,
+    "nan_frac_preview": 0.0,
+    "char_rows_summary": [
+      {
+        "n_unique": 78,
+        "examples": [
+          "study individual number: 1",
+          "study individual number: 10",
+          "study individual number: 11",
+          "study individual number: 12",
+          "study individual number: 13",
+          "study individual number: 14",
+          "study individual number: 15",
+          "study individual number: 16"
+        ]
+      },
+      {
+        "n_unique": 16,
+        "examples": [
+          "week (w): CO",
+          "week (w): W0",
+          "week (w): W10",
+          "week (w): W12",
+          "week (w): W14",
+          "week (w): W16",
+          "week (w): W18",
+          "week (w): W26"
+        ]
+      },
+      {
+        "n_unique": 7,
+        "examples": [
+          "induction therapy_maintenance therapy: CO",
+          "induction therapy_maintenance therapy: IFX",
+          "induction therapy_maintenance therapy: plac_plac",
+          "induction therapy_maintenance therapy: vdz4w",
+          "induction therapy_maintenance therapy: vdz_plac",
+          "induction therapy_maintenance therapy: vdz_vdz4w",
+          "induction therapy_maintenance therapy: vdz_vdz8w"
+        ]
+      },
+      {
+        "n_unique": 5,
+        "examples": [
+          "mayo endoscopic subscore: 0",
+          "mayo endoscopic subscore: 1",
+          "mayo endoscopic subscore: 2",
+          "mayo endoscopic subscore: 3",
+          "mayo endoscopic subscore: CO"
+        ]
+      },
+      {
+        "n_unique": 1,
+        "examples": [
+          "tissue: colonic mucosal biopsy"
+        ]
+      }
+    ],
+    "sample_previews": [
+      {
+        "gsm": "GSM1900148",
+        "title": "Bp069_Active UC W0_IFX_43",
+        "source": "Colonic mucosal biopsy from active UC patient 43 before infliximab (IFX) therapy",
+        "chars": [
+          "study individual number: 43",
+          "week (w): W0",
+          "induction therapy_maintenance therapy: IFX",
+          "mayo endoscopic subscore: 3",
+          "tissue: colonic mucosal biopsy"
+        ]
+      },
+      {
+        "gsm": "GSM1900149",
+        "title": "Bp072_UC NR W4/6_IFX_43",
+        "source": "Colonic mucosal biopsy from UC non-responder (NR) 43 week (W) 4-6 after infliximab (IFX) therapy",
+        "chars": [
+          "study individual number: 43",
+          "week (w): W4_W6",
+          "induction therapy_maintenance therapy: IFX",
+          "mayo endoscopic subscore: 3",
+          "tissue: colonic mucosal biopsy"
+        ]
+      },
+      {
+        "gsm": "GSM1900150",
+        "title": "Bp073_Control_2",
+        "source": "Colonic mucosal biopsy from control individual 2",
+        "chars": [
+          "study individual number: 2",
+          "week (w): CO",
+          "induction therapy_maintenance therapy: CO",
+          "mayo endoscopic subscore: CO",
+          "tissue: colonic mucosal biopsy"
+        ]
+      },
+      {
+        "gsm": "GSM1900151",
+        "title": "Bp075_Control_3",
+        "source": "Colonic mucosal biopsy from control individual 3",
+        "chars": [
+          "study individual number: 3",
+          "week (w): CO",
+          "induction therapy_maintenance therapy: CO",
+          "mayo endoscopic subscore: CO",
+          "tissue: colonic mucosal biopsy"
+        ]
+      },
+      {
+        "gsm": "GSM1900152",
+        "title": "Bp076_Control_4",
+        "source": "Colonic mucosal biopsy from control individual 2",
+        "chars": [
+          "study individual number: 4",
+          "week (w): CO",
+          "induction therapy_maintenance therapy: CO",
+          "mayo endoscopic subscore: CO",
+          "tissue: colonic mucosal biopsy"
+        ]
+      },
+      {
+        "gsm": "GSM1900153",
+        "title": "Bp077_Control_7",
+        "source": "Colonic mucosal biopsy from control individual 2",
+        "chars": [
+          "study individual number: 7",
+          "week (w): CO",
+          "induction therapy_maintenance therapy: CO",
+          "mayo endoscopic subscore: CO",
+          "tissue: colonic mucosal biopsy"
+        ]
+      },
+      {
+        "gsm": "GSM1900154",
+        "title": "Bp079_Active UC W0_IFX_5",
+        "source": "Colonic mucosal biopsy from active UC patient 5 before infliximab (IFX) therapy",
+        "chars": [
+          "study individual number: 5",
+          "week (w): W0",
+          "induction therapy_maintenance therapy: IFX",
+          "mayo endoscopic subscore: 3",
+          "tissue: colonic mucosal biopsy"
+        ]
+      },
+      {
+        "gsm": "GSM1900155",
+        "title": "Bp080_Active UC W0_IFX_45",
+        "source": "Colonic mucosal biopsy from active UC patient 45 before infliximab (IFX) therapy",
+        "chars": [
+          "study individual number: 45",
+          "week (w): W0",
+          "induction therapy_maintenance therapy: IFX",
+          "mayo endoscopic subscore: 3",
+          "tissue: colonic mucosal biopsy"
+        ]
+      },
+      {
+        "gsm": "GSM1900156",
+        "title": "Bp083_UC NR W4/6_IFX_5",
+        "source": "Colonic mucosal biopsy from UC non-responder (NR) 5 week (W) 4-6 after infliximab (IFX) therapy",
+        "chars": [
+          "study individual number: 5",
+          "week (w): W4_W6",
+          "induction therapy_maintenance therapy: IFX",
+          "mayo endoscopic subscore: 3",
+          "tissue: colonic mucosal biopsy"
+        ]
+      },
+      {
+        "gsm": "GSM1900157",
+        "title": "Bp084_UC NR W4/6_IFX_45",
+        "source": "Colonic mucosal biopsy from UC non-responder (NR) 45 week (W) 4-6 after infliximab (IFX) therapy",
+        "chars": [
+          "study individual number: 45",
+          "week (w): W4_W6",
+          "induction therapy_maintenance therapy: IFX",
+          "mayo endoscopic subscore: 3",
+          "tissue: colonic mucosal biopsy"
+        ]
+      },
+      {
+        "gsm": "GSM1900158",
+        "title": "Bp086_Active UC W0_IFX_57",
+        "source": "Colonic mucosal biopsy from active UC patient 57 before infliximab (IFX) therapy",
+        "chars": [
+          "study individual number: 57",
+          "week (w): W0",
+          "induction therapy_maintenance therapy: IFX",
+          "mayo endoscopic subscore: 3",
+          "tissue: colonic mucosal biopsy"
+        ]
+      },
+      {
+        "gsm": "GSM1900159",
+        "title": "Bp089_Control_1",
+        "source": "Colonic mucosal biopsy from control individual 1",
+        "chars": [
+          "study individual number: 1",
+          "week (w): CO",
+          "induction therapy_maintenance therapy: CO",
+          "mayo endoscopic subscore: CO",
+          "tissue: colonic mucosal biopsy"
+        ]
+      }
+    ]
+  },
+  "GSE11903": {
+    "gse_id": "GSE11903",
+    "series_title": "Effective treatment of psoriasis with etanercept is linked to suppression of IL17 signaling, not immediate response TNF",
+    "n_samples": 89,
+    "platforms": [
+      "GPL571"
+    ],
+    "gpl_files": {
+      "GPL571": "c:\\Users\\sukuy\\Desktop\\debug\\pan_autoimmune_dynamics\\data\\GPL571.annot.gz"
+    },
+    "n_preview_rows": 5000,
+    "val_min": 1.1848,
+    "val_median": 8.1489,
+    "val_max": 15.7657,
+    "nan_frac_preview": 0.0,
+    "char_rows_summary": [
+      {
+        "n_unique": 15,
+        "examples": [
+          "Patient: A",
+          "Patient: B",
+          "Patient: C",
+          "Patient: D",
+          "Patient: E",
+          "Patient: F",
+          "Patient: G",
+          "Patient: H"
+        ]
+      },
+      {
+        "n_unique": 5,
+        "examples": [
+          "Time: 0",
+          "Time: 1 week",
+          "Time: 12 weeks",
+          "Time: 2 weeks",
+          "Time: 4 weeks"
+        ]
+      },
+      {
+        "n_unique": 2,
+        "examples": [
+          "Group: non-responder",
+          "Group: responder"
+        ]
+      },
+      {
+        "n_unique": 2,
+        "examples": [
+          "Condition: lesional",
+          "Condition: non-lesional"
+        ]
+      }
+    ],
+    "sample_previews": [
+      {
+        "gsm": "GSM300749",
+        "title": "A_NL_Time0",
+        "source": "Patient  A, non-lesion, time: 0",
+        "chars": [
+          "Patient: A",
+          "Time: 0",
+          "Group: responder",
+          "Condition: non-lesional"
+        ]
+      },
+      {
+        "gsm": "GSM300750",
+        "title": "A_LS_Time0",
+        "source": "Patient  A, lesion, time: 0",
+        "chars": [
+          "Patient: A",
+          "Time: 0",
+          "Group: responder",
+          "Condition: lesional"
+        ]
+      },
+      {
+        "gsm": "GSM300751",
+        "title": "A_LS_Wk1",
+        "source": "Patient  A, lesion, 1 week",
+        "chars": [
+          "Patient: A",
+          "Time: 1 week",
+          "Group: responder",
+          "Condition: lesional"
+        ]
+      },
+      {
+        "gsm": "GSM300752",
+        "title": "A_LS_Wk2",
+        "source": "Patient  A, lesion, 2 week",
+        "chars": [
+          "Patient: A",
+          "Time: 2 weeks",
+          "Group: responder",
+          "Condition: lesional"
+        ]
+      },
+      {
+        "gsm": "GSM300753",
+        "title": "A_LS_Wk4",
+        "source": "Patient  A, lesion, 4 week",
+        "chars": [
+          "Patient: A",
+          "Time: 4 weeks",
+          "Group: responder",
+          "Condition: lesional"
+        ]
+      },
+      {
+        "gsm": "GSM300754",
+        "title": "A_LS_Wk12",
+        "source": "Patient  A, lesion, 12 week",
+        "chars": [
+          "Patient: A",
+          "Time: 12 weeks",
+          "Group: responder",
+          "Condition: lesional"
+        ]
+      },
+      {
+        "gsm": "GSM300755",
+        "title": "B_NL_Time0",
+        "source": "Patient  B, non-lesion, time: 0",
+        "chars": [
+          "Patient: B",
+          "Time: 0",
+          "Group: non-responder",
+          "Condition: non-lesional"
+        ]
+      },
+      {
+        "gsm": "GSM300756",
+        "title": "B_LS_Time0",
+        "source": "Patient  B, lesion, time: 0",
+        "chars": [
+          "Patient: B",
+          "Time: 0",
+          "Group: non-responder",
+          "Condition: lesional"
+        ]
+      },
+      {
+        "gsm": "GSM300757",
+        "title": "B_LS_Wk1",
+        "source": "Patient  B, lesion, 1 week",
+        "chars": [
+          "Patient: B",
+          "Time: 1 week",
+          "Group: non-responder",
+          "Condition: lesional"
+        ]
+      },
+      {
+        "gsm": "GSM300758",
+        "title": "B_LS_Wk2",
+        "source": "Patient  B, lesion, 2 week",
+        "chars": [
+          "Patient: B",
+          "Time: 2 weeks",
+          "Group: non-responder",
+          "Condition: lesional"
+        ]
+      },
+      {
+        "gsm": "GSM300759",
+        "title": "B_LS_Wk4",
+        "source": "Patient  B, lesion, 4 week",
+        "chars": [
+          "Patient: B",
+          "Time: 4 weeks",
+          "Group: non-responder",
+          "Condition: lesional"
+        ]
+      },
+      {
+        "gsm": "GSM300760",
+        "title": "B_LS_Wk12",
+        "source": "Patient  B, lesion, 12 week",
+        "chars": [
+          "Patient: B",
+          "Time: 12 weeks",
+          "Group: non-responder",
+          "Condition: lesional"
+        ]
+      }
+    ]
+  },
+  "GSE127797": {
+    "gse_id": "GSE127797",
+    "series_title": "The Molecular Phenotype of Lupus Nephritis Histological Lesions",
+    "n_samples": 88,
+    "platforms": [
+      "GPL24299"
+    ],
+    "gpl_files": {
+      "GPL24299": "c:\\Users\\sukuy\\Desktop\\debug\\pan_autoimmune_dynamics\\data\\GPL24299_family.soft.gz"
+    },
+    "n_preview_rows": 5000,
+    "val_min": -0.0878,
+    "val_median": 3.631,
+    "val_max": 12.5109,
+    "nan_frac_preview": 0.0,
+    "char_rows_summary": [
+      {
+        "n_unique": 54,
+        "examples": [
+          "subject id: Patient 1",
+          "subject id: Patient 10",
+          "subject id: Patient 11",
+          "subject id: Patient 12",
+          "subject id: Patient 13",
+          "subject id: Patient 14",
+          "subject id: Patient 15",
+          "subject id: Patient 16"
+        ]
+      },
+      {
+        "n_unique": 8,
+        "examples": [
+          "class: 1",
+          "class: 2",
+          "class: 3",
+          "class: 3+5",
+          "class: 4",
+          "class: 4+5",
+          "class: 5",
+          "class: NA"
+        ]
+      },
+      {
+        "n_unique": 9,
+        "examples": [
+          "subclass: -",
+          "subclass: 0",
+          "subclass: 1",
+          "subclass: 2",
+          "subclass: 3",
+          "subclass: 4",
+          "subclass: 5",
+          "subclass: 6"
+        ]
+      },
+      {
+        "n_unique": 3,
+        "examples": [
+          "tissue: glomerular tissue",
+          "tissue: tubulointersticial tissue",
+          "tissue: tubulointerstitial tissue"
+        ]
+      }
+    ],
+    "sample_previews": [
+      {
+        "gsm": "GSM3638998",
+        "title": "Patient 1, tubulointerstitium",
+        "source": "Patient 1, tubulointerstitial tissue",
+        "chars": [
+          "subject id: Patient 1",
+          "class: 4+5",
+          "subclass: 2",
+          "tissue: tubulointerstitial tissue"
+        ]
+      },
+      {
+        "gsm": "GSM3638999",
+        "title": "Patient 2, tubulointerstitium",
+        "source": "Patient 2, tubulointersticial tissue",
+        "chars": [
+          "subject id: Patient 2",
+          "class: 4",
+          "subclass: 2",
+          "tissue: tubulointersticial tissue"
+        ]
+      },
+      {
+        "gsm": "GSM3639000",
+        "title": "Patient 3, tubulointerstitium",
+        "source": "Patient 3, tubulointersticial tissue",
+        "chars": [
+          "subject id: Patient 3",
+          "class: 5",
+          "subclass: -",
+          "tissue: tubulointersticial tissue"
+        ]
+      },
+      {
+        "gsm": "GSM3639001",
+        "title": "Patient 4, tubulointerstitium",
+        "source": "Patient 4, tubulointersticial tissue",
+        "chars": [
+          "subject id: Patient 4",
+          "class: 4+5",
+          "subclass: 3",
+          "tissue: tubulointersticial tissue"
+        ]
+      },
+      {
+        "gsm": "GSM3639002",
+        "title": "Patient 5, tubulointerstitium",
+        "source": "Patient 5, tubulointersticial tissue",
+        "chars": [
+          "subject id: Patient 5",
+          "class: 3",
+          "subclass: 1",
+          "tissue: tubulointersticial tissue"
+        ]
+      },
+      {
+        "gsm": "GSM3639003",
+        "title": "Patient 6, tubulointerstitium",
+        "source": "Patient 6, tubulointersticial tissue",
+        "chars": [
+          "subject id: Patient 6",
+          "class: 4",
+          "subclass: 3",
+          "tissue: tubulointersticial tissue"
+        ]
+      },
+      {
+        "gsm": "GSM3639004",
+        "title": "Patient 7, tubulointerstitium",
+        "source": "Patient 7, tubulointersticial tissue",
+        "chars": [
+          "subject id: Patient 7",
+          "class: 4+5",
+          "subclass: 1",
+          "tissue: tubulointersticial tissue"
+        ]
+      },
+      {
+        "gsm": "GSM3639005",
+        "title": "Patient 9, tubulointerstitium",
+        "source": "Patient 9, tubulointersticial tissue",
+        "chars": [
+          "subject id: Patient 9",
+          "class: 4+5",
+          "subclass: 2",
+          "tissue: tubulointersticial tissue"
+        ]
+      },
+      {
+        "gsm": "GSM3639006",
+        "title": "Patient 10, tubulointerstitium",
+        "source": "Patient 10, tubulointersticial tissue",
+        "chars": [
+          "subject id: Patient 10",
+          "class: 5",
+          "subclass: -",
+          "tissue: tubulointersticial tissue"
+        ]
+      },
+      {
+        "gsm": "GSM3639007",
+        "title": "Patient 11, tubulointerstitium",
+        "source": "Patient 11, tubulointersticial tissue",
+        "chars": [
+          "subject id: Patient 11",
+          "class: 4",
+          "subclass: 1",
+          "tissue: tubulointersticial tissue"
+        ]
+      },
+      {
+        "gsm": "GSM3639008",
+        "title": "Patient 12, tubulointerstitium",
+        "source": "Patient 12, tubulointersticial tissue",
+        "chars": [
+          "subject id: Patient 12",
+          "class: 4+5",
+          "subclass: 3",
+          "tissue: tubulointersticial tissue"
+        ]
+      },
+      {
+        "gsm": "GSM3639009",
+        "title": "Patient 13, tubulointerstitium",
+        "source": "Patient 13, tubulointersticial tissue",
+        "chars": [
+          "subject id: Patient 13",
+          "class: 5",
+          "subclass: -",
+          "tissue: tubulointersticial tissue"
+        ]
+      }
+    ]
+  }
+}

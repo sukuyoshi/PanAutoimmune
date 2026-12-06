@@ -1,0 +1,1409 @@
+{
+  "n_total_paired_trajectories": 80,
+  "cohort_vector_summaries": {
+    "pSS_RTX_W48": {
+      "n_pairs": 5,
+      "mean_dz_6d": {
+        "CD20_Bcell_target": -0.8957,
+        "Plasma_cell_longlived": -0.4298,
+        "IFN_core": 0.3287,
+        "Immunofibroblast_ELS_niche": -0.4786,
+        "Apoptosis_Damage_pure": -0.3436,
+        "Fibrosis_ECM_pure": -0.0712
+      },
+      "sem_dz_6d": {
+        "CD20_Bcell_target": 0.2409,
+        "Plasma_cell_longlived": 0.3837,
+        "IFN_core": 0.3957,
+        "Immunofibroblast_ELS_niche": 0.4602,
+        "Apoptosis_Damage_pure": 0.3255,
+        "Fibrosis_ECM_pure": 0.5322
+      },
+      "norm_6d": 1.203,
+      "signflip_p_6d": 0.30997,
+      "norm_3d": 1.0181,
+      "signflip_p_3d": 0.31327
+    },
+    "pSS_PBO_W48": {
+      "n_pairs": 4,
+      "mean_dz_6d": {
+        "CD20_Bcell_target": 0.5206,
+        "Plasma_cell_longlived": -0.3256,
+        "IFN_core": -0.0798,
+        "Immunofibroblast_ELS_niche": 0.1392,
+        "Apoptosis_Damage_pure": 0.4207,
+        "Fibrosis_ECM_pure": 0.2442
+      },
+      "sem_dz_6d": {
+        "CD20_Bcell_target": 0.3429,
+        "Plasma_cell_longlived": 0.0997,
+        "IFN_core": 0.3444,
+        "Immunofibroblast_ELS_niche": 0.3601,
+        "Apoptosis_Damage_pure": 0.3539,
+        "Fibrosis_ECM_pure": 0.581
+      },
+      "norm_6d": 0.7996,
+      "signflip_p_6d": 0.62294,
+      "norm_3d": 0.5916,
+      "signflip_p_3d": 0.61784
+    },
+    "RA_RTX_W12": {
+      "n_pairs": 12,
+      "mean_dz_6d": {
+        "CD20_Bcell_target": -0.2671,
+        "Plasma_cell_longlived": -0.2825,
+        "IFN_core": -0.1627,
+        "Immunofibroblast_ELS_niche": -0.1787,
+        "Apoptosis_Damage_pure": -0.1835,
+        "Fibrosis_ECM_pure": -0.0471
+      },
+      "sem_dz_6d": {
+        "CD20_Bcell_target": 0.1286,
+        "Plasma_cell_longlived": 0.1394,
+        "IFN_core": 0.297,
+        "Immunofibroblast_ELS_niche": 0.1957,
+        "Apoptosis_Damage_pure": 0.1267,
+        "Fibrosis_ECM_pure": 0.1303
+      },
+      "norm_6d": 0.4954,
+      "signflip_p_6d": 0.27817,
+      "norm_3d": 0.3248,
+      "signflip_p_3d": 0.23878
+    },
+    "RA_TCZ_W12": {
+      "n_pairs": 12,
+      "mean_dz_6d": {
+        "CD20_Bcell_target": -0.0822,
+        "Plasma_cell_longlived": -0.3117,
+        "IFN_core": -0.317,
+        "Immunofibroblast_ELS_niche": -0.9851,
+        "Apoptosis_Damage_pure": -0.4323,
+        "Fibrosis_ECM_pure": -0.135
+      },
+      "sem_dz_6d": {
+        "CD20_Bcell_target": 0.1393,
+        "Plasma_cell_longlived": 0.2011,
+        "IFN_core": 0.5438,
+        "Immunofibroblast_ELS_niche": 0.2534,
+        "Apoptosis_Damage_pure": 0.3208,
+        "Fibrosis_ECM_pure": 0.3572
+      },
+      "norm_6d": 1.1747,
+      "signflip_p_6d": 0.11319,
+      "norm_3d": 0.9977,
+      "signflip_p_3d": 0.0103
+    },
+    "RA_MTX_W12": {
+      "n_pairs": 8,
+      "mean_dz_6d": {
+        "CD20_Bcell_target": 0.2363,
+        "Plasma_cell_longlived": 0.0382,
+        "IFN_core": -0.1987,
+        "Immunofibroblast_ELS_niche": -0.4465,
+        "Apoptosis_Damage_pure": -0.1067,
+        "Fibrosis_ECM_pure": 0.0085
+      },
+      "sem_dz_6d": {
+        "CD20_Bcell_target": 0.3021,
+        "Plasma_cell_longlived": 0.1797,
+        "IFN_core": 0.3122,
+        "Immunofibroblast_ELS_niche": 0.3717,
+        "Apoptosis_Damage_pure": 0.3132,
+        "Fibrosis_ECM_pure": 0.3681
+      },
+      "norm_6d": 0.5546,
+      "signflip_p_6d": 0.70163,
+      "norm_3d": 0.5052,
+      "signflip_p_3d": 0.59154
+    },
+    "SSc_FA_RTX_6M": {
+      "n_pairs": 10,
+      "mean_dz_6d": {
+        "CD20_Bcell_target": 0.0217,
+        "Plasma_cell_longlived": -0.2527,
+        "IFN_core": 0.08,
+        "Immunofibroblast_ELS_niche": -0.5784,
+        "Apoptosis_Damage_pure": -0.3235,
+        "Fibrosis_ECM_pure": -0.2394
+      },
+      "sem_dz_6d": {
+        "CD20_Bcell_target": 0.165,
+        "Plasma_cell_longlived": 0.1325,
+        "IFN_core": 0.3545,
+        "Immunofibroblast_ELS_niche": 0.1013,
+        "Apoptosis_Damage_pure": 0.1663,
+        "Fibrosis_ECM_pure": 0.1796
+      },
+      "norm_6d": 0.7531,
+      "signflip_p_6d": 0.0319,
+      "norm_3d": 0.6263,
+      "signflip_p_3d": 0.0162
+    },
+    "SSc_Back_RTX_6M": {
+      "n_pairs": 5,
+      "mean_dz_6d": {
+        "CD20_Bcell_target": 0.3685,
+        "Plasma_cell_longlived": 0.0683,
+        "IFN_core": 0.495,
+        "Immunofibroblast_ELS_niche": 0.4046,
+        "Apoptosis_Damage_pure": 0.3121,
+        "Fibrosis_ECM_pure": 0.7315
+      },
+      "sem_dz_6d": {
+        "CD20_Bcell_target": 0.1769,
+        "Plasma_cell_longlived": 0.532,
+        "IFN_core": 0.3393,
+        "Immunofibroblast_ELS_niche": 0.3791,
+        "Apoptosis_Damage_pure": 0.4088,
+        "Fibrosis_ECM_pure": 0.4085
+      },
+      "norm_6d": 1.087,
+      "signflip_p_6d": 0.37256,
+      "norm_3d": 0.9135,
+      "signflip_p_3d": 0.18728
+    },
+    "SSc_aTGFb_W7": {
+      "n_pairs": 14,
+      "mean_dz_6d": {
+        "CD20_Bcell_target": -0.0145,
+        "Plasma_cell_longlived": -0.2523,
+        "IFN_core": 0.1112,
+        "Immunofibroblast_ELS_niche": -0.2016,
+        "Apoptosis_Damage_pure": -0.1233,
+        "Fibrosis_ECM_pure": -0.1816
+      },
+      "sem_dz_6d": {
+        "CD20_Bcell_target": 0.2913,
+        "Plasma_cell_longlived": 0.1531,
+        "IFN_core": 0.2652,
+        "Immunofibroblast_ELS_niche": 0.1183,
+        "Apoptosis_Damage_pure": 0.1802,
+        "Fibrosis_ECM_pure": 0.1433
+      },
+      "norm_6d": 0.4063,
+      "signflip_p_6d": 0.64154,
+      "norm_3d": 0.2717,
+      "signflip_p_3d": 0.55974
+    },
+    "SSc_aTGFb_W24": {
+      "n_pairs": 10,
+      "mean_dz_6d": {
+        "CD20_Bcell_target": -0.2775,
+        "Plasma_cell_longlived": -0.3193,
+        "IFN_core": 0.1212,
+        "Immunofibroblast_ELS_niche": -0.5161,
+        "Apoptosis_Damage_pure": -0.1654,
+        "Fibrosis_ECM_pure": -0.2406
+      },
+      "sem_dz_6d": {
+        "CD20_Bcell_target": 0.3643,
+        "Plasma_cell_longlived": 0.2158,
+        "IFN_core": 0.3782,
+        "Immunofibroblast_ELS_niche": 0.1884,
+        "Apoptosis_Damage_pure": 0.1358,
+        "Fibrosis_ECM_pure": 0.2344
+      },
+      "norm_6d": 0.7384,
+      "signflip_p_6d": 0.26277,
+      "norm_3d": 0.6335,
+      "signflip_p_3d": 0.17318
+    }
+  },
+  "cosine_similarity_6d": {
+    "pSS_RTX_W48": {
+      "pSS_RTX_W48": 1.0,
+      "pSS_PBO_W48": -0.6041,
+      "RA_RTX_W12": 0.7703,
+      "RA_TCZ_W12": 0.5187,
+      "RA_MTX_W12": -0.0654,
+      "SSc_FA_RTX_6M": 0.5744,
+      "SSc_Back_RTX_6M": -0.4203,
+      "SSc_aTGFb_W7": 0.6338,
+      "SSc_aTGFb_W24": 0.8405
+    },
+    "pSS_PBO_W48": {
+      "pSS_RTX_W48": -0.6041,
+      "pSS_PBO_W48": 1.0,
+      "RA_RTX_W12": -0.3726,
+      "RA_TCZ_W12": -0.2852,
+      "RA_MTX_W12": 0.0484,
+      "SSc_FA_RTX_6M": -0.3119,
+      "SSc_Back_RTX_6M": 0.571,
+      "SSc_aTGFb_W7": -0.1803,
+      "SSc_aTGFb_W24": -0.424
+    },
+    "RA_RTX_W12": {
+      "pSS_RTX_W48": 0.7703,
+      "pSS_PBO_W48": -0.3726,
+      "RA_RTX_W12": 1.0,
+      "RA_TCZ_W12": 0.7274,
+      "RA_MTX_W12": 0.209,
+      "SSc_FA_RTX_6M": 0.6072,
+      "SSc_Back_RTX_6M": -0.6727,
+      "SSc_aTGFb_W7": 0.6174,
+      "SSc_aTGFb_W24": 0.7613
+    },
+    "RA_TCZ_W12": {
+      "pSS_RTX_W48": 0.5187,
+      "pSS_PBO_W48": -0.2852,
+      "RA_RTX_W12": 0.7274,
+      "RA_TCZ_W12": 1.0,
+      "RA_MTX_W12": 0.7928,
+      "SSc_FA_RTX_6M": 0.8969,
+      "SSc_Back_RTX_6M": -0.6584,
+      "SSc_aTGFb_W7": 0.6726,
+      "SSc_aTGFb_W24": 0.8027
+    },
+    "RA_MTX_W12": {
+      "pSS_RTX_W48": -0.0654,
+      "pSS_PBO_W48": 0.0484,
+      "RA_RTX_W12": 0.209,
+      "RA_TCZ_W12": 0.7928,
+      "RA_MTX_W12": 1.0,
+      "SSc_FA_RTX_6M": 0.6471,
+      "SSc_Back_RTX_6M": -0.359,
+      "SSc_aTGFb_W7": 0.2949,
+      "SSc_aTGFb_W24": 0.352
+    },
+    "SSc_FA_RTX_6M": {
+      "pSS_RTX_W48": 0.5744,
+      "pSS_PBO_W48": -0.3119,
+      "RA_RTX_W12": 0.6072,
+      "RA_TCZ_W12": 0.8969,
+      "RA_MTX_W12": 0.6471,
+      "SSc_FA_RTX_6M": 1.0,
+      "SSc_Back_RTX_6M": -0.586,
+      "SSc_aTGFb_W7": 0.8899,
+      "SSc_aTGFb_W24": 0.8882
+    },
+    "SSc_Back_RTX_6M": {
+      "pSS_RTX_W48": -0.4203,
+      "pSS_PBO_W48": 0.571,
+      "RA_RTX_W12": -0.6727,
+      "RA_TCZ_W12": -0.6584,
+      "RA_MTX_W12": -0.359,
+      "SSc_FA_RTX_6M": -0.586,
+      "SSc_Back_RTX_6M": 1.0,
+      "SSc_aTGFb_W7": -0.4991,
+      "SSc_aTGFb_W24": -0.6235
+    },
+    "SSc_aTGFb_W7": {
+      "pSS_RTX_W48": 0.6338,
+      "pSS_PBO_W48": -0.1803,
+      "RA_RTX_W12": 0.6174,
+      "RA_TCZ_W12": 0.6726,
+      "RA_MTX_W12": 0.2949,
+      "SSc_FA_RTX_6M": 0.8899,
+      "SSc_Back_RTX_6M": -0.4991,
+      "SSc_aTGFb_W7": 1.0,
+      "SSc_aTGFb_W24": 0.8873
+    },
+    "SSc_aTGFb_W24": {
+      "pSS_RTX_W48": 0.8405,
+      "pSS_PBO_W48": -0.424,
+      "RA_RTX_W12": 0.7613,
+      "RA_TCZ_W12": 0.8027,
+      "RA_MTX_W12": 0.352,
+      "SSc_FA_RTX_6M": 0.8882,
+      "SSc_Back_RTX_6M": -0.6235,
+      "SSc_aTGFb_W7": 0.8873,
+      "SSc_aTGFb_W24": 1.0
+    }
+  },
+  "cosine_similarity_3d": {
+    "pSS_RTX_W48": {
+      "pSS_RTX_W48": 1.0,
+      "pSS_PBO_W48": -0.9137,
+      "RA_RTX_W12": 0.9923,
+      "RA_TCZ_W12": 0.5461,
+      "RA_MTX_W12": 0.0027,
+      "SSc_FA_RTX_6M": 0.4303,
+      "SSc_Back_RTX_6M": -0.6191,
+      "SSc_aTGFb_W7": 0.4426,
+      "SSc_aTGFb_W24": 0.7951
+    },
+    "pSS_PBO_W48": {
+      "pSS_RTX_W48": -0.9137,
+      "pSS_PBO_W48": 1.0,
+      "RA_RTX_W12": -0.9129,
+      "RA_TCZ_W12": -0.3606,
+      "RA_MTX_W12": 0.2106,
+      "SSc_FA_RTX_6M": -0.3445,
+      "SSc_Back_RTX_6M": 0.7896,
+      "SSc_aTGFb_W7": -0.4975,
+      "SSc_aTGFb_W24": -0.734
+    },
+    "RA_RTX_W12": {
+      "pSS_RTX_W48": 0.9923,
+      "pSS_PBO_W48": -0.9129,
+      "RA_RTX_W12": 1.0,
+      "RA_TCZ_W12": 0.6307,
+      "RA_MTX_W12": 0.0993,
+      "SSc_FA_RTX_6M": 0.5351,
+      "SSc_Back_RTX_6M": -0.6915,
+      "SSc_aTGFb_W7": 0.5492,
+      "SSc_aTGFb_W24": 0.8637
+    },
+    "RA_TCZ_W12": {
+      "pSS_RTX_W48": 0.5461,
+      "pSS_PBO_W48": -0.3606,
+      "RA_RTX_W12": 0.6307,
+      "RA_TCZ_W12": 1.0,
+      "RA_MTX_W12": 0.8318,
+      "SSc_FA_RTX_6M": 0.9606,
+      "SSc_Back_RTX_6M": -0.5789,
+      "SSc_aTGFb_W7": 0.8274,
+      "SSc_aTGFb_W24": 0.8919
+    },
+    "RA_MTX_W12": {
+      "pSS_RTX_W48": 0.0027,
+      "pSS_PBO_W48": 0.2106,
+      "RA_RTX_W12": 0.0993,
+      "RA_TCZ_W12": 0.8318,
+      "RA_MTX_W12": 1.0,
+      "SSc_FA_RTX_6M": 0.8258,
+      "SSc_Back_RTX_6M": -0.1893,
+      "SSc_aTGFb_W7": 0.6194,
+      "SSc_aTGFb_W24": 0.5087
+    },
+    "SSc_FA_RTX_6M": {
+      "pSS_RTX_W48": 0.4303,
+      "pSS_PBO_W48": -0.3445,
+      "RA_RTX_W12": 0.5351,
+      "RA_TCZ_W12": 0.9606,
+      "RA_MTX_W12": 0.8258,
+      "SSc_FA_RTX_6M": 1.0,
+      "SSc_Back_RTX_6M": -0.7011,
+      "SSc_aTGFb_W7": 0.9387,
+      "SSc_aTGFb_W24": 0.8823
+    },
+    "SSc_Back_RTX_6M": {
+      "pSS_RTX_W48": -0.6191,
+      "pSS_PBO_W48": 0.7896,
+      "RA_RTX_W12": -0.6915,
+      "RA_TCZ_W12": -0.5789,
+      "RA_MTX_W12": -0.1893,
+      "SSc_FA_RTX_6M": -0.7011,
+      "SSc_Back_RTX_6M": 1.0,
+      "SSc_aTGFb_W7": -0.8853,
+      "SSc_aTGFb_W24": -0.8417
+    },
+    "SSc_aTGFb_W7": {
+      "pSS_RTX_W48": 0.4426,
+      "pSS_PBO_W48": -0.4975,
+      "RA_RTX_W12": 0.5492,
+      "RA_TCZ_W12": 0.8274,
+      "RA_MTX_W12": 0.6194,
+      "SSc_FA_RTX_6M": 0.9387,
+      "SSc_Back_RTX_6M": -0.8853,
+      "SSc_aTGFb_W7": 1.0,
+      "SSc_aTGFb_W24": 0.8818
+    },
+    "SSc_aTGFb_W24": {
+      "pSS_RTX_W48": 0.7951,
+      "pSS_PBO_W48": -0.734,
+      "RA_RTX_W12": 0.8637,
+      "RA_TCZ_W12": 0.8919,
+      "RA_MTX_W12": 0.5087,
+      "SSc_FA_RTX_6M": 0.8823,
+      "SSc_Back_RTX_6M": -0.8417,
+      "SSc_aTGFb_W7": 0.8818,
+      "SSc_aTGFb_W24": 1.0
+    }
+  },
+  "key_pair_alignment_tests": {
+    "pSS_RTX_W48__vs__RA_RTX_W12": {
+      "cosine_6d": 0.7703,
+      "perm_p_two_sided_6d": 0.07149,
+      "cosine_3d": 0.9923,
+      "perm_p_two_sided_3d": 0.0092
+    },
+    "pSS_RTX_W48__vs__pSS_PBO_W48": {
+      "cosine_6d": -0.6041,
+      "perm_p_two_sided_6d": 0.27437,
+      "cosine_3d": -0.9137,
+      "perm_p_two_sided_3d": 0.20098
+    },
+    "pSS_RTX_W48__vs__SSc_FA_RTX_6M": {
+      "cosine_6d": 0.5744,
+      "perm_p_two_sided_6d": 0.30187,
+      "cosine_3d": 0.4303,
+      "perm_p_two_sided_3d": 0.64864
+    },
+    "RA_RTX_W12__vs__SSc_FA_RTX_6M": {
+      "cosine_6d": 0.6072,
+      "perm_p_two_sided_6d": 0.23418,
+      "cosine_3d": 0.5351,
+      "perm_p_two_sided_3d": 0.48495
+    },
+    "RA_RTX_W12__vs__RA_TCZ_W12": {
+      "cosine_6d": 0.7274,
+      "perm_p_two_sided_6d": 0.13459,
+      "cosine_3d": 0.6307,
+      "perm_p_two_sided_3d": 0.40336
+    },
+    "SSc_FA_RTX_6M__vs__SSc_aTGFb_W7": {
+      "cosine_6d": 0.8899,
+      "perm_p_two_sided_6d": 0.0103,
+      "cosine_3d": 0.9387,
+      "perm_p_two_sided_3d": 0.07579
+    },
+    "SSc_FA_RTX_6M__vs__SSc_aTGFb_W24": {
+      "cosine_6d": 0.8882,
+      "perm_p_two_sided_6d": 0.0209,
+      "cosine_3d": 0.8823,
+      "perm_p_two_sided_3d": 0.12639
+    },
+    "SSc_FA_RTX_6M__vs__SSc_Back_RTX_6M": {
+      "cosine_6d": -0.586,
+      "perm_p_two_sided_6d": 0.16368,
+      "cosine_3d": -0.7011,
+      "perm_p_two_sided_3d": 0.39756
+    },
+    "SSc_aTGFb_W7__vs__SSc_aTGFb_W24_paired_common": {
+      "n_common_patients": 10,
+      "cosine_6d": 0.8646,
+      "paired_perm_p_two_sided_6d": 0.11159,
+      "cosine_3d": 0.9795,
+      "paired_perm_p_two_sided_3d": 0.06299
+    }
+  },
+  "same_organ_comparisons": {
+    "RA_RTX_W12_vs_RA_TCZ_W12": {
+      "CD20_Bcell_target": {
+        "arm_a_mean_dz": -0.2671,
+        "arm_b_mean_dz": -0.0822,
+        "diff_a_minus_b": -0.1849,
+        "mwu_exact_p": 0.34736,
+        "auroc_a_higher": 0.3819,
+        "cliffs_delta": -0.2361,
+        "arm_a_pos_frac": "3/12",
+        "arm_b_pos_frac": "6/12",
+        "sign_fisher_exact_p": 0.40032,
+        "bh_fdr_q": 0.88739
+      },
+      "Plasma_cell_longlived": {
+        "arm_a_mean_dz": -0.2825,
+        "arm_b_mean_dz": -0.3117,
+        "diff_a_minus_b": 0.0292,
+        "mwu_exact_p": 0.75528,
+        "auroc_a_higher": 0.5417,
+        "cliffs_delta": 0.0833,
+        "arm_a_pos_frac": "4/12",
+        "arm_b_pos_frac": "4/12",
+        "sign_fisher_exact_p": 1.0,
+        "bh_fdr_q": 0.88739
+      },
+      "IFN_core": {
+        "arm_a_mean_dz": -0.1627,
+        "arm_b_mean_dz": -0.317,
+        "diff_a_minus_b": 0.1543,
+        "mwu_exact_p": 0.47758,
+        "auroc_a_higher": 0.5903,
+        "cliffs_delta": 0.1806,
+        "arm_a_pos_frac": "4/12",
+        "arm_b_pos_frac": "3/12",
+        "sign_fisher_exact_p": 1.0,
+        "bh_fdr_q": 0.88739
+      },
+      "Immunofibroblast_ELS_niche": {
+        "arm_a_mean_dz": -0.1787,
+        "arm_b_mean_dz": -0.9851,
+        "diff_a_minus_b": 0.8064,
+        "mwu_exact_p": 0.01004,
+        "auroc_a_higher": 0.8056,
+        "cliffs_delta": 0.6111,
+        "arm_a_pos_frac": "5/12",
+        "arm_b_pos_frac": "1/12",
+        "sign_fisher_exact_p": 0.15495,
+        "bh_fdr_q": 0.06027
+      },
+      "Apoptosis_Damage_pure": {
+        "arm_a_mean_dz": -0.1835,
+        "arm_b_mean_dz": -0.4323,
+        "diff_a_minus_b": 0.2488,
+        "mwu_exact_p": 0.88739,
+        "auroc_a_higher": 0.5208,
+        "cliffs_delta": 0.0417,
+        "arm_a_pos_frac": "4/12",
+        "arm_b_pos_frac": "4/12",
+        "sign_fisher_exact_p": 1.0,
+        "bh_fdr_q": 0.88739
+      },
+      "Fibrosis_ECM_pure": {
+        "arm_a_mean_dz": -0.0471,
+        "arm_b_mean_dz": -0.135,
+        "diff_a_minus_b": 0.0879,
+        "mwu_exact_p": 0.67066,
+        "auroc_a_higher": 0.4444,
+        "cliffs_delta": -0.1111,
+        "arm_a_pos_frac": "5/12",
+        "arm_b_pos_frac": "6/12",
+        "sign_fisher_exact_p": 1.0,
+        "bh_fdr_q": 0.88739
+      }
+    },
+    "RA_TCZ_W12_vs_RA_MTX_W12": {
+      "CD20_Bcell_target": {
+        "arm_a_mean_dz": -0.0822,
+        "arm_b_mean_dz": 0.2363,
+        "diff_a_minus_b": -0.3185,
+        "mwu_exact_p": 0.62388,
+        "auroc_a_higher": 0.4271,
+        "cliffs_delta": -0.1458,
+        "arm_a_pos_frac": "6/12",
+        "arm_b_pos_frac": "4/8",
+        "sign_fisher_exact_p": 1.0,
+        "bh_fdr_q": 0.73449
+      },
+      "Plasma_cell_longlived": {
+        "arm_a_mean_dz": -0.3117,
+        "arm_b_mean_dz": 0.0382,
+        "diff_a_minus_b": -0.3498,
+        "mwu_exact_p": 0.20829,
+        "auroc_a_higher": 0.3229,
+        "cliffs_delta": -0.3542,
+        "arm_a_pos_frac": "4/12",
+        "arm_b_pos_frac": "5/8",
+        "sign_fisher_exact_p": 0.36185,
+        "bh_fdr_q": 0.73449
+      },
+      "IFN_core": {
+        "arm_a_mean_dz": -0.317,
+        "arm_b_mean_dz": -0.1987,
+        "diff_a_minus_b": -0.1183,
+        "mwu_exact_p": 0.47267,
+        "auroc_a_higher": 0.3958,
+        "cliffs_delta": -0.2083,
+        "arm_a_pos_frac": "3/12",
+        "arm_b_pos_frac": "2/8",
+        "sign_fisher_exact_p": 1.0,
+        "bh_fdr_q": 0.73449
+      },
+      "Immunofibroblast_ELS_niche": {
+        "arm_a_mean_dz": -0.9851,
+        "arm_b_mean_dz": -0.4465,
+        "diff_a_minus_b": -0.5387,
+        "mwu_exact_p": 0.30539,
+        "auroc_a_higher": 0.3542,
+        "cliffs_delta": -0.2917,
+        "arm_a_pos_frac": "1/12",
+        "arm_b_pos_frac": "3/8",
+        "sign_fisher_exact_p": 0.25531,
+        "bh_fdr_q": 0.73449
+      },
+      "Apoptosis_Damage_pure": {
+        "arm_a_mean_dz": -0.4323,
+        "arm_b_mean_dz": -0.1067,
+        "diff_a_minus_b": -0.3256,
+        "mwu_exact_p": 0.62388,
+        "auroc_a_higher": 0.4271,
+        "cliffs_delta": -0.1458,
+        "arm_a_pos_frac": "4/12",
+        "arm_b_pos_frac": "4/8",
+        "sign_fisher_exact_p": 0.64792,
+        "bh_fdr_q": 0.73449
+      },
+      "Fibrosis_ECM_pure": {
+        "arm_a_mean_dz": -0.135,
+        "arm_b_mean_dz": 0.0085,
+        "diff_a_minus_b": -0.1435,
+        "mwu_exact_p": 0.73449,
+        "auroc_a_higher": 0.4479,
+        "cliffs_delta": -0.1042,
+        "arm_a_pos_frac": "6/12",
+        "arm_b_pos_frac": "4/8",
+        "sign_fisher_exact_p": 1.0,
+        "bh_fdr_q": 0.73449
+      }
+    },
+    "SSc_FA_RTX_6M_vs_SSc_aTGFb_W7": {
+      "CD20_Bcell_target": {
+        "arm_a_mean_dz": 0.0217,
+        "arm_b_mean_dz": -0.0145,
+        "diff_a_minus_b": 0.0363,
+        "mwu_exact_p": 0.93139,
+        "auroc_a_higher": 0.5143,
+        "cliffs_delta": 0.0286,
+        "arm_a_pos_frac": "6/10",
+        "arm_b_pos_frac": "7/14",
+        "sign_fisher_exact_p": 0.69683,
+        "bh_fdr_q": 0.93139
+      },
+      "Plasma_cell_longlived": {
+        "arm_a_mean_dz": -0.2527,
+        "arm_b_mean_dz": -0.2523,
+        "diff_a_minus_b": -0.0004,
+        "mwu_exact_p": 0.79609,
+        "auroc_a_higher": 0.5357,
+        "cliffs_delta": 0.0714,
+        "arm_a_pos_frac": "3/10",
+        "arm_b_pos_frac": "4/14",
+        "sign_fisher_exact_p": 1.0,
+        "bh_fdr_q": 0.93139
+      },
+      "IFN_core": {
+        "arm_a_mean_dz": 0.08,
+        "arm_b_mean_dz": 0.1112,
+        "diff_a_minus_b": -0.0312,
+        "mwu_exact_p": 0.75209,
+        "auroc_a_higher": 0.4571,
+        "cliffs_delta": -0.0857,
+        "arm_a_pos_frac": "3/10",
+        "arm_b_pos_frac": "7/14",
+        "sign_fisher_exact_p": 0.42122,
+        "bh_fdr_q": 0.93139
+      },
+      "Immunofibroblast_ELS_niche": {
+        "arm_a_mean_dz": -0.5784,
+        "arm_b_mean_dz": -0.2016,
+        "diff_a_minus_b": -0.3768,
+        "mwu_exact_p": 0.03581,
+        "auroc_a_higher": 0.2429,
+        "cliffs_delta": -0.5143,
+        "arm_a_pos_frac": "0/10",
+        "arm_b_pos_frac": "4/14",
+        "sign_fisher_exact_p": 0.11397,
+        "bh_fdr_q": 0.21484
+      },
+      "Apoptosis_Damage_pure": {
+        "arm_a_mean_dz": -0.3235,
+        "arm_b_mean_dz": -0.1233,
+        "diff_a_minus_b": -0.2002,
+        "mwu_exact_p": 0.54577,
+        "auroc_a_higher": 0.4214,
+        "cliffs_delta": -0.1571,
+        "arm_a_pos_frac": "3/10",
+        "arm_b_pos_frac": "8/14",
+        "sign_fisher_exact_p": 0.23967,
+        "bh_fdr_q": 0.93139
+      },
+      "Fibrosis_ECM_pure": {
+        "arm_a_mean_dz": -0.2394,
+        "arm_b_mean_dz": -0.1816,
+        "diff_a_minus_b": -0.0578,
+        "mwu_exact_p": 0.66648,
+        "auroc_a_higher": 0.4429,
+        "cliffs_delta": -0.1143,
+        "arm_a_pos_frac": "3/10",
+        "arm_b_pos_frac": "5/14",
+        "sign_fisher_exact_p": 1.0,
+        "bh_fdr_q": 0.93139
+      }
+    },
+    "SSc_FA_RTX_6M_vs_SSc_aTGFb_W24": {
+      "CD20_Bcell_target": {
+        "arm_a_mean_dz": 0.0217,
+        "arm_b_mean_dz": -0.2775,
+        "diff_a_minus_b": 0.2993,
+        "mwu_exact_p": 0.315,
+        "auroc_a_higher": 0.64,
+        "cliffs_delta": 0.28,
+        "arm_a_pos_frac": "6/10",
+        "arm_b_pos_frac": "3/10",
+        "sign_fisher_exact_p": 0.36985,
+        "bh_fdr_q": 0.97051
+      },
+      "Plasma_cell_longlived": {
+        "arm_a_mean_dz": -0.2527,
+        "arm_b_mean_dz": -0.3193,
+        "diff_a_minus_b": 0.0666,
+        "mwu_exact_p": 0.9118,
+        "auroc_a_higher": 0.52,
+        "cliffs_delta": 0.04,
+        "arm_a_pos_frac": "3/10",
+        "arm_b_pos_frac": "3/10",
+        "sign_fisher_exact_p": 1.0,
+        "bh_fdr_q": 0.97051
+      },
+      "IFN_core": {
+        "arm_a_mean_dz": 0.08,
+        "arm_b_mean_dz": 0.1212,
+        "diff_a_minus_b": -0.0412,
+        "mwu_exact_p": 0.97051,
+        "auroc_a_higher": 0.49,
+        "cliffs_delta": -0.02,
+        "arm_a_pos_frac": "3/10",
+        "arm_b_pos_frac": "5/10",
+        "sign_fisher_exact_p": 0.64992,
+        "bh_fdr_q": 0.97051
+      },
+      "Immunofibroblast_ELS_niche": {
+        "arm_a_mean_dz": -0.5784,
+        "arm_b_mean_dz": -0.5161,
+        "diff_a_minus_b": -0.0623,
+        "mwu_exact_p": 0.9118,
+        "auroc_a_higher": 0.48,
+        "cliffs_delta": -0.04,
+        "arm_a_pos_frac": "0/10",
+        "arm_b_pos_frac": "3/10",
+        "sign_fisher_exact_p": 0.21053,
+        "bh_fdr_q": 0.97051
+      },
+      "Apoptosis_Damage_pure": {
+        "arm_a_mean_dz": -0.3235,
+        "arm_b_mean_dz": -0.1654,
+        "diff_a_minus_b": -0.1581,
+        "mwu_exact_p": 0.57874,
+        "auroc_a_higher": 0.42,
+        "cliffs_delta": -0.16,
+        "arm_a_pos_frac": "3/10",
+        "arm_b_pos_frac": "4/10",
+        "sign_fisher_exact_p": 1.0,
+        "bh_fdr_q": 0.97051
+      },
+      "Fibrosis_ECM_pure": {
+        "arm_a_mean_dz": -0.2394,
+        "arm_b_mean_dz": -0.2406,
+        "diff_a_minus_b": 0.0012,
+        "mwu_exact_p": 0.48125,
+        "auroc_a_higher": 0.6,
+        "cliffs_delta": 0.2,
+        "arm_a_pos_frac": "3/10",
+        "arm_b_pos_frac": "3/10",
+        "sign_fisher_exact_p": 1.0,
+        "bh_fdr_q": 0.97051
+      }
+    },
+    "SSc_ELS_common9_sensitivity": {
+      "SSc_FA_RTX_vs_aTGFb_W7_common9": {
+        "rtx_common9_mean_dz": -0.4738,
+        "atgfb_common9_mean_dz": -0.2016,
+        "mwu_exact_p": 0.15408,
+        "cliffs_delta": -0.3571
+      },
+      "SSc_FA_RTX_vs_aTGFb_W24_common9": {
+        "rtx_common9_mean_dz": -0.4738,
+        "atgfb_common9_mean_dz": -0.5161,
+        "mwu_exact_p": 0.85343,
+        "cliffs_delta": 0.06
+      }
+    }
+  },
+  "baseline_and_dedup_pca_analysis": {
+    "ra_baseline_stratification": {
+      "S_B_vs_Fib": {
+        "good_mod_mean": 0.2015,
+        "poor_mean": -0.6046,
+        "auroc_good_mod_vs_poor": 0.8148,
+        "mwu_p_good_mod_vs_poor": 0.14545,
+        "auroc_good_vs_other": 0.5185,
+        "mwu_p_good_vs_other": 1.0
+      },
+      "S_Immune_vs_Scar": {
+        "good_mod_mean": 0.2445,
+        "poor_mean": -0.7336,
+        "auroc_good_mod_vs_poor": 0.8889,
+        "mwu_p_good_mod_vs_poor": 0.06364,
+        "auroc_good_vs_other": 0.5185,
+        "mwu_p_good_vs_other": 1.0
+      },
+      "Z_CD20_only": {
+        "good_mod_mean": 0.1447,
+        "poor_mean": -0.4342,
+        "auroc_good_mod_vs_poor": 0.8148,
+        "mwu_p_good_mod_vs_poor": 0.14545,
+        "auroc_good_vs_other": 0.5926,
+        "mwu_p_good_vs_other": 0.72727
+      },
+      "Neg_Z_Fibrosis_only": {
+        "good_mod_mean": 0.0568,
+        "poor_mean": -0.1704,
+        "auroc_good_mod_vs_poor": 0.7407,
+        "mwu_p_good_mod_vs_poor": 0.28182,
+        "auroc_good_vs_other": 0.4444,
+        "mwu_p_good_vs_other": 0.86364
+      }
+    },
+    "unsupervised_pca_dedup": {
+      "dedup_primary_45_W7": {
+        "n_unique_patients": 45,
+        "explained_variance_ratio": [
+          0.353,
+          0.2235,
+          0.1765
+        ],
+        "pc1_loadings": {
+          "CD20_Bcell_target": 0.2748,
+          "Plasma_cell_longlived": 0.3215,
+          "IFN_core": 0.0839,
+          "Immunofibroblast_ELS_niche": 0.554,
+          "Apoptosis_Damage_pure": 0.4818,
+          "Fibrosis_ECM_pure": 0.5245
+        },
+        "pc2_loadings": {
+          "CD20_Bcell_target": 0.6668,
+          "Plasma_cell_longlived": 0.5824,
+          "IFN_core": -0.2356,
+          "Immunofibroblast_ELS_niche": -0.174,
+          "Apoptosis_Damage_pure": -0.2013,
+          "Fibrosis_ECM_pure": -0.2999
+        },
+        "cohort_centroids_pc1_pc2": {
+          "pSS_RTX_W48": {
+            "n": 5,
+            "pc1_mean": -0.629,
+            "pc2_mean": -0.7772
+          },
+          "pSS_PBO_W48": {
+            "n": 4,
+            "pc1_mean": 1.3121,
+            "pc2_mean": 0.051
+          },
+          "RA_RTX_W12": {
+            "n": 12,
+            "pc1_mean": 0.0575,
+            "pc2_mean": -0.1147
+          },
+          "SSc_FA_RTX_6M": {
+            "n": 10,
+            "pc1_mean": -0.4308,
+            "pc2_mean": 0.3497
+          },
+          "SSc_aTGFb_W7": {
+            "n": 14,
+            "pc1_mean": 0.1082,
+            "pc2_mean": 0.1115
+          }
+        }
+      },
+      "dedup_primary_41_W24": {
+        "n_unique_patients": 41,
+        "explained_variance_ratio": [
+          0.38,
+          0.2101,
+          0.1637
+        ],
+        "pc1_loadings": {
+          "CD20_Bcell_target": 0.3518,
+          "Plasma_cell_longlived": 0.368,
+          "IFN_core": 0.016,
+          "Immunofibroblast_ELS_niche": 0.5649,
+          "Apoptosis_Damage_pure": 0.4675,
+          "Fibrosis_ECM_pure": 0.4504
+        },
+        "pc2_loadings": {
+          "CD20_Bcell_target": 0.479,
+          "Plasma_cell_longlived": 0.4504,
+          "IFN_core": 0.5513,
+          "Immunofibroblast_ELS_niche": -0.1049,
+          "Apoptosis_Damage_pure": -0.1428,
+          "Fibrosis_ECM_pure": -0.4821
+        },
+        "cohort_centroids_pc1_pc2": {
+          "pSS_RTX_W48": {
+            "n": 5,
+            "pc1_mean": -0.6127,
+            "pc2_mean": -0.339
+          },
+          "pSS_PBO_W48": {
+            "n": 4,
+            "pc1_mean": 1.4841,
+            "pc2_mean": -0.1141
+          },
+          "RA_RTX_W12": {
+            "n": 12,
+            "pc1_mean": 0.177,
+            "pc2_mean": -0.2014
+          },
+          "SSc_FA_RTX_6M": {
+            "n": 10,
+            "pc1_mean": -0.2546,
+            "pc2_mean": 0.3627
+          },
+          "SSc_aTGFb_W24": {
+            "n": 10,
+            "pc1_mean": -0.2451,
+            "pc2_mean": 0.0941
+          }
+        }
+      },
+      "dedup_all_low_turnover_65_W7": {
+        "n_unique_patients": 65,
+        "explained_variance_ratio": [
+          0.4256,
+          0.2552,
+          0.1209
+        ],
+        "pc1_loadings": {
+          "CD20_Bcell_target": 0.0879,
+          "Plasma_cell_longlived": 0.3009,
+          "IFN_core": 0.2771,
+          "Immunofibroblast_ELS_niche": 0.5217,
+          "Apoptosis_Damage_pure": 0.5427,
+          "Fibrosis_ECM_pure": 0.5082
+        },
+        "pc2_loadings": {
+          "CD20_Bcell_target": 0.6794,
+          "Plasma_cell_longlived": 0.5497,
+          "IFN_core": -0.4583,
+          "Immunofibroblast_ELS_niche": 0.0346,
+          "Apoptosis_Damage_pure": -0.1289,
+          "Fibrosis_ECM_pure": -0.0909
+        },
+        "cohort_centroids_pc1_pc2": {
+          "pSS_RTX_W48": {
+            "n": 5,
+            "pc1_mean": -0.2191,
+            "pc2_mean": -1.0512
+          },
+          "pSS_PBO_W48": {
+            "n": 4,
+            "pc1_mean": 1.0759,
+            "pc2_mean": 0.3491
+          },
+          "RA_RTX_W12": {
+            "n": 12,
+            "pc1_mean": 0.1537,
+            "pc2_mean": -0.1626
+          },
+          "RA_TCZ_W12": {
+            "n": 12,
+            "pc1_mean": -0.6631,
+            "pc2_mean": 0.0513
+          },
+          "RA_MTX_W12": {
+            "n": 8,
+            "pc1_mean": 0.2851,
+            "pc2_mean": 0.5922
+          },
+          "SSc_FA_RTX_6M": {
+            "n": 10,
+            "pc1_mean": -0.2317,
+            "pc2_mean": 0.0589
+          },
+          "SSc_aTGFb_W7": {
+            "n": 14,
+            "pc1_mean": 0.21,
+            "pc2_mean": -0.0094
+          }
+        }
+      }
+    }
+  },
+  "strict_nested_lopocv_identifiability": {
+    "two_timepoint_nested_lopocv": {
+      "RA_RTX_W12": {
+        "n_pairs": 12,
+        "canonical3_CD20_ELS_Fib": {
+          "ridge_1.0": {
+            "mse_linear": 0.3485,
+            "mse_constant_drift": 0.3383,
+            "mse_persistence": 0.3185,
+            "r2_vs_mean": 0.0114,
+            "skill_vs_persistence": -0.0944,
+            "skill_vs_drift": -0.0302
+          },
+          "ridge_2.0": {
+            "mse_linear": 0.3198,
+            "mse_constant_drift": 0.3383,
+            "mse_persistence": 0.3185,
+            "r2_vs_mean": 0.0928,
+            "skill_vs_persistence": -0.0044,
+            "skill_vs_drift": 0.0546
+          },
+          "ridge_5.0": {
+            "mse_linear": 0.3068,
+            "mse_constant_drift": 0.3383,
+            "mse_persistence": 0.3185,
+            "r2_vs_mean": 0.1299,
+            "skill_vs_persistence": 0.0367,
+            "skill_vs_drift": 0.0932
+          }
+        },
+        "ifn3_IFN_ELS_Fib": {
+          "ridge_1.0": {
+            "mse_linear": 0.8028,
+            "mse_constant_drift": 0.6677,
+            "mse_persistence": 0.5872,
+            "r2_vs_mean": -0.1576,
+            "skill_vs_persistence": -0.3671,
+            "skill_vs_drift": -0.2023
+          },
+          "ridge_2.0": {
+            "mse_linear": 0.7476,
+            "mse_constant_drift": 0.6677,
+            "mse_persistence": 0.5872,
+            "r2_vs_mean": -0.078,
+            "skill_vs_persistence": -0.2731,
+            "skill_vs_drift": -0.1196
+          },
+          "ridge_5.0": {
+            "mse_linear": 0.6983,
+            "mse_constant_drift": 0.6677,
+            "mse_persistence": 0.5872,
+            "r2_vs_mean": -0.007,
+            "skill_vs_persistence": -0.1892,
+            "skill_vs_drift": -0.0459
+          }
+        }
+      },
+      "RA_TCZ_W12": {
+        "n_pairs": 12,
+        "canonical3_CD20_ELS_Fib": {
+          "ridge_1.0": {
+            "mse_linear": 1.5357,
+            "mse_constant_drift": 0.9919,
+            "mse_persistence": 1.1614,
+            "r2_vs_mean": -0.2177,
+            "skill_vs_persistence": -0.3223,
+            "skill_vs_drift": -0.5481
+          },
+          "ridge_2.0": {
+            "mse_linear": 1.4012,
+            "mse_constant_drift": 0.9919,
+            "mse_persistence": 1.1614,
+            "r2_vs_mean": -0.1111,
+            "skill_vs_persistence": -0.2065,
+            "skill_vs_drift": -0.4126
+          },
+          "ridge_5.0": {
+            "mse_linear": 1.2907,
+            "mse_constant_drift": 0.9919,
+            "mse_persistence": 1.1614,
+            "r2_vs_mean": -0.0235,
+            "skill_vs_persistence": -0.1114,
+            "skill_vs_drift": -0.3012
+          }
+        },
+        "ifn3_IFN_ELS_Fib": {
+          "ridge_1.0": {
+            "mse_linear": 1.4749,
+            "mse_constant_drift": 2.2638,
+            "mse_persistence": 2.2753,
+            "r2_vs_mean": -0.4732,
+            "skill_vs_persistence": 0.3518,
+            "skill_vs_drift": 0.3485
+          },
+          "ridge_2.0": {
+            "mse_linear": 1.4237,
+            "mse_constant_drift": 2.2638,
+            "mse_persistence": 2.2753,
+            "r2_vs_mean": -0.4221,
+            "skill_vs_persistence": 0.3743,
+            "skill_vs_drift": 0.3711
+          },
+          "ridge_5.0": {
+            "mse_linear": 1.3683,
+            "mse_constant_drift": 2.2638,
+            "mse_persistence": 2.2753,
+            "r2_vs_mean": -0.3668,
+            "skill_vs_persistence": 0.3986,
+            "skill_vs_drift": 0.3955
+          }
+        }
+      },
+      "SSc_FA_RTX_6M": {
+        "n_pairs": 10,
+        "canonical3_CD20_ELS_Fib": {
+          "ridge_1.0": {
+            "mse_linear": 0.3146,
+            "mse_constant_drift": 0.2945,
+            "mse_persistence": 0.3811,
+            "r2_vs_mean": 0.1632,
+            "skill_vs_persistence": 0.1745,
+            "skill_vs_drift": -0.0684
+          },
+          "ridge_2.0": {
+            "mse_linear": 0.3097,
+            "mse_constant_drift": 0.2945,
+            "mse_persistence": 0.3811,
+            "r2_vs_mean": 0.1763,
+            "skill_vs_persistence": 0.1873,
+            "skill_vs_drift": -0.0517
+          },
+          "ridge_5.0": {
+            "mse_linear": 0.316,
+            "mse_constant_drift": 0.2945,
+            "mse_persistence": 0.3811,
+            "r2_vs_mean": 0.1597,
+            "skill_vs_persistence": 0.171,
+            "skill_vs_drift": -0.0729
+          }
+        },
+        "ifn3_IFN_ELS_Fib": {
+          "ridge_1.0": {
+            "mse_linear": 0.8474,
+            "mse_constant_drift": 0.6952,
+            "mse_persistence": 0.7085,
+            "r2_vs_mean": -0.3818,
+            "skill_vs_persistence": -0.1961,
+            "skill_vs_drift": -0.2189
+          },
+          "ridge_2.0": {
+            "mse_linear": 0.786,
+            "mse_constant_drift": 0.6952,
+            "mse_persistence": 0.7085,
+            "r2_vs_mean": -0.2817,
+            "skill_vs_persistence": -0.1094,
+            "skill_vs_drift": -0.1306
+          },
+          "ridge_5.0": {
+            "mse_linear": 0.7088,
+            "mse_constant_drift": 0.6952,
+            "mse_persistence": 0.7085,
+            "r2_vs_mean": -0.1558,
+            "skill_vs_persistence": -0.0005,
+            "skill_vs_drift": -0.0196
+          }
+        }
+      },
+      "SSc_aTGFb_W7": {
+        "n_pairs": 14,
+        "canonical3_CD20_ELS_Fib": {
+          "ridge_1.0": {
+            "mse_linear": 0.7695,
+            "mse_constant_drift": 0.7401,
+            "mse_persistence": 0.6693,
+            "r2_vs_mean": -0.8517,
+            "skill_vs_persistence": -0.1498,
+            "skill_vs_drift": -0.0398
+          },
+          "ridge_2.0": {
+            "mse_linear": 0.6345,
+            "mse_constant_drift": 0.7401,
+            "mse_persistence": 0.6693,
+            "r2_vs_mean": -0.5268,
+            "skill_vs_persistence": 0.052,
+            "skill_vs_drift": 0.1426
+          },
+          "ridge_5.0": {
+            "mse_linear": 0.5319,
+            "mse_constant_drift": 0.7401,
+            "mse_persistence": 0.6693,
+            "r2_vs_mean": -0.28,
+            "skill_vs_persistence": 0.2052,
+            "skill_vs_drift": 0.2812
+          }
+        },
+        "ifn3_IFN_ELS_Fib": {
+          "ridge_1.0": {
+            "mse_linear": 0.4884,
+            "mse_constant_drift": 0.5972,
+            "mse_persistence": 0.5394,
+            "r2_vs_mean": -0.0792,
+            "skill_vs_persistence": 0.0945,
+            "skill_vs_drift": 0.1821
+          },
+          "ridge_2.0": {
+            "mse_linear": 0.4766,
+            "mse_constant_drift": 0.5972,
+            "mse_persistence": 0.5394,
+            "r2_vs_mean": -0.0531,
+            "skill_vs_persistence": 0.1164,
+            "skill_vs_drift": 0.2019
+          },
+          "ridge_5.0": {
+            "mse_linear": 0.4625,
+            "mse_constant_drift": 0.5972,
+            "mse_persistence": 0.5394,
+            "r2_vs_mean": -0.022,
+            "skill_vs_persistence": 0.1425,
+            "skill_vs_drift": 0.2255
+          }
+        }
+      },
+      "SSc_aTGFb_W24": {
+        "n_pairs": 10,
+        "canonical3_CD20_ELS_Fib": {
+          "ridge_1.0": {
+            "mse_linear": 0.7607,
+            "mse_constant_drift": 1.0423,
+            "mse_persistence": 1.0186,
+            "r2_vs_mean": -0.3627,
+            "skill_vs_persistence": 0.2532,
+            "skill_vs_drift": 0.2702
+          },
+          "ridge_2.0": {
+            "mse_linear": 0.6942,
+            "mse_constant_drift": 1.0423,
+            "mse_persistence": 1.0186,
+            "r2_vs_mean": -0.2435,
+            "skill_vs_persistence": 0.3185,
+            "skill_vs_drift": 0.334
+          },
+          "ridge_5.0": {
+            "mse_linear": 0.6581,
+            "mse_constant_drift": 1.0423,
+            "mse_persistence": 1.0186,
+            "r2_vs_mean": -0.1789,
+            "skill_vs_persistence": 0.3539,
+            "skill_vs_drift": 0.3686
+          }
+        },
+        "ifn3_IFN_ELS_Fib": {
+          "ridge_1.0": {
+            "mse_linear": 2.0421,
+            "mse_constant_drift": 1.3667,
+            "mse_persistence": 1.2289,
+            "r2_vs_mean": -0.2872,
+            "skill_vs_persistence": -0.6617,
+            "skill_vs_drift": -0.4942
+          },
+          "ridge_2.0": {
+            "mse_linear": 1.8384,
+            "mse_constant_drift": 1.3667,
+            "mse_persistence": 1.2289,
+            "r2_vs_mean": -0.1588,
+            "skill_vs_persistence": -0.4959,
+            "skill_vs_drift": -0.3451
+          },
+          "ridge_5.0": {
+            "mse_linear": 1.6835,
+            "mse_constant_drift": 1.3667,
+            "mse_persistence": 1.2289,
+            "r2_vs_mean": -0.0612,
+            "skill_vs_persistence": -0.3699,
+            "skill_vs_drift": -0.2318
+          }
+        }
+      }
+    },
+    "four_timepoint_ssc_nested_lopocv": {
+      "cohort": "GSE55036",
+      "n_patients": 15,
+      "canonical3_CD20_ELS_Fib": {
+        "ridge_1.0": {
+          "n_transitions": 37,
+          "mse_linear": 0.4899,
+          "mse_constant_drift": 0.5373,
+          "mse_persistence": 0.5313,
+          "r2_vs_mean": 0.1042,
+          "skill_vs_persistence": 0.0779,
+          "skill_vs_drift": 0.0881,
+          "by_module": {
+            "CD20_Bcell_target": {
+              "r2_vs_mean": 0.1273,
+              "skill_vs_persistence": 0.0345
+            },
+            "Immunofibroblast_ELS_niche": {
+              "r2_vs_mean": 0.2644,
+              "skill_vs_persistence": 0.0406
+            },
+            "Fibrosis_ECM_pure": {
+              "r2_vs_mean": -0.279,
+              "skill_vs_persistence": 0.1976
+            }
+          }
+        },
+        "ridge_2.0": {
+          "n_transitions": 37,
+          "mse_linear": 0.4824,
+          "mse_constant_drift": 0.5373,
+          "mse_persistence": 0.5313,
+          "r2_vs_mean": 0.118,
+          "skill_vs_persistence": 0.0921,
+          "skill_vs_drift": 0.1022,
+          "by_module": {
+            "CD20_Bcell_target": {
+              "r2_vs_mean": 0.1406,
+              "skill_vs_persistence": 0.0492
+            },
+            "Immunofibroblast_ELS_niche": {
+              "r2_vs_mean": 0.2678,
+              "skill_vs_persistence": 0.0451
+            },
+            "Fibrosis_ECM_pure": {
+              "r2_vs_mean": -0.2438,
+              "skill_vs_persistence": 0.2197
+            }
+          }
+        },
+        "ridge_5.0": {
+          "n_transitions": 37,
+          "mse_linear": 0.4713,
+          "mse_constant_drift": 0.5373,
+          "mse_persistence": 0.5313,
+          "r2_vs_mean": 0.1383,
+          "skill_vs_persistence": 0.113,
+          "skill_vs_drift": 0.1229,
+          "by_module": {
+            "CD20_Bcell_target": {
+              "r2_vs_mean": 0.1596,
+              "skill_vs_persistence": 0.0702
+            },
+            "Immunofibroblast_ELS_niche": {
+              "r2_vs_mean": 0.2667,
+              "skill_vs_persistence": 0.0436
+            },
+            "Fibrosis_ECM_pure": {
+              "r2_vs_mean": -0.1783,
+              "skill_vs_persistence": 0.2608
+            }
+          }
+        }
+      },
+      "ifn3_IFN_ELS_Fib": {
+        "ridge_1.0": {
+          "n_transitions": 37,
+          "mse_linear": 0.5944,
+          "mse_constant_drift": 0.6129,
+          "mse_persistence": 0.605,
+          "r2_vs_mean": -0.0034,
+          "skill_vs_persistence": 0.0175,
+          "skill_vs_drift": 0.0302,
+          "by_module": {
+            "IFN_core": {
+              "r2_vs_mean": 0.0066,
+              "skill_vs_persistence": 0.0049
+            },
+            "Immunofibroblast_ELS_niche": {
+              "r2_vs_mean": 0.2011,
+              "skill_vs_persistence": -0.0419
+            },
+            "Fibrosis_ECM_pure": {
+              "r2_vs_mean": -0.4297,
+              "skill_vs_persistence": 0.1031
+            }
+          }
+        },
+        "ridge_2.0": {
+          "n_transitions": 37,
+          "mse_linear": 0.5843,
+          "mse_constant_drift": 0.6129,
+          "mse_persistence": 0.605,
+          "r2_vs_mean": 0.0138,
+          "skill_vs_persistence": 0.0343,
+          "skill_vs_drift": 0.0468,
+          "by_module": {
+            "IFN_core": {
+              "r2_vs_mean": 0.0212,
+              "skill_vs_persistence": 0.0195
+            },
+            "Immunofibroblast_ELS_niche": {
+              "r2_vs_mean": 0.2049,
+              "skill_vs_persistence": -0.037
+            },
+            "Fibrosis_ECM_pure": {
+              "r2_vs_mean": -0.3769,
+              "skill_vs_persistence": 0.1362
+            }
+          }
+        },
+        "ridge_5.0": {
+          "n_transitions": 37,
+          "mse_linear": 0.5683,
+          "mse_constant_drift": 0.6129,
+          "mse_persistence": 0.605,
+          "r2_vs_mean": 0.0407,
+          "skill_vs_persistence": 0.0606,
+          "skill_vs_drift": 0.0728,
+          "by_module": {
+            "IFN_core": {
+              "r2_vs_mean": 0.0473,
+              "skill_vs_persistence": 0.0457
+            },
+            "Immunofibroblast_ELS_niche": {
+              "r2_vs_mean": 0.1983,
+              "skill_vs_persistence": -0.0455
+            },
+            "Fibrosis_ECM_pure": {
+              "r2_vs_mean": -0.2838,
+              "skill_vs_persistence": 0.1946
+            }
+          }
+        }
+      }
+    }
+  }
+}
