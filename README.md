@@ -1,8 +1,8 @@
-# Pan-Autoimmune Immunofibrosis State Space & Applicability Boundaries
+# Cross-Disease Immunofibrosis Modules and Applicability Boundaries
 
 Reproducible analysis code, audited outputs, figures, and preprint manuscript for:
 
-**Organ Turnover, Mechanism-Specific Trajectory Dissociation, and Identifiability Boundaries of a Disease-Agnostic Immunofibrosis State Space Across Five Human Autoimmune Diseases**
+**Organ Turnover, Mechanism-Specific Trajectory Dissociation, and Identifiability Boundaries of Locked Immunofibrosis Modules Across Five Human Autoimmune Diseases**
 
 - **Author:** Reiji Yoshikai (Independent Researcher, Japan)
 - **ORCID:** https://orcid.org/0009-0005-9097-5454
@@ -12,7 +12,7 @@ Reproducible analysis code, audited outputs, figures, and preprint manuscript fo
 
 ## Overview
 
-Applying the exact a priori locked transcriptional state modules from our prior pSS salivary gland study without modifying a single gene, this repository evaluates longitudinal target-tissue biopsy dynamics across nine independent human cohorts spanning five immune-mediated diseases (pSS, RA, SSc, Psoriasis, IBD [UC/CD]), four organs (salivary gland, joint synovium, skin, intestinal mucosa), and six pharmacologic mechanisms (anti-CD20, anti-IL-6R, methotrexate, pan-anti-TGF-beta, anti-TNF-alpha, anti-alpha4beta7 integrin). It includes primary two-color dye-orientation verification for `GSE32413`, exploratory ELS sub-circuit decomposition (migration, adhesion, survival/LTbetaR, *FAP*), symmetrical healthy-control and stromal-composition audits in IBD and psoriasis, global 96-test BH-FDR adjustment, deduplicated one-patient-one-trajectory PCA, and strictly nested LOPOCV across two-, four-, and five-timepoint longitudinal cohorts.
+Applying the six a priori locked transcriptional modules from our prior pSS salivary gland study without modifying a single gene, this repository evaluates longitudinal target-tissue biopsy dynamics across nine independent human cohorts spanning five immune-mediated diseases (pSS, RA, SSc, Psoriasis, IBD [UC/CD]), four organs (salivary gland, joint synovium, skin, intestinal mucosa), and six pharmacologic mechanisms (anti-CD20, anti-IL-6R, methotrexate, pan-anti-TGF-beta, anti-TNF-alpha, anti-alpha4beta7 integrin). It includes primary two-color channel-orientation verification for `GSE32413`, exploratory ELS sub-circuit decomposition (migration, adhesion, survival/LTbetaR, *FAP*), symmetrical healthy-control and stromal-composition audits in IBD and psoriasis, global 96-test BH-FDR adjustment, deduplicated one-patient-one-trajectory PCA, and strictly nested LOPOCV across two-, four-, and five-timepoint longitudinal cohorts.
 
 ## Repository Layout
 
@@ -22,7 +22,7 @@ Applying the exact a priori locked transcriptional state modules from our prior 
 - `data/paper1_benchmarks/`: Bundled pSS TRACTISS (`E-MTAB-15225`) and `E-MEXP-1883` benchmark JSON summaries for standalone reproduction
 - `scripts/01_fetch_and_audit_cohorts.py`: Downloads and audits `GSE24742`, `GSE32413`, `GSE55036`, and `E-MTAB-11611` SDRF metadata
 - `scripts/02_cross_organ_rituximab_replication.py`: Orientation-corrected cross-organ anti-CD20 replication (`GSE24742`, `GSE32413` with 89/89 dye audit) and anti-TGF-beta comparator (`GSE55036`) + Oldham test + ELS sub-circuit decomposition + `Figure1`
-- `scripts/03_disease_agnostic_state_space.py`: Unified state-space geometry, 10,000-permutation cosine alignment (with paired-patient synchronization), same-organ RA RTX vs TCZ dissociation, deduplicated PCA, and strictly nested 2-TP vs 4-TP LOPOCV + `Figure2`
+- `scripts/03_disease_agnostic_state_space.py`: Cross-organ state-space geometry, 10,000-permutation cosine alignment (with paired-patient synchronization), same-organ RA RTX vs TCZ dissociation, deduplicated PCA, and strictly nested 2-TP vs 4-TP LOPOCV + `Figure2`
 - `scripts/04_fetch_and_audit_expansion_cohorts.py`: Downloads and audits `GSE45867`, `GSE16879`, `GSE73661`, `GSE11903`, and `GSE127797`
 - `scripts/05_pan_organ_applicability_and_boundaries.py`: Five-disease pan-organ applicability atlas, global 96-test BH-FDR, RA 3-drug comparison, IBD healthy-control & stromal-composition audit, psoriasis non-lesional control, and strictly nested 5-TP LOPOCV + `Figure3`
 - `results/`: Audited JSON summaries and patient-level trajectory CSV tables
